@@ -275,26 +275,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2235,
-      "photo_id": 574,
-      "category": "people",
-      "title_or_caption": "Cuff_Elmer_Martha_Ann_Durham_Daughters.png",
-      "subject_names": "Elmer Martha Ann Durham Daughters Cuff",
-      "married_surname": "Cuff",
-      "approximate_year": "2016",
-      "local_image_path": "assets/archive_media/people/Cuff_Elmer_Martha_Ann_Durham_Daughters.png",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

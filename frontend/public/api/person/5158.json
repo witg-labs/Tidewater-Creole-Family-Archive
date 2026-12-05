@@ -255,26 +255,7 @@
       "rel_name": "Araminta Sisco"
     }
   ],
-  "photos": [
-    {
-      "person_id": 5158,
-      "photo_id": 881,
-      "category": "people",
-      "title_or_caption": "Durham_Nehemiah_Unretouched.jpg",
-      "subject_names": "Nehemiah Unretouched Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1850",
-      "local_image_path": "assets/archive_media/people/Durham_Nehemiah_Unretouched.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

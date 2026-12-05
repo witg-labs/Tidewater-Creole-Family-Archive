@@ -161,26 +161,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 3264,
-      "photo_id": 85,
-      "category": "people",
-      "title_or_caption": "Bard_John_Uncle_John.jpg",
-      "subject_names": "John Uncle John Bard",
-      "married_surname": "Bard",
-      "approximate_year": "1931",
-      "local_image_path": "assets/archive_media/people/Bard_John_Uncle_John.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

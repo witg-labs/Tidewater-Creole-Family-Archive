@@ -242,7 +242,7 @@
       "approximate_year": "1801",
       "document_type": "compiled_genealogy",
       "transcription": "John Durham [b. 22 Feb 1737/8, Baltimore Co, MD - d. 1801, Harford Co, MD] John (the Signer) married Elizabeth Smithson, daughter of Thomas Smithson, Jr. and Mary Grafton, in 1759. His parents were Samuel Durham and Eleanor Smithson. His grandparents were John Durham and Jane ----, and Thomas Smithson and Ann Scott. His siblings were Samuel (m. Ann Smithson), John, Sarah (m. Thomas Thompson), James, Mordecai, Aquila, Joshua (m. Sarah Thompson), David (m. Sarah Smithson), Daniel, and Hannah. John's (the Signer) children were Cynthia (m. 1st Edward Thompson and 2nd William Hays), Elizabeth (m 1st. a Hughes and 2nd Richard Lawrence), Amelia (m. Thomas Nelson Binns), Susanna (m. Alexander Hillen or Hellen), Cassandra (m. Whitefield Hughes), and Celia.",
-      "person_id": 702,
+      "person_id": null,
       "person_name": "John Durham Sr"
     },
     {
@@ -2179,7 +2179,7 @@
       "approximate_year": "1904",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5099,
+      "person_id": null,
       "person_name": "Lishia Marcella DURHAM"
     },
     {
@@ -2244,7 +2244,7 @@
       "approximate_year": "1898",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 3247,
+      "person_id": null,
       "person_name": "William McKinley Durham"
     },
     {
@@ -2491,7 +2491,7 @@
       "approximate_year": "1867",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 10690,
+      "person_id": null,
       "person_name": "James Durham"
     },
     {
@@ -2738,7 +2738,7 @@
       "approximate_year": "1855",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 324,
+      "person_id": null,
       "person_name": "John Durham Jr"
     },
     {
@@ -2790,7 +2790,7 @@
       "approximate_year": "1851",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 9843,
+      "person_id": null,
       "person_name": "Harriett Leatha Durham"
     },
     {
@@ -2907,7 +2907,7 @@
       "approximate_year": "1800",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 3661,
+      "person_id": null,
       "person_name": "Dee Ellis"
     },
     {
@@ -3610,7 +3610,7 @@
       "birth_info": null,
       "death_info": "July 25, 1848",
       "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 5163,
@@ -4366,7 +4366,7 @@
       "birth_info": "2009",
       "death_info": "13 February, 1933",
       "notes": "Ingested from CokerJamesH&MaryEDurham.htm | FindAGrave: no match",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 4113,
@@ -4714,7 +4714,7 @@
       "birth_info": "9 Apr 1903",
       "death_info": "13 Oct 1938 (aged 35)",
       "notes": "Ingested from DurhamJEH&Harriett.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/123660077/gertrude-durham",
-      "photo_count": 5
+      "photo_count": 3
     },
     {
       "person_id": 5405,
@@ -4798,7 +4798,7 @@
       "birth_info": "2 Oct 1952",
       "death_info": "18 Oct 2004 (aged 52)",
       "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/62938755/harriett-durham",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 9843,
@@ -4810,7 +4810,7 @@
       "birth_info": "22 Nov 1880 West Dover, Kent, Delaware, USA",
       "death_info": "29 Apr 1951 Fairfield, Cumberland, New Jersey, USA",
       "notes": "",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 1066,
@@ -5014,7 +5014,7 @@
       "birth_info": "17 Sep 1919",
       "death_info": "24 Jun 1920 (aged 9 months)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/284308180/james-durham",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 5621,
@@ -5038,7 +5038,7 @@
       "birth_info": "8 September 1938 Dover, Kent County, Delaware, United States of America",
       "death_info": "27 December 2022 Dover, Kent County, Delaware, United States of America",
       "notes": "",
-      "photo_count": 2
+      "photo_count": 0
     },
     {
       "person_id": 2854,
@@ -5170,7 +5170,7 @@
       "birth_info": "5 Jul 1943",
       "death_info": "24 Oct 2024 (aged 81)",
       "notes": "Linked to durhm-j3.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/304442917/john-anthony-beran_jr [Suffix 'Jr' realigned from surname field]",
-      "photo_count": 5
+      "photo_count": 2
     },
     {
       "person_id": 702,
@@ -5182,7 +5182,7 @@
       "birth_info": "8 Apr 1932",
       "death_info": "14 Dec 2008 (aged 76)",
       "notes": "Linked to durhm-j1.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46092814/john-c-srabian [Suffix 'Sr' realigned from surname field]",
-      "photo_count": 5
+      "photo_count": 2
     },
     {
       "person_id": 10493,
@@ -5194,7 +5194,7 @@
       "birth_info": "1733 Kent County, Delaware, USA",
       "death_info": "13 May 1788 Little Creek, Kent, Delaware, USA",
       "notes": "",
-      "photo_count": 5
+      "photo_count": 2
     },
     {
       "person_id": 164,
@@ -5362,7 +5362,7 @@
       "birth_info": "22 Dec 1910",
       "death_info": "4 May 1989 (aged 78)",
       "notes": "Ingested from DurhamLeshiaKelly.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/203289611/lishia-ann-durham",
-      "photo_count": 5
+      "photo_count": 3
     },
     {
       "person_id": 5016,
@@ -6490,7 +6490,7 @@
       "birth_info": "12 Apr 1914",
       "death_info": "10 Sep 2010 (aged 96)",
       "notes": "Ingested from DurhamNehemiah.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/243138054/s-dorothy-durham",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 4884,
@@ -6718,7 +6718,7 @@
       "birth_info": null,
       "death_info": "11 Jan. 1871",
       "notes": "Ingested from DurhamAnthony.htm | FindAGrave: no match",
-      "photo_count": 4
+      "photo_count": 0
     },
     {
       "person_id": 3247,
@@ -6730,7 +6730,7 @@
       "birth_info": "1836",
       "death_info": "14 Feb 1876 (aged 39\u201340)",
       "notes": "Ingested from BloomsburyMeeting9May98.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259485327/william-durham | Linked to durhm-w1.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/259485327/william-durham | Moor/Nanticoke lineage record - Durham cluster | Verified via FindAGrave: https://www.findagrave.com/memorial/259485327/william-durham | Ingested from DurhamReunion1996HiRes.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259485327/william-durham",
-      "photo_count": 5
+      "photo_count": 3
     }
   ],
   "obituaries": [

@@ -1,6 +1,6 @@
 {
   "identifier": "253",
-  "person_id": 3604,
+  "person_id": null,
   "person_name": "Lawrence Carney",
   "title": "Lawrence Ancestry Carney",
   "document_type": "Pedigree Chart",
@@ -11,14 +11,13 @@
   "citation": "\"Lawrence Ancestry Carney.\" Historical Document Record (1912). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/family_trees/Carney_Lawrence_Ancestry.jpg",
-  "line_count": 14,
-  "word_count": 79,
+  "line_count": 13,
+  "word_count": 71,
   "lines": [
     "DOCUMENT TITLE: Lawrence Ancestry Carney",
     "RECORD CLASSIFICATION: Pedigree Chart",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1912",
-    "PRIMARY SUBJECT / PERSON: Lawrence Carney (Profile #3604)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #253"
   ],
-  "full_text": "DOCUMENT TITLE: Lawrence Ancestry Carney\nRECORD CLASSIFICATION: Pedigree Chart\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1912\nPRIMARY SUBJECT / PERSON: Lawrence Carney (Profile #3604)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_CarneyLawrenceAncestry.jpg\nLineage / Surnames Documented: Carney\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #253",
+  "full_text": "DOCUMENT TITLE: Lawrence Ancestry Carney\nRECORD CLASSIFICATION: Pedigree Chart\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1912\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_CarneyLawrenceAncestry.jpg\nLineage / Surnames Documented: Carney\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #253",
   "clean_html": null
 }
