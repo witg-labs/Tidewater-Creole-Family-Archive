@@ -127,24 +127,6 @@
   "photos": [
     {
       "person_id": 1874,
-      "photo_id": 2867,
-      "category": "tombstones",
-      "title_or_caption": "Gould_lorenzo.jpg",
-      "subject_names": "Lorenzo Gould",
-      "married_surname": "",
-      "approximate_year": "1865",
-      "local_image_path": "assets/archive_media/people/Gould_lorenzo.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "tombstone_photo",
-      "asset_type": "photograph",
-      "subtype": "tombstone_photo",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 1874,
       "photo_id": 2870,
       "category": "documents",
       "title_or_caption": "Gould_Lorenzo_Affiants.jpg",

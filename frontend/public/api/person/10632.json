@@ -233,24 +233,6 @@
   "photos": [
     {
       "person_id": 10632,
-      "photo_id": 2058,
-      "category": "people",
-      "title_or_caption": "Reed_Harry_And_Tom.jpg",
-      "subject_names": "Harry & Tom Reed",
-      "married_surname": "Reed",
-      "approximate_year": "1921",
-      "local_image_path": "assets/archive_media/people/Reed_Harry_And_Tom.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 10632,
       "photo_id": 2060,
       "category": "people",
       "title_or_caption": "Reed_Harry.jpg",

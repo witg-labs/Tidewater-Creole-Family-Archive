@@ -1502,7 +1502,7 @@
       "approximate_year": "1921",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 11223,
+      "person_id": null,
       "person_name": "William H. Reed"
     },
     {
@@ -1775,7 +1775,7 @@
       "approximate_year": "1861",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6433,
+      "person_id": null,
       "person_name": "Elizabeth Johnson Mosley"
     },
     {
@@ -3421,7 +3421,7 @@
       "birth_info": "5 Mar 1932",
       "death_info": "11 Oct 2009 (aged 77)",
       "notes": "Ingested from MorganKenneth&wife50th.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/66508065/elizabeth-mosley | Ingested from MosleyCharlesHenryFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/66508065/elizabeth-mosley",
-      "photo_count": 8
+      "photo_count": 7
     },
     {
       "person_id": 4768,
@@ -3433,7 +3433,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from DeanRobert&Family.htm | FindAGrave: no match",
-      "photo_count": 8
+      "photo_count": 7
     },
     {
       "person_id": 4794,
@@ -3613,7 +3613,7 @@
       "birth_info": "2015",
       "death_info": "2015 (Cemetery Milford)",
       "notes": "Ingested from CarneyRobertJamesJr&Family.htm | FindAGrave: no match",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 6733,
@@ -3745,7 +3745,7 @@
       "birth_info": "abt 1897",
       "death_info": "unknown",
       "notes": "",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 10125,
@@ -3757,7 +3757,7 @@
       "birth_info": "Sept 1887 Delaware, USA",
       "death_info": "About 1946 Dover, Kent, Delaware, USA",
       "notes": "",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 9239,
@@ -3769,7 +3769,7 @@
       "birth_info": "20 April 1873 Delaware, USA",
       "death_info": "20 Mar 1951 Sussex County, Delaware, USA",
       "notes": "",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 6649,
@@ -3805,7 +3805,7 @@
       "birth_info": "3 Oct 1908",
       "death_info": "13 May 1964 (aged 55)",
       "notes": "Ingested from MosleyCharlesHenryFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/139067557/henry-mosley",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 83,
@@ -3877,7 +3877,7 @@
       "birth_info": "29 Aug 1909 or 1910 Millsboro, Sussex, Delaware, USA",
       "death_info": "18 Jan 1942",
       "notes": "",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 6909,
@@ -3889,7 +3889,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from MosleyJames&Sherren.htm | FindAGrave: no match",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 3711,
@@ -3961,7 +3961,7 @@
       "birth_info": "21 May 1944",
       "death_info": "16 Sep 2013 (aged 69)",
       "notes": "Ingested from CarterGeoE&MosleyRheba.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/232791448/jeanette-mosley",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 5663,
@@ -4117,7 +4117,7 @@
       "birth_info": "unknown",
       "death_info": "15 Nov 2010",
       "notes": "Ingested from WhoAreThesePeople.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/249969060/lily-mosley",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7520,
@@ -4477,7 +4477,7 @@
       "birth_info": "unknown",
       "death_info": "27 Nov 1927",
       "notes": "Ingested from MontsCherylMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/260656348/m-mosley",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 6697,

@@ -410,7 +410,7 @@
       "approximate_year": "1861",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6433,
+      "person_id": null,
       "person_name": "Elizabeth Johnson Mosley"
     },
     {
@@ -940,7 +940,7 @@
       "birth_info": "9 Feb 1847",
       "death_info": "28 May 1915 (aged 68)",
       "notes": "Ingested from DeanRobert&Family.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/73382252/anna-dean | Linked to dean-ae.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/73382252/anna-dean",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 4501,
@@ -964,7 +964,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
-      "photo_count": 13
+      "photo_count": 12
     },
     {
       "person_id": 8109,
@@ -1012,7 +1012,7 @@
       "birth_info": "1899",
       "death_info": "8 Sep 1967 (aged 67\u201368)",
       "notes": "Ingested from SammonsMaryElizabethMunce.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/258534861/bertha-dean",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7270,
@@ -1036,7 +1036,7 @@
       "birth_info": "9 March 1922 Delaware, United States of America",
       "death_info": "2 February 1980 Lewes, Sussex County, Delaware, United States of America",
       "notes": "",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 4936,
@@ -1240,7 +1240,7 @@
       "birth_info": "30 Nov 1890",
       "death_info": "May 1975 (aged 84)",
       "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/137891380/hester-dean",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 2350,

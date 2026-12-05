@@ -208,24 +208,6 @@
   "photos": [
     {
       "person_id": 8131,
-      "photo_id": 2388,
-      "category": "people",
-      "title_or_caption": "Webster_Elmer_And_Ida_50_Th.jpg",
-      "subject_names": "Webster Elmer & Ida 50 Th",
-      "married_surname": "Webster",
-      "approximate_year": "1961",
-      "local_image_path": "assets/archive_media/people/Webster_Elmer_And_Ida_50_Th.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "sign_photograph",
-      "asset_type": "photograph",
-      "subtype": "sign_photograph",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 8131,
       "photo_id": 2390,
       "category": "people",
       "title_or_caption": "Webster_Elmer_And_Ida_Carter.jpg",

@@ -169,26 +169,7 @@
       "rel_name": "Renee Johnson Wimmer"
     }
   ],
-  "photos": [
-    {
-      "person_id": 7917,
-      "photo_id": 2511,
-      "category": "people",
-      "title_or_caption": "Wimmer_Christian_Wilfred.jpg",
-      "subject_names": "Christian Wilfred Wimmer",
-      "married_surname": "Wimmer",
-      "approximate_year": "1973",
-      "local_image_path": "assets/archive_media/people/Wimmer_Christian_Wilfred.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

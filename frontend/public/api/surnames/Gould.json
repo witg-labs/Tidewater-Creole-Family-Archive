@@ -476,7 +476,7 @@
       "approximate_year": "1865",
       "document_type": "tombstone_photo",
       "transcription": null,
-      "person_id": 1874,
+      "person_id": null,
       "person_name": "Lorenzo Gould"
     },
     {
@@ -792,7 +792,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from preserved MainMenu.html record | FindAGrave: no match",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 2706,
@@ -864,7 +864,7 @@
       "birth_info": "1896",
       "death_info": "8 May 1950 (aged 53\u201354)",
       "notes": "Ingested from preserved MainMenu.html record | Verified via FindAGrave: https://www.findagrave.com/memorial/304946481/robert-henry-jricks [Suffix 'Jr' realigned from surname field]",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 1871,

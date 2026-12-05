@@ -208,24 +208,6 @@
   "photos": [
     {
       "person_id": 7086,
-      "photo_id": 2047,
-      "category": "people",
-      "title_or_caption": "Reed_Charles_Buckbaby.jpg",
-      "subject_names": "Charles Buckbaby Reed",
-      "married_surname": "Reed",
-      "approximate_year": "1921",
-      "local_image_path": "assets/archive_media/people/Reed_Charles_Buckbaby.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 7086,
       "photo_id": 2048,
       "category": "people",
       "title_or_caption": "Reed_Charles_Family.jpg",

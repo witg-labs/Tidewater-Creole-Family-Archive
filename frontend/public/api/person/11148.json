@@ -164,24 +164,6 @@
   "photos": [
     {
       "person_id": 11148,
-      "photo_id": 2024,
-      "category": "people",
-      "title_or_caption": "Price_Eliza_Jane_Ingram_Family_1.jpg",
-      "subject_names": "Price Eliza Jane Ingram Family 1",
-      "married_surname": "Price",
-      "approximate_year": "1800",
-      "local_image_path": "assets/archive_media/people/Price_Eliza_Jane_Ingram_Family_1.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 11148,
       "photo_id": 2026,
       "category": "people",
       "title_or_caption": "Price_Eliza_Jane_Ingram_Family_2.jpg",

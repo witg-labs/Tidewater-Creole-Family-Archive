@@ -202,24 +202,6 @@
   "photos": [
     {
       "person_id": 7339,
-      "photo_id": 1873,
-      "category": "people",
-      "title_or_caption": "Newhard_Birdella_Ridgeway_And_Gr.jpg",
-      "subject_names": "Newhard Birdella Ridgeway & Gr",
-      "married_surname": "Newhard",
-      "approximate_year": "1914",
-      "local_image_path": "assets/archive_media/people/Newhard_Birdella_Ridgeway_And_Gr.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 7339,
       "photo_id": 2123,
       "category": "people",
       "title_or_caption": "Ridgeway_Ben_F_And_Birdella_1.jpg",

@@ -710,7 +710,7 @@
       "approximate_year": "1880",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5845,
+      "person_id": null,
       "person_name": "Miriam Hansley Smith"
     },
     {
@@ -840,7 +840,7 @@
       "approximate_year": "1841",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 7290,
+      "person_id": null,
       "person_name": "Bertha D. Dean"
     },
     {
@@ -1316,7 +1316,7 @@
       "birth_info": "19 Apr 1886",
       "death_info": "12 Feb 1938 (aged 51)",
       "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/142648143/benjamin-sammons",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7170,
@@ -1328,7 +1328,7 @@
       "birth_info": "1 Jul 1938",
       "death_info": "31 May 1964 (aged 25)",
       "notes": "Ingested from SammonsChildrenOfBenjamin&Sarah.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/288014571/benjamin-miller",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 8919,
@@ -1916,7 +1916,7 @@
       "birth_info": "1887",
       "death_info": "1963 (aged 75\u201376)",
       "notes": "Linked to munce-m4.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/21294265/mary-sammons",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 2388,
@@ -1940,7 +1940,7 @@
       "birth_info": "unknown",
       "death_info": "8 Jan 1879",
       "notes": "Ingested from ReedAllen&MaryVirginia.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/288898227/mary-reed",
-      "photo_count": 7
+      "photo_count": 6
     },
     {
       "person_id": 7866,
@@ -2084,7 +2084,7 @@
       "birth_info": "1885",
       "death_info": "1938 (aged 52\u201353)",
       "notes": "Ingested from SammonsOscar&Grace.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/20608568/oscar-sammons",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 5783,

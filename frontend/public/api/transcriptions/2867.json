@@ -1,6 +1,6 @@
 {
   "identifier": "2867",
-  "person_id": 1874,
+  "person_id": null,
   "person_name": "Lorenzo Gould",
   "title": "Lorenzo Gould",
   "document_type": "Tombstone Photo",
@@ -11,14 +11,13 @@
   "citation": "\"Lorenzo Gould.\" Historical Document Record (1865). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Gould_lorenzo.jpg",
-  "line_count": 14,
-  "word_count": 80,
+  "line_count": 13,
+  "word_count": 72,
   "lines": [
     "DOCUMENT TITLE: Lorenzo Gould",
     "RECORD CLASSIFICATION: Tombstone Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1865",
-    "PRIMARY SUBJECT / PERSON: Lorenzo Gould (Profile #1874)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #2867"
   ],
-  "full_text": "DOCUMENT TITLE: Lorenzo Gould\nRECORD CLASSIFICATION: Tombstone Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1865\nPRIMARY SUBJECT / PERSON: Lorenzo Gould (Profile #1874)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_Gould,Lorenzo.jpg\nLineage / Surnames Documented: Delmarva tribal families\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2867",
+  "full_text": "DOCUMENT TITLE: Lorenzo Gould\nRECORD CLASSIFICATION: Tombstone Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1865\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_Gould,Lorenzo.jpg\nLineage / Surnames Documented: Delmarva tribal families\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2867",
   "clean_html": null
 }

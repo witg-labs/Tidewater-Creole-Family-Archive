@@ -295,24 +295,6 @@
   "photos": [
     {
       "person_id": 4208,
-      "photo_id": 1663,
-      "category": "people",
-      "title_or_caption": "Mosley_Anna_Jeanette.jpg",
-      "subject_names": "Anna Jeanette Mosley",
-      "married_surname": "Mosley",
-      "approximate_year": "1861",
-      "local_image_path": "assets/archive_media/people/Mosley_Anna_Jeanette.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4208,
       "photo_id": 1667,
       "category": "people",
       "title_or_caption": "Mosley_Annie_And_Rheba_And_Jeanette.jpg",

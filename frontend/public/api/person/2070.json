@@ -153,24 +153,6 @@
   "photos": [
     {
       "person_id": 2070,
-      "photo_id": 2894,
-      "category": "documents",
-      "title_or_caption": "Harmon_Emmanuel_Land_1.jpg",
-      "subject_names": "Emmanuel Land 1 Harmon",
-      "married_surname": "Harmon",
-      "approximate_year": "1817",
-      "local_image_path": "assets/archive_media/people/Harmon_Emmanuel_Land_1.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "survey_plat",
-      "asset_type": "photograph",
-      "subtype": "survey_plat",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 2070,
       "photo_id": 2895,
       "category": "documents",
       "title_or_caption": "Harmon_Emmanuel_Land_2.jpg",

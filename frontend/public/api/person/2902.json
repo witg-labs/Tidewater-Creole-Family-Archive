@@ -152,26 +152,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2902,
-      "photo_id": 2176,
-      "category": "people",
-      "title_or_caption": "Russell_Anna_Catherine_Wright.jpg",
-      "subject_names": "Anna Catherine Wright Russell",
-      "married_surname": "Russell",
-      "approximate_year": "1930",
-      "local_image_path": "assets/archive_media/people/Russell_Anna_Catherine_Wright.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

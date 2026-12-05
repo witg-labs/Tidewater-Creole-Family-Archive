@@ -136,24 +136,6 @@
   "photos": [
     {
       "person_id": 4030,
-      "photo_id": 2527,
-      "category": "people",
-      "title_or_caption": "Wright_Catherine_Seever_Wife_Cornelious.jpg",
-      "subject_names": "Catherine Seever Wife Cornelious Wright",
-      "married_surname": "Wright",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Wright_Catherine_Seever_Wife_Cornelious.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4030,
       "photo_id": 2545,
       "category": "people",
       "title_or_caption": "Wright_Jennie_And_Ada_And_Nancy_Daus_Cornelious_Wright_And_Catherine_Seever.jpg",

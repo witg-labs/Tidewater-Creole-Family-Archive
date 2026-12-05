@@ -158,26 +158,7 @@
       "rel_name": "Henrietta Carey Johnson"
     }
   ],
-  "photos": [
-    {
-      "person_id": 6461,
-      "photo_id": 1448,
-      "category": "people",
-      "title_or_caption": "Johnson_Willis_Milton_And_Henrietta_Victoria_Johnson.jpg",
-      "subject_names": "Willis Milton & Henrietta Victoria Johnson Johnson",
-      "married_surname": "Johnson",
-      "approximate_year": "1996",
-      "local_image_path": "assets/archive_media/people/Johnson_Willis_Milton_And_Henrietta_Victoria_Johnson.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

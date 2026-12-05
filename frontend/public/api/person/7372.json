@@ -405,24 +405,6 @@
   "photos": [
     {
       "person_id": 7372,
-      "photo_id": 1760,
-      "category": "people",
-      "title_or_caption": "Mosley_Mary_E_And_Tommy_Reed.jpg",
-      "subject_names": "Mary E & Tommy Reed Mosley",
-      "married_surname": "Mosley",
-      "approximate_year": "1921",
-      "local_image_path": "assets/archive_media/people/Mosley_Mary_E_And_Tommy_Reed.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 7372,
       "photo_id": 2064,
       "category": "people",
       "title_or_caption": "Reed_Mary_And_Thomas_Older.jpg",

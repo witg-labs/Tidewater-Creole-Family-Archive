@@ -389,8 +389,8 @@
     "birth_place": "18 Apr 1832",
     "death_place": "30 Dec 1911 (aged 79)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_Jeremiah.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -1793,8 +1793,8 @@
     "birth_place": "30 Nov 1890",
     "death_place": "May 1975 (aged 84)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Seeney_Hester_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -2586,7 +2586,7 @@
     "death_place": "3 Sep 1917 (aged 58)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Araminta_Morgan.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Francis_And_Araminta.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -3648,7 +3648,7 @@
     "death_place": "1963 (aged 75\u201376)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Richardson_Mary_Sammons.jpg",
+    "primary_photo": "assets/archive_media/people/Richardson_Mary_Sammons_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -3918,7 +3918,7 @@
     "death_place": "13 Nov 1944 (aged 78\u201379)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Francis_And_Araminta.jpg",
+    "primary_photo": "assets/archive_media/people/Francis_Jackson.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -8021,8 +8021,8 @@
     "birth_place": "1896",
     "death_place": "8 May 1950 (aged 53\u201354)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Goldsborough_Robert.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -8058,7 +8058,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Gould_lorenzo.jpg",
+    "primary_photo": "assets/archive_media/people/Gould_Lorenzo_Affiants.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -8724,7 +8724,7 @@
     "death_place": "1862 (Delaware, son of Emmanuel Harmon and Rachel A)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Emmanuel_Land_1.jpg",
+    "primary_photo": "assets/archive_media/people/Harmon_Emmanuel_Land_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -11622,7 +11622,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Annie_And_Lulu_And_Bessie_2.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Annie_And_Will_Morgan_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -12035,8 +12035,8 @@
     "birth_place": "19 Apr 1886",
     "death_place": "12 Feb 1938 (aged 51)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Sammons_Ben_And_Sarah_Miller.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -14915,8 +14915,8 @@
     "birth_place": "13 Jan 2013",
     "death_place": "3 May 2024 (aged 11)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Russell_Anna_Catherine_Wright.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -17760,7 +17760,7 @@
     "death_place": "11 Jun 1941 (aged 70\u201371)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Bertha_Carey.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Phillipand_Bertha_Carey.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -17994,7 +17994,7 @@
     "death_place": "18 Oct 1925 (aged 62\u201363)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Price_Eliza_Jane_Ingram_Family_1.jpg",
+    "primary_photo": "assets/archive_media/people/Price_Eliza_Jane_Ingram_Family_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18030,7 +18030,7 @@
     "death_place": "25 Sep 2019 (aged 74)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Morgan_Napoleon_And_Henrietta.jpg",
+    "primary_photo": "assets/archive_media/people/Morgan_Napoleon_Bpole.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -19919,8 +19919,8 @@
     "birth_place": "18 Feb 1843",
     "death_place": "30 Mar 1898 (aged 55)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_Raymond_And_Georgianna.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20208,7 +20208,7 @@
     "death_place": "22 Aug 1842",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wright_Catherine_Seever_Wife_Cornelious.jpg",
+    "primary_photo": "assets/archive_media/people/Wright_Jennie_And_Ada_And_Nancy_Daus_Cornelious_Wright_And_Catherine_Seever.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20370,7 +20370,7 @@
     "death_place": "7 Nov 1876 (aged 37\u201338)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wright_Jennie_And_Ada_And_Nancy_Daus_Cornelious_Wright_And_Catherine_Seever.jpg",
+    "primary_photo": "assets/archive_media/people/Wright_Vera_And_Nancy_On_Left_Ada_Lowerrt_Allsisters_1.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20963,8 +20963,8 @@
     "birth_place": "2015",
     "death_place": "2015 (Cemetery Milford)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_Evelyn_Sammons_And_Neph.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": true,
     "has_citations": true,
     "connections_count": 3
@@ -21342,7 +21342,7 @@
     "death_place": "16 Jan 1976 (aged 18)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Daniel_1.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Daniel_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -21486,7 +21486,7 @@
     "death_place": "16 Sep 2013 (aged 69)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Anna_Jeanette.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Annie_And_Rheba_And_Jeanette.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -22349,8 +22349,8 @@
     "birth_place": "unknown",
     "death_place": "15 Nov 2010",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Lily_And_Angie_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -23177,8 +23177,8 @@
     "birth_place": "22 Jun 1811",
     "death_place": "10 Mar 1893 (aged 81)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Williams_Jonathan.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -24222,7 +24222,7 @@
     "death_place": "17 May 1989 (aged 21)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_Winfield_Floyd_Reed_Parker_Custis.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Winfield_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -24726,7 +24726,7 @@
     "death_place": "1826",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_1.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -24780,7 +24780,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Annie_And_Lulu_And_Bessie_2.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Bessie_1.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -24798,7 +24798,7 @@
     "death_place": "28 May 1915 (aged 68)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Anna_Jeanette.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Annie_Dean_3.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -24959,8 +24959,8 @@
     "birth_place": "6 Jan 1888",
     "death_place": "29 Apr 1968 (aged 80)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wesley_Annie_Greenage_And_Ggson_Aaron_Cain_1990_1.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -25050,7 +25050,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Kalb_Charles_Joseph_Usmarines_Son_Of_Dora_Carter.jpg",
+    "primary_photo": "assets/archive_media/people/Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -25175,8 +25175,8 @@
     "birth_place": "10 Sep 1900",
     "death_place": "3 Apr 1914 (aged 13)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hunter_Bea_Davis_And_Grace.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -28739,8 +28739,8 @@
     "birth_place": "Dec 1842",
     "death_place": "11 Jan 1844 (aged 1)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Pierce_Gladys_Eleanor_Mary_Sadie.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -30449,8 +30449,8 @@
     "birth_place": "unknown",
     "death_place": "2 Apr 1836",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Smith_Mim_And_Mother_Miriam_Hansley.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -33689,8 +33689,8 @@
     "birth_place": "unknown",
     "death_place": "27 Nov 1927",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Monts_Cheryl_Mosley.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -34410,7 +34410,7 @@
     "death_place": "11 Oct 2009 (aged 77)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Annie_And_Lulu_And_Bessie_2.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Bessie_1.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -34517,8 +34517,8 @@
     "birth_place": "18 Jan 1905",
     "death_place": "2 Apr 1905 (aged 2 months)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_Willis_Milton_And_Henrietta_Victoria_Johnson.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -34895,8 +34895,8 @@
     "birth_place": "6 Oct 1848",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Morris_Sarah_Jane_And_Daus.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -35795,8 +35795,8 @@
     "birth_place": "3 Oct 1908",
     "death_place": "13 May 1964 (aged 55)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Charles_Henry.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -37073,8 +37073,8 @@
     "birth_place": "4 Jun 1870",
     "death_place": "2 Mar 1952 (aged 81)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Northern_Carrie_Munson_And_Bill.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -37451,8 +37451,8 @@
     "birth_place": "",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Parrish_Elizabeth_Miller_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -37470,7 +37470,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_James_Franklin.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_James_And_Sherren_Tammy.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -38369,8 +38369,8 @@
     "birth_place": "unknown",
     "death_place": "19 Feb 1861",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_William_H_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 14
@@ -38388,7 +38388,7 @@
     "death_place": "21 Nov 2005 (aged 44)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Charles_Buckbaby.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Charles_Family.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -38496,7 +38496,7 @@
     "death_place": "27 Mar 2026 (aged 73)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Charles_Buckbaby.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Charles_Family.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -38694,7 +38694,7 @@
     "death_place": "23 Jul 1999 (aged 88)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_Rebecca_Cott.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Rebecca_Cott_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -38945,8 +38945,8 @@
     "birth_place": "1 Jul 1938",
     "death_place": "31 May 1964 (aged 25)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Sammons_Ben_And_Sarah_Miller.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -39090,7 +39090,7 @@
     "death_place": "15 Jun 1917 (aged 67)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Allen_And_Daughter.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Allen_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -39557,8 +39557,8 @@
     "birth_place": "1899",
     "death_place": "8 Sep 1967 (aged 67\u201368)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Sammons_Perry_And_Bertha_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -39791,8 +39791,8 @@
     "birth_place": "unknown",
     "death_place": "21 Jan 1901",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgway_Margaret.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -39936,7 +39936,7 @@
     "death_place": "1871",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Newhard_Birdella_Ridgeway_And_Gr.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Ben_F_And_Birdella_1.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -40152,7 +40152,7 @@
     "death_place": "8 Jan 1879",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Mary_E_And_Tommy_Reed.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Mary_And_Thomas_Older.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 16
@@ -40278,7 +40278,7 @@
     "death_place": "1938 (aged 52\u201353)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Sammons_Charles_And_Ida_And_Gdau_Blonnie_Sammons_And_Warren_Wrightsonof_Oscar_Ww.jpg",
+    "primary_photo": "assets/archive_media/people/Sammons_Oscar_And_Ethel.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -40908,7 +40908,7 @@
     "death_place": "6 Nov 1878 (aged 46\u201347)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Street_David_Pfamily.jpg",
+    "primary_photo": "assets/archive_media/people/Street_David_P.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -42078,7 +42078,7 @@
     "death_place": "23 Jan 1901 (aged 0\u20131)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wilson_Clarence_And_Lillian_And_Al_Morris.jpg",
+    "primary_photo": "assets/archive_media/people/Wilson_Clarence.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -42149,8 +42149,8 @@
     "birth_place": "24 Jul 1890",
     "death_place": "9 Nov 1915 (aged 25)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wimmer_Christopher_Joseph.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 10
@@ -42221,8 +42221,8 @@
     "birth_place": "2 Mar 1938",
     "death_place": "13 Feb 1939 (aged 11 months)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wimmer_Christian_Wilfred.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -42941,8 +42941,8 @@
     "birth_place": "1799",
     "death_place": "10 May 1894 (aged 94\u201395)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wilson_Charles_Edward.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -43104,7 +43104,7 @@
     "death_place": "23 Jun 1877 (aged 90)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wilson_Anna_Jeanette_Grad.jpg",
+    "primary_photo": "assets/archive_media/people/Wilson_Anna_Jteen.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -43500,7 +43500,7 @@
     "death_place": "6 Jan 1946 (aged 54)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Webster_Elmer_And_Ida_50_Th.jpg",
+    "primary_photo": "assets/archive_media/people/Webster_Elmer_And_Ida_Carter.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -49530,7 +49530,7 @@
     "death_place": "15 July 1969 Lewes, Sussex County, Delaware, United States of America",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Mary_And_Thomas_Older.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_William_Thomas_And_Mary.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -49710,7 +49710,7 @@
     "death_place": "20 Mar 1951 Sussex County, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Harry_And_Tom.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Harry.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 10
@@ -49889,8 +49889,8 @@
     "birth_place": "14 Nov 1783 Salem County, New Jersey",
     "death_place": "27 May 1791 Salem, Salem,  New Jersey, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wright_Ada_Rebecca_Dau_Cornelious_Wright.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -50808,7 +50808,7 @@
     "death_place": "11 Mar 1816",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Street_David_Pfamily.jpg",
+    "primary_photo": "assets/archive_media/people/Street_David_P.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -52463,8 +52463,8 @@
     "birth_place": "12 May 1886 Sussex, Delaware",
     "death_place": "30 Sept 1887 Millsboro, Delaware, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wright_David_W.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -53111,8 +53111,8 @@
     "birth_place": "9 March 1922 Delaware, United States of America",
     "death_place": "2 February 1980 Lewes, Sussex County, Delaware, United States of America",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Beulah_3.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -54660,7 +54660,7 @@
     "death_place": "About 1946 Dover, Kent, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Harry_And_Tom.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Harry.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -55506,7 +55506,7 @@
     "death_place": "18 Jan 1942",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_James_Franklin.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_James_And_Sherren_Tammy.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -56153,8 +56153,8 @@
     "birth_place": "12 July 1817 Murderkill Hundred, Kent, DE",
     "death_place": "30 September 1817 Murderkill Hundred, Kent, DE",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_John_Henry.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -57612,7 +57612,7 @@
     "death_place": "unknown",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_Harry_And_Tom.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_Harry.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 9
@@ -58637,8 +58637,8 @@
     "birth_place": "7 Dec 1860",
     "death_place": "2 Mar 1935 (aged 74)",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mott_Lois_And_Loretta_And_Ann_And_Mdavis.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -63516,7 +63516,7 @@
     "death_place": "29 Sep 1878 (aged 57\u201358)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Price_Eliza_Jane_Ingram_Family_1.jpg",
+    "primary_photo": "assets/archive_media/people/Price_Eliza_Jane_Ingram_Family_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -64343,8 +64343,8 @@
     "birth_place": "14 December, 1889",
     "death_place": "",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_James_Franklin.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -64523,8 +64523,8 @@
     "birth_place": "b. 1958",
     "death_place": "d. 1967",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Reed_William_H_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -64668,7 +64668,7 @@
     "death_place": "",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Lydia_Wright.jpg",
+    "primary_photo": "assets/archive_media/people/Wright_Elwood_And_Caroline_Children.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -64973,8 +64973,8 @@
     "birth_place": "28 Jul 1904",
     "death_place": "12 Apr 1955 (aged 50)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Survey_238_A.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
