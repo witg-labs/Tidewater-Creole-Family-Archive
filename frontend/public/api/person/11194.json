@@ -145,24 +145,6 @@
   "photos": [
     {
       "person_id": 11194,
-      "photo_id": 1160,
-      "category": "people",
-      "title_or_caption": "Harmon_Delores_And_Iona_Durham_1996.jpg",
-      "subject_names": "Delores & Iona Durham Harmon (1996)",
-      "married_surname": "Harmon",
-      "approximate_year": "1970",
-      "local_image_path": "assets/archive_media/people/Harmon_Delores_And_Iona_Durham_1996.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 11194,
       "photo_id": 1182,
       "category": "people",
       "title_or_caption": "Harmon_Helen_R_And_Kids.jpg",

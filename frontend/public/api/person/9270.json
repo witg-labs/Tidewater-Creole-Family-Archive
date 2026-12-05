@@ -224,26 +224,7 @@
       "rel_name": "William Howard Johnson"
     }
   ],
-  "photos": [
-    {
-      "person_id": 9270,
-      "photo_id": 1163,
-      "category": "people",
-      "title_or_caption": "Harmon_Elincoln.jpg",
-      "subject_names": "Elincoln Harmon",
-      "married_surname": "Harmon",
-      "approximate_year": "1962",
-      "local_image_path": "assets/archive_media/people/Harmon_Elincoln.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

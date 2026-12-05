@@ -1247,24 +1247,6 @@
   "photos": [
     {
       "person_id": 324,
-      "photo_id": 734,
-      "category": "documents",
-      "title_or_caption": "Desc_John_Durham_Muncey.jpg",
-      "subject_names": "Desc John Durham Muncey",
-      "married_surname": "Desc",
-      "approximate_year": "1801",
-      "local_image_path": "assets/archive_media/people/Desc_John_Durham_Muncey.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "compiled_genealogy",
-      "asset_type": "photograph",
-      "subtype": "compiled_genealogy",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 324,
       "photo_id": 847,
       "category": "documents",
       "title_or_caption": "Durham_John_B_1737_Muncey_2.jpg",

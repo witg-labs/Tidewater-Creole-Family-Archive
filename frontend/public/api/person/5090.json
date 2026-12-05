@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 5090,
-      "photo_id": 905,
-      "category": "people",
-      "title_or_caption": "Durham_Robert_Elisha_2.jpg",
-      "subject_names": "Robert Elisha 2 Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1904",
-      "local_image_path": "assets/archive_media/people/Durham_Robert_Elisha_2.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

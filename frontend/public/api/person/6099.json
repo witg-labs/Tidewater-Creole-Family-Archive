@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 6099,
-      "photo_id": 1267,
-      "category": "people",
-      "title_or_caption": "Hobson_Agnas_Loatman.jpg",
-      "subject_names": "Agnas Loatman Hobson",
-      "married_surname": "Hobson",
-      "approximate_year": "1910",
-      "local_image_path": "assets/archive_media/people/Hobson_Agnas_Loatman.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

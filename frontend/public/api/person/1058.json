@@ -208,26 +208,7 @@
       "rel_name": "Bowen Harmon"
     }
   ],
-  "photos": [
-    {
-      "person_id": 1058,
-      "photo_id": 1146,
-      "category": "documents",
-      "title_or_caption": "Harmon_Emanuel.jpg",
-      "subject_names": "Emanuel Harmon",
-      "married_surname": "Harmon",
-      "approximate_year": "1817",
-      "local_image_path": "assets/archive_media/people/Harmon_Emanuel.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "orphans_court_record",
-      "asset_type": "photograph",
-      "subtype": "orphans_court_record",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

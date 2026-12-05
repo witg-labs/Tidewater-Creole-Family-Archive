@@ -127,24 +127,6 @@
   "photos": [
     {
       "person_id": 3661,
-      "photo_id": 951,
-      "category": "people",
-      "title_or_caption": "Ellis_Dee_Grad.jpg",
-      "subject_names": "Dee Ellis (Historical Document)",
-      "married_surname": "Ellis",
-      "approximate_year": "1800",
-      "local_image_path": "assets/archive_media/people/Ellis_Dee_Grad.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 3661,
       "photo_id": 952,
       "category": "people",
       "title_or_caption": "Ellis_Dena.jpg",

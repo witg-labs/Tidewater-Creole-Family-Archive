@@ -635,24 +635,6 @@
   "photos": [
     {
       "person_id": 2742,
-      "photo_id": 794,
-      "category": "people",
-      "title_or_caption": "Durham_Edward_Enoch_1940_S.jpg",
-      "subject_names": "Edward Enoch 1940 S Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1940",
-      "local_image_path": "assets/archive_media/people/Durham_Edward_Enoch_1940_S.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 2742,
       "photo_id": 803,
       "category": "people",
       "title_or_caption": "Durham_Enoch_And_Geneva.jpg",
