@@ -202,24 +202,6 @@
   "photos": [
     {
       "person_id": 4047,
-      "photo_id": 2545,
-      "category": "people",
-      "title_or_caption": "Wright_Jennie_And_Ada_And_Nancy_Daus_Cornelious_Wright_And_Catherine_Seever.jpg",
-      "subject_names": "Jennie & Ada & Nancy Daus Cornelious Wright & Catherine Seever Wright",
-      "married_surname": "Wright",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Wright_Jennie_And_Ada_And_Nancy_Daus_Cornelious_Wright_And_Catherine_Seever.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4047,
       "photo_id": 2561,
       "category": "people",
       "title_or_caption": "Wright_Vera_And_Nancy_On_Left_Ada_Lowerrt_Allsisters_1.jpg",

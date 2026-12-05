@@ -189,26 +189,7 @@
       "rel_name": "Carolyn L. Mosley"
     }
   ],
-  "photos": [
-    {
-      "person_id": 4138,
-      "photo_id": 1400,
-      "category": "people",
-      "title_or_caption": "Johnson_Evelyn_Sammons_And_Neph.jpg",
-      "subject_names": "Evelyn Sammons & Neph Johnson",
-      "married_surname": "Johnson",
-      "approximate_year": "1978",
-      "local_image_path": "assets/archive_media/people/Johnson_Evelyn_Sammons_And_Neph.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [
     {
       "person_id": 4138,

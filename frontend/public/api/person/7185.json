@@ -230,24 +230,6 @@
   "photos": [
     {
       "person_id": 7185,
-      "photo_id": 2042,
-      "category": "people",
-      "title_or_caption": "Reed_Allen_And_Daughter.jpg",
-      "subject_names": "Allen & Daughter Reed",
-      "married_surname": "Reed",
-      "approximate_year": "1940",
-      "local_image_path": "assets/archive_media/people/Reed_Allen_And_Daughter.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 7185,
       "photo_id": 2044,
       "category": "people",
       "title_or_caption": "Reed_Allen_2.jpg",

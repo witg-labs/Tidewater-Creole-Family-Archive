@@ -161,26 +161,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 4318,
-      "photo_id": 1744,
-      "category": "people",
-      "title_or_caption": "Mosley_Lily_And_Angie_2.jpg",
-      "subject_names": "Lily & Angie 2 Mosley",
-      "married_surname": "Mosley",
-      "approximate_year": "2015",
-      "local_image_path": "assets/archive_media/people/Mosley_Lily_And_Angie_2.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

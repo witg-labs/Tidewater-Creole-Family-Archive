@@ -182,24 +182,6 @@
   "photos": [
     {
       "person_id": 9185,
-      "photo_id": 2064,
-      "category": "people",
-      "title_or_caption": "Reed_Mary_And_Thomas_Older.jpg",
-      "subject_names": "Mary & Thomas Older Reed",
-      "married_surname": "Reed",
-      "approximate_year": "1921",
-      "local_image_path": "assets/archive_media/people/Reed_Mary_And_Thomas_Older.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 9185,
       "photo_id": 2084,
       "category": "people",
       "title_or_caption": "Reed_William_Thomas_And_Mary.jpg",

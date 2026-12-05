@@ -248,24 +248,6 @@
   "photos": [
     {
       "person_id": 479,
-      "photo_id": 2097,
-      "category": "people",
-      "title_or_caption": "Richardson_Mary_Sammons.jpg",
-      "subject_names": "Mary Sammons Richardson",
-      "married_surname": "Richardson",
-      "approximate_year": "1854",
-      "local_image_path": "assets/archive_media/people/Richardson_Mary_Sammons.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 479,
       "photo_id": 2098,
       "category": "people",
       "title_or_caption": "Richardson_Mary_Sammons_2.jpg",

@@ -167,26 +167,7 @@
       "rel_name": "Mary Elizabeth"
     }
   ],
-  "photos": [
-    {
-      "person_id": 9293,
-      "photo_id": 2520,
-      "category": "people",
-      "title_or_caption": "Wright_Ada_Rebecca_Dau_Cornelious_Wright.jpg",
-      "subject_names": "Ada Rebecca Dau Cornelious Wright Wright",
-      "married_surname": "Wright",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Wright_Ada_Rebecca_Dau_Cornelious_Wright.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

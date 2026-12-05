@@ -136,24 +136,6 @@
   "photos": [
     {
       "person_id": 4826,
-      "photo_id": 1457,
-      "category": "people",
-      "title_or_caption": "Kalb_Charles_Joseph_Usmarines_Son_Of_Dora_Carter.jpg",
-      "subject_names": "Charles Joseph Usmarines Son Of Dora Carter Kalb",
-      "married_surname": "Kalb",
-      "approximate_year": "1873",
-      "local_image_path": "assets/archive_media/people/Kalb_Charles_Joseph_Usmarines_Son_Of_Dora_Carter.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4826,
       "photo_id": 1459,
       "category": "people",
       "title_or_caption": "Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",

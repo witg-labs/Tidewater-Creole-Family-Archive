@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 6848,
-      "photo_id": 1879,
-      "category": "people",
-      "title_or_caption": "Northern_Carrie_Munson_And_Bill.jpg",
-      "subject_names": "Northern Carrie Munson & Bill",
-      "married_surname": "Northern",
-      "approximate_year": "1848",
-      "local_image_path": "assets/archive_media/people/Northern_Carrie_Munson_And_Bill.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

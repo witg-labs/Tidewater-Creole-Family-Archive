@@ -528,7 +528,7 @@
       "approximate_year": "1914",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 7339,
+      "person_id": null,
       "person_name": "James Ridgeway"
     },
     {
@@ -658,7 +658,7 @@
       "approximate_year": "1914",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7323,
+      "person_id": null,
       "person_name": "Margaret Ridgway"
     },
     {
@@ -1281,7 +1281,7 @@
       "birth_info": "7 Jun 1911",
       "death_info": "23 Jul 1999 (aged 88)",
       "notes": "Ingested from RidgewayRebeccaCott.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/135491599/c-aubrey-ridgeway",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 7041,
@@ -1617,7 +1617,7 @@
       "birth_info": "unknown",
       "death_info": "1871",
       "notes": "Ingested from NewhardArbanaBirdellaRidgway.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/290416079/james-ridgeway",
-      "photo_count": 9
+      "photo_count": 8
     },
     {
       "person_id": 10442,
@@ -1713,7 +1713,7 @@
       "birth_info": "12 July 1817 Murderkill Hundred, Kent, DE",
       "death_info": "30 September 1817 Murderkill Hundred, Kent, DE",
       "notes": "",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 10426,
@@ -1881,7 +1881,7 @@
       "birth_info": "unknown",
       "death_info": "21 Jan 1901",
       "notes": "Ingested from NewhardArbanaBirdellaRidgway.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/299676081/margaret-ridgway",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 10445,
@@ -2025,7 +2025,7 @@
       "birth_info": "18 Feb 1843",
       "death_info": "30 Mar 1898 (aged 55)",
       "notes": "Ingested from CheswoldSchool.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/5128668/george-ford [Suffix 'Jr' realigned from surname field]",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 10439,
@@ -2373,7 +2373,7 @@
       "birth_info": "29 Jan 1968",
       "death_info": "17 May 1989 (aged 21)",
       "notes": "Ingested from CustisCarol&Lorraine&Parker.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/52508885/mary_ann-goff [Suffix 'Jr' realigned from surname field]",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4578,

@@ -164,24 +164,6 @@
   "photos": [
     {
       "person_id": 7491,
-      "photo_id": 2305,
-      "category": "people",
-      "title_or_caption": "Street_David_Pfamily.jpg",
-      "subject_names": "David Pfamily Street",
-      "married_surname": "Street",
-      "approximate_year": "1822",
-      "local_image_path": "assets/archive_media/people/Street_David_Pfamily.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 7491,
       "photo_id": 2328,
       "category": "people",
       "title_or_caption": "Street_David_P.jpg",

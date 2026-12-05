@@ -123,7 +123,7 @@
       "approximate_year": "1800",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 3671,
+      "person_id": null,
       "person_name": "Jane Price"
     },
     {
@@ -321,7 +321,7 @@
       "birth_info": "1820",
       "death_info": "29 Sep 1878 (aged 57\u201358)",
       "notes": "Restored connected Delmarva lineage from GEDCOM | Verified via FindAGrave: https://www.findagrave.com/memorial/147411987/eliza-ingram",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 11122,

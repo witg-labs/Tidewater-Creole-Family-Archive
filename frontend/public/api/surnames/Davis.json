@@ -4037,7 +4037,7 @@
       "approximate_year": "1970",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 10811,
+      "person_id": null,
       "person_name": "Ann Davis"
     },
     {
@@ -4787,7 +4787,7 @@
       "birth_info": "7 Dec 1860",
       "death_info": "2 Mar 1935 (aged 74)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/108036908/ann-davis (Buried at Cimeti\u00e8re Mont-Royal)",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 3170,
@@ -5423,7 +5423,7 @@
       "birth_info": "10 Sep 1900",
       "death_info": "3 Apr 1914 (aged 13)",
       "notes": "Ingested from DavisMichael.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/53111525/hunter-davis (Buried at Maple Hill Cemetery)",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 3457,
