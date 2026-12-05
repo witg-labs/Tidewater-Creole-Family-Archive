@@ -117,24 +117,6 @@
   "photos": [
     {
       "person_id": 3239,
-      "photo_id": 470,
-      "category": "people",
-      "title_or_caption": "Coker_Anna_And_Minnie_Durham_Bowen.jpg",
-      "subject_names": "Anna & Minnie Durham Bowen Coker",
-      "married_surname": "Coker",
-      "approximate_year": "2001",
-      "local_image_path": "assets/archive_media/people/Coker_Anna_And_Minnie_Durham_Bowen.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 3239,
       "photo_id": 473,
       "category": "people",
       "title_or_caption": "Coker_Carlton_And_Anna_2002.jpg",

@@ -254,26 +254,7 @@
       "rel_name": "Daniel David Durham"
     }
   ],
-  "photos": [
-    {
-      "person_id": 10486,
-      "photo_id": 528,
-      "category": "people",
-      "title_or_caption": "Coombs_Rachel.jpg",
-      "subject_names": "Rachel Coombs",
-      "married_surname": "Coombs",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Coombs_Rachel.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

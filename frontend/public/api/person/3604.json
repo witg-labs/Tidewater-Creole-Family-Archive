@@ -164,24 +164,6 @@
   "photos": [
     {
       "person_id": 3604,
-      "photo_id": 254,
-      "category": "people",
-      "title_or_caption": "Carney_Lawrence_Sr.jpg",
-      "subject_names": "Lawrence Carney Sr.",
-      "married_surname": "Carney",
-      "approximate_year": "1912",
-      "local_image_path": "assets/archive_media/people/Carney_Lawrence_Sr.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 3604,
       "photo_id": 255,
       "category": "people",
       "title_or_caption": "Carney_Lawrence_Wjr.jpg",

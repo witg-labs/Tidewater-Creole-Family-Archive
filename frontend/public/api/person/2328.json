@@ -211,24 +211,6 @@
   "photos": [
     {
       "person_id": 2328,
-      "photo_id": 314,
-      "category": "people",
-      "title_or_caption": "Carter_George_And_Charles_twins.jpg",
-      "subject_names": "George & Charles twins Carter",
-      "married_surname": "Carter",
-      "approximate_year": "1930",
-      "local_image_path": "assets/archive_media/people/Carter_George_And_Charles_twins.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 2328,
       "photo_id": 316,
       "category": "people",
       "title_or_caption": "Carter_Uncle_George_Aunt_Helen_And_Pop_Pop.jpg",

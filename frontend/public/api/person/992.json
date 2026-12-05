@@ -146,24 +146,6 @@
   "photos": [
     {
       "person_id": 992,
-      "photo_id": 69,
-      "category": "people",
-      "title_or_caption": "Alfred_Pierce_Helen_Durham_And_Enos_Pierce.jpg",
-      "subject_names": "Alfred Pierce Helen Durham & Enos Pierce",
-      "married_surname": "Alfred",
-      "approximate_year": "2015",
-      "local_image_path": "assets/archive_media/people/Alfred_Pierce_Helen_Durham_And_Enos_Pierce.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 992,
       "photo_id": 71,
       "category": "people",
       "title_or_caption": "Alfred_Pierce_Helen_Durham_And_Enos_Pierce_Collection_2.jpg",

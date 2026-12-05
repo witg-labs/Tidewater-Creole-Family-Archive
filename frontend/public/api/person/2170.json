@@ -259,24 +259,6 @@
   "photos": [
     {
       "person_id": 2170,
-      "photo_id": 231,
-      "category": "people",
-      "title_or_caption": "Carney_James_And_James_Carter.jpg",
-      "subject_names": "James & James Carter Carney",
-      "married_surname": "Carney",
-      "approximate_year": "1889",
-      "local_image_path": "assets/archive_media/people/Carney_James_And_James_Carter.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 2170,
       "photo_id": 233,
       "category": "people",
       "title_or_caption": "Carney_James_And_Kids.jpg",

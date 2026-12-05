@@ -152,26 +152,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 3703,
-      "photo_id": 313,
-      "category": "people",
-      "title_or_caption": "Carpenter_Mila_Trent.jpg",
-      "subject_names": "Mila Trent Carpenter",
-      "married_surname": "Carpenter",
-      "approximate_year": "1862",
-      "local_image_path": "assets/archive_media/people/Carpenter_Mila_Trent.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

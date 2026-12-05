@@ -183,24 +183,6 @@
   "photos": [
     {
       "person_id": 318,
-      "photo_id": 258,
-      "category": "people",
-      "title_or_caption": "Carney_Leroy_And_Millie_Durham.jpg",
-      "subject_names": "Leroy & Millie Durham Carney",
-      "married_surname": "Carney",
-      "approximate_year": "1875",
-      "local_image_path": "assets/archive_media/people/Carney_Leroy_And_Millie_Durham.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 318,
       "photo_id": 808,
       "category": "people",
       "title_or_caption": "Durham_Floyd_And_Cleo_Young.jpg",

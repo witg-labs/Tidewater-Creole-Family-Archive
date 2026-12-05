@@ -429,24 +429,6 @@
   "photos": [
     {
       "person_id": 3680,
-      "photo_id": 385,
-      "category": "people",
-      "title_or_caption": "Carty_Or_Carter_Elizabeth_A_2.jpg",
-      "subject_names": "Or Carter Elizabeth A 2 Carty",
-      "married_surname": "Carty",
-      "approximate_year": "1857",
-      "local_image_path": "assets/archive_media/people/Carty_Or_Carter_Elizabeth_A_2.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 3680,
       "photo_id": 3225,
       "category": "people",
       "title_or_caption": "Elizabeth_Carty.jpg",
