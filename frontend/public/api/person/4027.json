@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 4027,
-      "photo_id": 109,
-      "category": "people",
-      "title_or_caption": "Benon_Archie_Sr_B_1898_D_1977_Husb_Ada_Rwright_Sonof_Silas_Benon_And_Mamie_Davis.jpg",
-      "subject_names": "Son of Silas Benon & Mamie Davis Archie Benon Sr. (1898\u20131977) Husband of Ada Rwright",
-      "married_surname": "Archie Benon Sr. (1898\u20131977) Husband of Ada Rwright",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Benon_Archie_Sr_B_1898_D_1977_Husb_Ada_Rwright_Sonof_Silas_Benon_And_Mamie_Davis.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

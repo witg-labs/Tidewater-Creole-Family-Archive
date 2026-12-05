@@ -133,26 +133,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2961,
-      "photo_id": 80,
-      "category": "people",
-      "title_or_caption": "Attix_Donald_Family.jpg",
-      "subject_names": "Attix Donald Family",
-      "married_surname": "Attix",
-      "approximate_year": "1970",
-      "local_image_path": "assets/archive_media/people/Attix_Donald_Family.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

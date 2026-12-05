@@ -315,24 +315,6 @@
   "photos": [
     {
       "person_id": 4148,
-      "photo_id": 201,
-      "category": "people",
-      "title_or_caption": "Carney_Catharine_Morgan_Dean.jpg",
-      "subject_names": "Catharine Morgan Dean Carney",
-      "married_surname": "Carney",
-      "approximate_year": "1830",
-      "local_image_path": "assets/archive_media/people/Carney_Catharine_Morgan_Dean.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4148,
       "photo_id": 1669,
       "category": "people",
       "title_or_caption": "Mosley_Annie_And_Will_Morgan_2.jpg",

@@ -307,7 +307,7 @@
       "approximate_year": "2001",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5163,
+      "person_id": null,
       "person_name": "Anna Carter Durham"
     },
     {
@@ -320,7 +320,7 @@
       "approximate_year": "2001",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 3251,
+      "person_id": null,
       "person_name": "Dennis Coker"
     },
     {
@@ -346,7 +346,7 @@
       "approximate_year": "1996",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 355,
+      "person_id": null,
       "person_name": "Sarah Coker"
     },
     {
@@ -1092,7 +1092,7 @@
       "birth_info": null,
       "death_info": "1978",
       "notes": "Ingested from BloomsburyMeeting9May98.htm | FindAGrave: no match",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 3813,
@@ -1104,7 +1104,7 @@
       "birth_info": "14 December, 1889",
       "death_info": "10 Aug 1889",
       "notes": "Ingested from CarneyWilhelminaDurham.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/66896384/anna-coker",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 3976,
@@ -1200,7 +1200,7 @@
       "birth_info": "1868",
       "death_info": "1959 (aged 90\u201391)",
       "notes": "Ingested from BloomsburyMeeting9May98.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/61556360/dennis-coker",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 135,
@@ -1260,7 +1260,7 @@
       "birth_info": "2009",
       "death_info": "13 February, 1933",
       "notes": "Ingested from CokerJamesH&MaryEDurham.htm | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4113,
@@ -1272,7 +1272,7 @@
       "birth_info": "24 Aug 1858",
       "death_info": "25 Feb 1932 (aged 73)",
       "notes": "Ingested from CarterJamesHShimmy.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/193932404/elizabeth-coker",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4074,
@@ -1320,7 +1320,7 @@
       "birth_info": "22 August 1912 (Dover, Kent Co)",
       "death_info": "28 Jul 1903",
       "notes": "Ingested from CarterHopewellFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259981401/harriett-carter",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4218,
@@ -1332,7 +1332,7 @@
       "birth_info": "1 Mar 1936",
       "death_info": "11 Dec 2012 (aged 76)",
       "notes": "Ingested from CokerDonald&HarrietMorgan.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/102152620/harriett-coker",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4439,
@@ -1380,7 +1380,7 @@
       "birth_info": "14 December, 1889",
       "death_info": "1882",
       "notes": "Linked to coker-j3.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/290398243/james-coker | Linked to coker-j1.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/290398243/james-coker",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 133,
@@ -1572,7 +1572,7 @@
       "birth_info": "unknown",
       "death_info": "Dec 2020",
       "notes": "Ingested from CokerJamesH&MaryEDurham.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/228965366/mary-coker | Linked to coker-m3.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/228965366/mary-coker",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 4105,
@@ -1704,7 +1704,7 @@
       "birth_info": "18 April, 1908",
       "death_info": "26 Nov 1850",
       "notes": "Linked to coker-d2.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/288199966/sarah-coker",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 4166,

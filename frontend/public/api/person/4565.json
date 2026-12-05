@@ -117,24 +117,6 @@
   "photos": [
     {
       "person_id": 4565,
-      "photo_id": 351,
-      "category": "people",
-      "title_or_caption": "Carter_Howard_Attix.jpg",
-      "subject_names": "Howard Attix Carter",
-      "married_surname": "Carter",
-      "approximate_year": "1970",
-      "local_image_path": "assets/archive_media/people/Carter_Howard_Attix.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4565,
       "photo_id": 2487,
       "category": "people",
       "title_or_caption": "Wilson_Howard_Csr.jpg",

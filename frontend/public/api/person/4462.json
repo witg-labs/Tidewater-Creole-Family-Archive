@@ -207,26 +207,7 @@
       "rel_name": "Elias Cuff"
     }
   ],
-  "photos": [
-    {
-      "person_id": 4462,
-      "photo_id": 558,
-      "category": "people",
-      "title_or_caption": "Cuff_Arterexerses_And_Esther.jpg",
-      "subject_names": "Arterexerses & Esther Cuff",
-      "married_surname": "Cuff",
-      "approximate_year": "1886",
-      "local_image_path": "assets/archive_media/people/Cuff_Arterexerses_And_Esther.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

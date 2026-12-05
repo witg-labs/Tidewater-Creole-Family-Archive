@@ -534,7 +534,7 @@
     "death_place": "16 Jun 1863 (aged 84\u201385)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Jim_Cameron_John_2008_Near_Yosemite.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Jim_Cameron_John_2008_Near_Yosemite_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -858,7 +858,7 @@
     "death_place": "1882",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_James_Ted_And_Marty.jpg",
+    "primary_photo": "assets/archive_media/people/Robert_James_Coker.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -1938,7 +1938,7 @@
     "death_place": "28 May 2008 (aged 79)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Ann_Dean.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Mary_Ann_Dean_4.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -2154,7 +2154,7 @@
     "death_place": "18 Oct 2004 (aged 52)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Harriett_Durham_3.jpg",
+    "primary_photo": "assets/archive_media/people/Carney_Harriett_Durham_5.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -2262,7 +2262,7 @@
     "death_place": "24 Aug 2001 (aged 54)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Leroy_And_Millie_Durham.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Floyd_And_Cleo_Young.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -2657,8 +2657,8 @@
     "birth_place": "18 April, 1908",
     "death_place": "26 Nov 1850",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Marian_Paige_Lonnie_And_Sarah.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -5898,7 +5898,7 @@
     "death_place": "unknown",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Benon_Archie_Jr_And_Betty_Benon_And_Mildred_Benon_And_Ada_Wright_Benon_And_Ron_V.jpg",
+    "primary_photo": "assets/archive_media/people/Survey_238_A.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -6438,7 +6438,7 @@
     "death_place": "",
     "dataset": "moors_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Alfred_Pierce_Helen_Durham_And_Enos_Pierce.jpg",
+    "primary_photo": "assets/archive_media/people/Alfred_Pierce_Helen_Durham_And_Enos_Pierce_Collection_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -9156,7 +9156,7 @@
     "death_place": "1871",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_James_And_James_Carter.jpg",
+    "primary_photo": "assets/archive_media/people/Carney_James_And_Kids.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -9606,7 +9606,7 @@
     "death_place": "Apr. 9, 1887",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "primary_photo": "assets/archive_media/people/Carney_Herber_And_Sarah_Pierce.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 7
@@ -10002,7 +10002,7 @@
     "death_place": "July 25, 1848",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Cuff_Elmer_Martha_Ann_Durham_Daughters.jpg",
+    "primary_photo": "assets/archive_media/people/Cuff_Elmer_Martha_Ann_Durham_Daughters.png",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -11226,7 +11226,7 @@
     "death_place": "14 Apr 1877 (aged 78\u201379)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_George_And_Charles_twins.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Uncle_George_Aunt_Helen_And_Pop_Pop.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -15167,8 +15167,8 @@
     "birth_place": "3 Nov 1926",
     "death_place": "3 Nov 1929 (aged 3)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Attix_Donald_Family.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -15203,8 +15203,8 @@
     "birth_place": "",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Beckett_Wkenny_And_Mary_Carter.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -15275,8 +15275,8 @@
     "birth_place": "",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_John_And_Mabel_Mosley_And_Others.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -15654,7 +15654,7 @@
     "death_place": "7 May 1915 (aged 63)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Clark_Louise_Wright_And_Dau_Anna.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Harmon_Wright_Ladies.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -15924,7 +15924,7 @@
     "death_place": "1978",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Anna_And_Minnie_Durham_Bowen.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Carlton_And_Anna_2002.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -16103,8 +16103,8 @@
     "birth_place": "1868",
     "death_place": "1959 (aged 90\u201391)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Dennis_And_Richard_Gilbert_And_Nheite.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -16212,7 +16212,7 @@
     "death_place": "1 Jan 1929 (aged 88)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Bard_Benjamin_And_John_And_Doris_Mom_And_Robert_And_Jackie.jpg",
+    "primary_photo": "assets/archive_media/people/Bard_John_Uncle_John.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -16265,8 +16265,8 @@
     "birth_place": "2 Apr 1859",
     "death_place": "17 Aug 1926 (aged 67)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Bard_Louise_Johnson.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -17166,7 +17166,7 @@
     "death_place": "May 15, 1913",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_George_Family.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_George_E_1960.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -17256,7 +17256,7 @@
     "death_place": "9 January, 1931",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Dorothy_Eleanor_2002.jpg",
+    "primary_photo": "assets/archive_media/people/Carney_Garland_And_Eleanor_1996.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -17832,7 +17832,7 @@
     "death_place": "1889 (aged 71\u201372)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Lawrence_Sr.jpg",
+    "primary_photo": "assets/archive_media/people/Carney_Lawrence_Wjr.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18048,7 +18048,7 @@
     "death_place": "8 Apr 2019 (aged 89)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carty_Or_Carter_Elizabeth_A_2.jpg",
+    "primary_photo": "assets/archive_media/people/Elizabeth_Carty.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -18155,8 +18155,8 @@
     "birth_place": "20 Feb 1996",
     "death_place": "2 Jul 2012 (aged 16)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carpenter_Mila_Trent.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18191,8 +18191,8 @@
     "birth_place": "1851",
     "death_place": "4 Feb 1856 (aged 4\u20135)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Shad_And_Mary_Jane_Carty_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18263,8 +18263,8 @@
     "birth_place": "",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Joseph_And_Kelly_Ann.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18570,7 +18570,7 @@
     "death_place": "3 Aug 1893 (aged 0\u20131)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "primary_photo": "assets/archive_media/people/Carney_Herber_And_Sarah_Pierce.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -18696,7 +18696,7 @@
     "death_place": "10 Aug 1889",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Anna_And_Minnie_Durham_Bowen.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Carlton_And_Anna_2002.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18732,7 +18732,7 @@
     "death_place": "1958 (aged 68\u201369)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Jim_Cameron_John_2008_Near_Yosemite.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Jim_Cameron_John_2008_Near_Yosemite_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -19002,7 +19002,7 @@
     "death_place": "1835",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_John_Cyrus_2.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_John_Cyrus_CW.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -19074,7 +19074,7 @@
     "death_place": "5 Jun 1863 (aged 9\u201310)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Calvin_And_Betty_1997.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Calvin_And_Betty_2002.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -19613,8 +19613,8 @@
     "birth_place": "",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Joseph_And_Kelly_Ann.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -20028,7 +20028,7 @@
     "death_place": "28 Jul 1903",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_5.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20153,8 +20153,8 @@
     "birth_place": "1814",
     "death_place": "18 Jun 1851 (aged 36\u201337)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Benon_Archie_Sr_B_1898_D_1977_Husb_Ada_Rwright_Sonof_Silas_Benon_And_Mamie_Davis.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20171,8 +20171,8 @@
     "birth_place": "10 Oct 1905",
     "death_place": "9 Jul 1969 (aged 63)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Benon_Archie_Sr_B_1898_D_1977_Husb_Ada_Rwright_Sonof_Silas_Benon_And_Mamie_Davis.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20802,7 +20802,7 @@
     "death_place": "25 Feb 1932 (aged 73)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Elizabeth_Durham.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Rev_Roland_ridgeway_Elizabeth_Flossie_ridgeway_Benjamin_F.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -21036,7 +21036,7 @@
     "death_place": "7 Aug 1983 (aged 75)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Catharine_Morgan_Dean.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Annie_And_Will_Morgan_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -21558,7 +21558,7 @@
     "death_place": "11 Dec 2012 (aged 76)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_5.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -21612,7 +21612,7 @@
     "death_place": "Dec 2020",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Ann_Dean.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Mary_Ann_Dean_4.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -21630,7 +21630,7 @@
     "death_place": "13 February, 1933",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Elizabeth_Durham.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Rev_Roland_ridgeway_Elizabeth_Flossie_ridgeway_Benjamin_F.jpg",
     "has_obituary": true,
     "has_citations": true,
     "connections_count": 4
@@ -22656,7 +22656,7 @@
     "death_place": "17 March, 1929",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Calvin_And_Betty_1997.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Calvin_And_Betty_2002.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -22710,7 +22710,7 @@
     "death_place": "22 Jan 1946 (aged 81\u201382)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Conley_Alice_And_B_And_Dterry.jpg",
+    "primary_photo": "assets/archive_media/people/Conley_Alice_Morgan_And_Husband.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -22727,8 +22727,8 @@
     "birth_place": "",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Cuff_Leonard.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 18
@@ -23087,8 +23087,8 @@
     "birth_place": "unknown",
     "death_place": "Nov 1829",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Cuff_Arterexerses_And_Esther.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -23448,7 +23448,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coursey_Amos.jpg",
+    "primary_photo": "assets/archive_media/people/Coursey_Cecilia_And_Kids.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -23592,7 +23592,7 @@
     "death_place": "12 Nov 1948 (aged 77)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Collins_Joseph_And_Lillian_2002.jpg",
+    "primary_photo": "assets/archive_media/people/Wilson_Lillian_Mae_1935.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -23880,7 +23880,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Howard_Attix.jpg",
+    "primary_photo": "assets/archive_media/people/Wilson_Howard_Csr.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -24546,7 +24546,7 @@
     "death_place": "11 Jan 1874",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Ann_Dean.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Mary_Ann_Dean_4.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -26058,7 +26058,7 @@
     "death_place": "1917 (aged 67\u201368)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Elizabeth_Durham.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Laura_Gert_Anna_Mary.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -26994,7 +26994,7 @@
     "death_place": "1978",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Anna_And_Minnie_Durham_Bowen.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Anna_And_SV.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -28686,7 +28686,7 @@
     "death_place": "1970 (aged 80\u201381)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Anna_And_Minnie_Durham_Bowen.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Anna_And_SV.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 8
@@ -30162,7 +30162,7 @@
     "death_place": "9 Jun 1871 (aged 77\u201378)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "primary_photo": "assets/archive_media/people/Handsor_Sarah_Sammons_3.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -34986,7 +34986,7 @@
     "death_place": "1906",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Donald_And_Harriet_Morgan.jpg",
+    "primary_photo": "assets/archive_media/people/Coker_Harriet_Morgan_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -37560,7 +37560,7 @@
     "death_place": "1781",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -38910,7 +38910,7 @@
     "death_place": "1865 (aged 44\u201345)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "primary_photo": "assets/archive_media/people/Handsor_Sarah_Sammons_3.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -39234,7 +39234,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Mary_Elizabeth_Durham.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Mary_Eliz_Jackson.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 41
@@ -41988,7 +41988,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Clark_Louise_Wright_And_Dau_Anna.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Harmon_Wright_Ladies.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -42491,8 +42491,8 @@
     "birth_place": "1885",
     "death_place": "23 Oct 1914 (aged 28\u201329)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Regina.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -43050,7 +43050,7 @@
     "death_place": "28 Jun 1902 (aged 1)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wilson_Howard_Cfamily_1930.jpg",
+    "primary_photo": "assets/archive_media/people/Wilson_Howard_And_Grace_And_Hcjr.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -50592,7 +50592,7 @@
     "death_place": "May 15, 1913",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_George_E_And_Annie_Mosley_90_Th.jpg",
+    "primary_photo": "assets/archive_media/people/Hansley_George_And_Maude_Mosley.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -51653,8 +51653,8 @@
     "birth_place": "13 October 1813 Sussex County, Delaware, United States of America",
     "death_place": "16 April 1896 Gloucester City, Camden County, New Jersey, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -54569,8 +54569,8 @@
     "birth_place": "abt 1921 Georgia",
     "death_place": "1 Jan 1999 Dayton, Montgomery, Ohio, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Clark_Louise_Wright_And_Dau_Anna.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -55884,7 +55884,7 @@
     "death_place": "1900 Broadkiln Hundred, Sussex County, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Rev_Roland_ridgeway_Elizabeth_Flossie_ridgeway_Benjamin_F.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_1.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -55974,7 +55974,7 @@
     "death_place": "22 Apr 1919 Dover, Kent, Delaware, United States",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -56172,7 +56172,7 @@
     "death_place": "3 May 1845",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coker_Rev_Roland_ridgeway_Elizabeth_Flossie_ridgeway_Benjamin_F.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_1.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -56405,8 +56405,8 @@
     "birth_place": "21 Mar 1905",
     "death_place": "12 Jan 1993 (aged 87)",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Coombs_Rachel.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -57810,7 +57810,7 @@
     "death_place": "27 December 2022 Dover, Kent County, Delaware, United States of America",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_James_H_And_Marian_Delores_Durham_Wedding.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_James_E_And_Harriet_6_Kids.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -57864,7 +57864,7 @@
     "death_place": "24 Jun 1920 (aged 9 months)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_James_H_And_Marian_Delores_Durham_Wedding.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_James_E_And_Harriet_6_Kids.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -64056,7 +64056,7 @@
     "death_place": "d. 1967",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Jim_Cameron_John_2008_Near_Yosemite.jpg",
+    "primary_photo": "assets/archive_media/people/Carter_Jim_Cameron_John_2008_Near_Yosemite_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2

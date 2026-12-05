@@ -1,6 +1,6 @@
 {
   "identifier": "562",
-  "person_id": 4406,
+  "person_id": null,
   "person_name": "Leonard Cuff",
   "title": "Leonard Cuff",
   "document_type": "Portrait Photo",
@@ -11,14 +11,13 @@
   "citation": "\"Leonard Cuff.\" Historical Document Record (1828). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Cuff_Leonard.jpg",
-  "line_count": 14,
-  "word_count": 78,
+  "line_count": 13,
+  "word_count": 70,
   "lines": [
     "DOCUMENT TITLE: Leonard Cuff",
     "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1828",
-    "PRIMARY SUBJECT / PERSON: Leonard Cuff (Profile #4406)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #562"
   ],
-  "full_text": "DOCUMENT TITLE: Leonard Cuff\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1828\nPRIMARY SUBJECT / PERSON: Leonard Cuff (Profile #4406)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_CuffLeonard.jpg\nLineage / Surnames Documented: Cuff\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #562",
+  "full_text": "DOCUMENT TITLE: Leonard Cuff\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1828\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_CuffLeonard.jpg\nLineage / Surnames Documented: Cuff\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #562",
   "clean_html": null
 }

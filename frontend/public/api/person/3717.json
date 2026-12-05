@@ -96,26 +96,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 3717,
-      "photo_id": 248,
-      "category": "people",
-      "title_or_caption": "Carney_Joseph_And_Kelly_Ann.jpg",
-      "subject_names": "Joseph & Kelly Ann Carney",
-      "married_surname": "Carney",
-      "approximate_year": "1904",
-      "local_image_path": "assets/archive_media/people/Carney_Joseph_And_Kelly_Ann.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

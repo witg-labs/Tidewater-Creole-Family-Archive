@@ -173,24 +173,6 @@
   "photos": [
     {
       "person_id": 10447,
-      "photo_id": 507,
-      "category": "people",
-      "title_or_caption": "Coker_Rev_Roland_ridgeway_Elizabeth_Flossie_ridgeway_Benjamin_F.jpg",
-      "subject_names": "Rev Roland ridgeway Elizabeth Flossie ridgeway Benjamin F Coker",
-      "married_surname": "Coker",
-      "approximate_year": "1920",
-      "local_image_path": "assets/archive_media/people/Coker_Rev_Roland_ridgeway_Elizabeth_Flossie_ridgeway_Benjamin_F.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 10447,
       "photo_id": 2115,
       "category": "tombstones",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_1.jpg",

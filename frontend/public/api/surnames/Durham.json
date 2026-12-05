@@ -1191,7 +1191,7 @@
       "approximate_year": "2015",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 992,
+      "person_id": null,
       "person_name": "Alfred Durham"
     },
     {
@@ -1256,7 +1256,7 @@
       "approximate_year": "2001",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5163,
+      "person_id": null,
       "person_name": "Anna Carter Durham"
     },
     {
@@ -3490,7 +3490,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Moor/Nanticoke lineage record - Durham cluster | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 2568,
@@ -3610,7 +3610,7 @@
       "birth_info": null,
       "death_info": "July 25, 1848",
       "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 5163,
@@ -3622,7 +3622,7 @@
       "birth_info": null,
       "death_info": "1978",
       "notes": "Ingested from DurhamReunion1996HiRes.htm | FindAGrave: no match",
-      "photo_count": 9
+      "photo_count": 8
     },
     {
       "person_id": 5504,
@@ -3634,7 +3634,7 @@
       "birth_info": "1889",
       "death_info": "1970 (aged 80\u201381)",
       "notes": "Ingested from DurhamJEH&Harriett.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/71785622/anna-durham",
-      "photo_count": 9
+      "photo_count": 8
     },
     {
       "person_id": 5482,
@@ -4366,7 +4366,7 @@
       "birth_info": "2009",
       "death_info": "13 February, 1933",
       "notes": "Ingested from CokerJamesH&MaryEDurham.htm | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4113,
@@ -4378,7 +4378,7 @@
       "birth_info": "24 Aug 1858",
       "death_info": "25 Feb 1932 (aged 73)",
       "notes": "Ingested from CarterJamesHShimmy.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/193932404/elizabeth-coker",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 5051,
@@ -4798,7 +4798,7 @@
       "birth_info": "2 Oct 1952",
       "death_info": "18 Oct 2004 (aged 52)",
       "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/62938755/harriett-durham",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 9843,
@@ -5014,7 +5014,7 @@
       "birth_info": "17 Sep 1919",
       "death_info": "24 Jun 1920 (aged 9 months)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/284308180/james-durham",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 5621,
@@ -5038,7 +5038,7 @@
       "birth_info": "8 September 1938 Dover, Kent County, Delaware, United States of America",
       "death_info": "27 December 2022 Dover, Kent County, Delaware, United States of America",
       "notes": "",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 2854,
@@ -5302,7 +5302,7 @@
       "birth_info": "11 Jun 1947",
       "death_info": "24 Aug 2001 (aged 54)",
       "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/114734576/leroy-durham",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 5026,
@@ -5806,7 +5806,7 @@
       "birth_info": "1849",
       "death_info": "1917 (aged 67\u201368)",
       "notes": "Ingested from DurhamBenjaminR&AnnaFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/228935118/mary-durham | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/228935118/mary-durham",
-      "photo_count": 6
+      "photo_count": 5
     },
     {
       "person_id": 4225,
@@ -5818,7 +5818,7 @@
       "birth_info": "unknown",
       "death_info": "Dec 2020",
       "notes": "Ingested from CokerJamesH&MaryEDurham.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/228965366/mary-coker | Linked to coker-m3.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/228965366/mary-coker",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 2672,
@@ -6250,7 +6250,7 @@
       "birth_info": "21 Mar 1905",
       "death_info": "12 Jan 1993 (aged 87)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/127766326/rachel-durham",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 2317,
