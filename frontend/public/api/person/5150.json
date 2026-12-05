@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 5150,
-      "photo_id": 798,
-      "category": "people",
-      "title_or_caption": "Durham_Emma_And_Milton_Mosley.jpg",
-      "subject_names": "Emma & Milton Mosley Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1893",
-      "local_image_path": "assets/archive_media/people/Durham_Emma_And_Milton_Mosley.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

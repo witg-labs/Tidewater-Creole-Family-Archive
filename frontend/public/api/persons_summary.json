@@ -498,7 +498,7 @@
     "death_place": "1928 (aged 3\u20134)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Ben_And_Anna_And_Kids.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Ben_And_Sally_Green.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -1362,7 +1362,7 @@
     "death_place": "1933 (aged 61\u201362)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Desc_John_Durham_Muncey.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_John_B_1737_Muncey_2.jpg",
     "has_obituary": true,
     "has_citations": true,
     "connections_count": 3
@@ -1379,8 +1379,8 @@
     "birth_place": "1842",
     "death_place": "1844 (aged 1\u20132)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Ned_And_Gladys_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -1649,8 +1649,8 @@
     "birth_place": "18 Sep 1885",
     "death_place": "20 Nov 1953 (aged 68)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Daniel_And_June.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -2352,7 +2352,7 @@
     "death_place": "24 Oct 2024 (aged 81)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Desc_John_Durham_Muncey.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_John_B_1737_Muncey_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -2694,7 +2694,7 @@
     "death_place": "11 Sep 1961 (aged 69)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hall_Jeanie_Mosley.jpg",
+    "primary_photo": "assets/archive_media/family_trees/Mosley_Clara_Jean_Ancestry.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -3773,8 +3773,8 @@
     "birth_place": "Jan 1821",
     "death_place": "1910 (aged 88\u201389)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Rebecca_Jackson.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -4763,8 +4763,8 @@
     "birth_place": "",
     "death_place": "d. 1787",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Ned_And_Gladys_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -5160,7 +5160,7 @@
     "death_place": "14 Dec 2008 (aged 76)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Desc_John_Durham_Muncey.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_John_B_1737_Muncey_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -5628,7 +5628,7 @@
     "death_place": "",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Eliza_Jane.jpg",
+    "primary_photo": "assets/archive_media/people/Johnson_Eliza_Ann_Harmon_4.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -6006,7 +6006,7 @@
     "death_place": "",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harman_Vina_Harmon.jpg",
+    "primary_photo": "assets/archive_media/people/Harmon_Captain_Ephraim_Charles.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -7103,8 +7103,8 @@
     "birth_place": "1842",
     "death_place": "3 May 1872 (aged 29\u201330)",
     "dataset": "moors_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Emanuel.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -7482,7 +7482,7 @@
     "death_place": "26 Nov 1919 (aged 86)",
     "dataset": "smithsonian_nmai_speck",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Eliza_Jane.jpg",
+    "primary_photo": "assets/archive_media/people/Harmon_Sarah_Jane_Sockum.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -10146,7 +10146,7 @@
     "death_place": "14 Sep 1854 (aged 52\u201353)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Handsor_Sarah_Sammons_4.jpg",
+    "primary_photo": "assets/archive_media/people/Sammons_Ben_And_Sarah_Miller.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -11874,7 +11874,7 @@
     "death_place": "11 Jan. 1871",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Fleming_And_Kemp.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Greensbury_Sarah_Durham.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 24
@@ -13746,7 +13746,7 @@
     "death_place": "1970 (aged 66\u201367)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Elsie_Dean.jpg",
+    "primary_photo": "assets/archive_media/documents/Wilson_Elsie_Mdurham_SocialSecurity_Application.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -13980,7 +13980,7 @@
     "death_place": "1977 (aged 11\u201312)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Anna_M.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Ben_And_Anna_And_Kids.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -14232,7 +14232,7 @@
     "death_place": "16 Jul 1883 (aged 66\u201367)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Edward_Enoch_1940_S.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Enoch_And_Geneva.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -15060,7 +15060,7 @@
     "death_place": "8 Jul 1935 (aged 28)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Eunice_Nicey_Wright.jpg",
+    "primary_photo": "assets/archive_media/documents/Wright_Charles_E_Blount_DC_1946_Phila_DeathCertificate.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -16050,7 +16050,7 @@
     "death_place": "14 Feb 1876 (aged 39\u201340)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Carolyn_And_William_Parish_And_Dau.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Mrs_William_In_Fur.jpg",
     "has_obituary": true,
     "has_citations": true,
     "connections_count": 3
@@ -17958,7 +17958,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ellis_Dee_Grad.jpg",
+    "primary_photo": "assets/archive_media/people/Ellis_Dena.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -19938,7 +19938,7 @@
     "death_place": "11 Jan. 1871",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Fleming_And_Kemp.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Greensbury_Sarah_Durham.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -20712,7 +20712,7 @@
     "death_place": "1913 (aged 64\u201365)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Desc_John_Durham_Muncey.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_John_B_1737_Muncey_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -22800,7 +22800,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Laura_Gert_Anna_Mary.jpg",
+    "primary_photo": "assets/archive_media/people/Pierce_Gladys_Eleanor_Mary_Sadie.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -23142,7 +23142,7 @@
     "death_place": "unknown",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Libby_And_Bobby.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -24708,7 +24708,7 @@
     "death_place": "27 May 1865 (aged less than 1 month)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Dean_Robert.jpg",
+    "primary_photo": "assets/archive_media/people/Robert_Dean.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -24815,8 +24815,8 @@
     "birth_place": "1809",
     "death_place": "26 Dec 1862 (aged 52\u201353)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Rock_And_Sabrina_And_Son.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -25320,7 +25320,7 @@
     "death_place": "11 Jan. 1871",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Carolyn_And_William_Parish_And_Dau.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Mrs_William_In_Fur.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -25661,8 +25661,8 @@
     "birth_place": "1913",
     "death_place": "13 Mar 1979 (aged 65\u201366)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Dean_Robert_Bernard.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -25716,7 +25716,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Dean_Robert.jpg",
+    "primary_photo": "assets/archive_media/people/Dean_Robert_Bernard.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -25824,7 +25824,7 @@
     "death_place": "7 Jul 1914 (aged 39\u201340)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Henry_And_Joan_Casey_5.jpg",
+    "primary_photo": "assets/archive_media/people/Mc_Henry_Jeremy_David_Jr.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -26597,8 +26597,8 @@
     "birth_place": "23 Dec 1921",
     "death_place": "16 Dec 1994 (aged 72)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Robert_Elisha_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -26921,8 +26921,8 @@
     "birth_place": "1913",
     "death_place": "31 Oct 2006 (aged 92\u201393)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Emma_And_Milton_Mosley.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -26940,7 +26940,7 @@
     "death_place": "Jan 1909",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Fleming_And_Kemp.jpg",
+    "primary_photo": "assets/archive_media/people/Ridgeway_Greensbury_Sarah_Durham.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -26976,7 +26976,7 @@
     "death_place": "10 Sep 2010 (aged 96)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Mahala_Songo.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Nehemiah_Unretouched.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -27767,8 +27767,8 @@
     "birth_place": "5 Mar 1892",
     "death_place": "6 Aug 1966 (aged 74)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Rock_And_Sabrina_And_Son.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -27840,7 +27840,7 @@
     "death_place": "Mar 2013",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
+    "primary_photo": "assets/archive_media/people/Holder_David.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -28020,7 +28020,7 @@
     "death_place": "19 Jun 1993 (aged 73)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
+    "primary_photo": "assets/archive_media/people/Holder_David.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -28380,7 +28380,7 @@
     "death_place": "27 Jan 1959 (aged 74\u201375)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Libby_And_Bobby.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -29136,7 +29136,7 @@
     "death_place": "Mar 1881",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Faulkner_Larry_And_Greer.jpg",
+    "primary_photo": "assets/archive_media/people/Faulkner_Long_Tall_Lean_Larry_Dean.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -29226,7 +29226,7 @@
     "death_place": "19 December, 1940 (Wilmington on 19 December, 1940)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Faulkner_Theresa_Dean.jpg",
+    "primary_photo": "assets/archive_media/people/Faulkner_Theresa_Dean_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -29280,7 +29280,7 @@
     "death_place": "17 Jul 1916",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Faulkner_Larry_And_Greer.jpg",
+    "primary_photo": "assets/archive_media/people/Faulkner_Long_Tall_Lean_Larry_Dean.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -29730,7 +29730,7 @@
     "death_place": "1933",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Gaines_John_And_Charlote_1996.jpg",
+    "primary_photo": "assets/archive_media/people/Gaines_John_And_Charlotte_Familybeard_Mc_Natt_2002.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -29748,7 +29748,7 @@
     "death_place": "12 Dec 1935 (aged 50\u201351)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Gaines_John_And_Charlote_1996.jpg",
+    "primary_photo": "assets/archive_media/people/Gaines_John_And_Charlotte_Familybeard_Mc_Natt_2002.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -31349,8 +31349,8 @@
     "birth_place": "14 May, 1854 (Gloucester City on 14 May, 1854 and died on 6 Sept)",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Sarah_Jane_Sockum.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -31421,8 +31421,8 @@
     "birth_place": "Aug 1856",
     "death_place": "21 Dec 1870 (aged 14)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Rebecca_Jackson.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -31871,8 +31871,8 @@
     "birth_place": "7 Feb 1926",
     "death_place": "14 Aug 2008 (aged 82)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hilton_Gladys_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -31890,7 +31890,7 @@
     "death_place": "22 Sep 1879 (aged 68\u201369)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Ned_And_Gladys_Dean.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Orda_Adurham.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -31943,8 +31943,8 @@
     "birth_place": "26 Jan 1909",
     "death_place": "15 Mar 1983 (aged 74)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hobson_Agnas_Loatman.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -31997,8 +31997,8 @@
     "birth_place": "1 Aug 1790",
     "death_place": "24 Sep 1867 (aged 77)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Sarah_Jane_Sockum.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 11
@@ -32663,8 +32663,8 @@
     "birth_place": "unknown",
     "death_place": "9 Oct 1915",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Whenry_And_Janet_1.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -33510,7 +33510,7 @@
     "death_place": "13 May 1956 (aged 67)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Holder_Jess_And_Ellen.jpg",
+    "primary_photo": "assets/archive_media/people/Holder_Jess_And_Ellen_3.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -35454,7 +35454,7 @@
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Emma_And_Milton_Mosley.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Charles_Milton_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -39521,8 +39521,8 @@
     "birth_place": "7 Oct 1898",
     "death_place": "21 Oct 1961 (aged 63)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hansley_Nehemiah.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -42510,7 +42510,7 @@
     "death_place": "15 May 1972 (aged less than 1 month)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_And_Terry_8_3.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -46559,8 +46559,8 @@
     "birth_place": "1823",
     "death_place": "25 Mar 1905 (aged 81\u201382)",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Wm_Hjr_And_Bea_And_Robt_Sr_2.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -49584,7 +49584,7 @@
     "death_place": "20 june 1764 Greenwich Cumberland New Jersey",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Handsor_Sarah_Sammons_4.jpg",
+    "primary_photo": "assets/archive_media/people/Sammons_Ben_And_Sarah_Miller.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -49781,8 +49781,8 @@
     "birth_place": "3 Oct 1878 Millsboro, Indian, River, Hundred, Sussex County, Delaware, USA",
     "death_place": "21 Jan 1929 Georgetown, Sussex County, Delaware, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Elincoln.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -50088,7 +50088,7 @@
     "death_place": "1837 Knox Co IN",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Carolyn_And_William_Parish_And_Dau.jpg",
+    "primary_photo": "assets/archive_media/people/Parrish_William_Mabins.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -50430,7 +50430,7 @@
     "death_place": "7 Nov 1892 Kent Co, De, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Elincoln.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Nora_And_Morris_Bessie.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -52698,7 +52698,7 @@
     "death_place": "8 Jun 1906 (aged 67\u201368)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Eliza_Jane.jpg",
+    "primary_photo": "assets/archive_media/people/Johnson_Eliza_Ann_Harmon_4.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -55362,7 +55362,7 @@
     "death_place": "1743 Sussex, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Carolyn_And_William_Parish_And_Dau.jpg",
+    "primary_photo": "assets/archive_media/people/Parrish_William_Mabins.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -55380,7 +55380,7 @@
     "death_place": "24 April 1705 Lewes Hundred, Sussex, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Carolyn_And_William_Parish_And_Dau.jpg",
+    "primary_photo": "assets/archive_media/people/Parrish_William_Mabins.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -55524,7 +55524,7 @@
     "death_place": "10 Jun 1946 Millsboro, Sussex, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hart_Bill_And_Gloria_Mosley.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_William_Du_Pont.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -55559,8 +55559,8 @@
     "birth_place": "08 Apr1677 port royal, Bermuda",
     "death_place": "1754 Little Creek, Kent, Delaware, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Daniel_And_June.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 17
@@ -56441,8 +56441,8 @@
     "birth_place": "1718 Little Creek Hundred, Kent County, Delaware, USA",
     "death_place": "13 May 1786 Little Creek Hundred, Kent County, Delaware, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Daniel_And_June.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -56460,7 +56460,7 @@
     "death_place": "13 May 1788 Little Creek, Kent, Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Desc_John_Durham_Muncey.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_John_B_1737_Muncey_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -57576,7 +57576,7 @@
     "death_place": "28 Jun 1980 (aged 57)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hall_Howard.jpg",
+    "primary_photo": "assets/archive_media/documents/1930_Howard_Mosley_121476947.json",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 7
@@ -58476,7 +58476,7 @@
     "death_place": "1990 (aged 78\u201379)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hart_Bill_And_Gloria_Mosley.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_William_Du_Pont.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 7
@@ -64164,7 +64164,7 @@
     "death_place": "d. 1965",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Delores_And_Iona_Durham_1996.jpg",
+    "primary_photo": "assets/archive_media/people/Harmon_Helen_R_And_Kids.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0

@@ -709,7 +709,7 @@
       "approximate_year": "1999",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 10795,
+      "person_id": null,
       "person_name": "William C Mosley"
     },
     {
@@ -761,7 +761,7 @@
       "approximate_year": "1997",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 359,
+      "person_id": null,
       "person_name": "Clara F. Mosley"
     },
     {
@@ -3181,7 +3181,7 @@
       "birth_info": "22 Jul 1892",
       "death_info": "11 Sep 1961 (aged 69)",
       "notes": "Linked to jacksnr2.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/269726266/clara-mosley",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 2705,
@@ -3457,7 +3457,7 @@
       "birth_info": "abt 1824 Sussex Co, De, USA",
       "death_info": "7 Nov 1892 Kent Co, De, USA",
       "notes": "",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 9482,
@@ -3577,7 +3577,7 @@
       "birth_info": "1913",
       "death_info": "31 Oct 2006 (aged 92\u201393)",
       "notes": "Ingested from DurhamEmma.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/87161005/emma-mosley",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 3922,
@@ -3829,7 +3829,7 @@
       "birth_info": "3 Dec 1922",
       "death_info": "28 Jun 1980 (aged 57)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/209362562/howard-mosley",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 154,
@@ -4465,7 +4465,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from MosleyCharlesMilton.htm | FindAGrave: no match",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 6362,
@@ -4861,7 +4861,7 @@
       "birth_info": "unknown",
       "death_info": "Jan 1909",
       "notes": "Ingested from DurhamNehemiah.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/173720455/sarah-durham | Ingested from MosleyGeoffrey&Lulu.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/173720455/sarah-durham | Linked to hansr-s1.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/173720455/sarah-durham",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 6735,
@@ -4885,7 +4885,7 @@
       "birth_info": "1 Aug 1790",
       "death_info": "24 Sep 1867 (aged 77)",
       "notes": "Ingested from HarmonSisters&Brothers&Jackson2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/77789464/sarah-harmon | Ingested from HarmonIsaacW&SarahSockum.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/77789464/sarah-harmon | Spouse of John W. Thompson; Mother of Snowden Asher & Bartholomew Thompson | Verified via FindAGrave: https://www.findagrave.com/memorial/77789464/sarah-harmon",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 6105,
@@ -5029,7 +5029,7 @@
       "birth_info": "1911",
       "death_info": "1990 (aged 78\u201379)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/191208007/william-mosley",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 10391,
@@ -5041,7 +5041,7 @@
       "birth_info": "11 Oct 1911 Millsboro, Sussex, Delaware, USA",
       "death_info": "10 Jun 1946 Millsboro, Sussex, Delaware, USA",
       "notes": "",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 1055,

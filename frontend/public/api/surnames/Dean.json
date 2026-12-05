@@ -228,7 +228,7 @@
       "approximate_year": "1925",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5580,
+      "person_id": null,
       "person_name": "Lawrence Faulkner"
     },
     {
@@ -722,7 +722,7 @@
       "approximate_year": "1830",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 4682,
+      "person_id": null,
       "person_name": "Robert Bernard Jack Dean"
     },
     {
@@ -1000,7 +1000,7 @@
       "birth_info": "1913",
       "death_info": "13 Mar 1979 (aged 65\u201366)",
       "notes": "Ingested from DeanRobertBurton.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/212929000/bernard-dean",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7290,
@@ -1192,7 +1192,7 @@
       "birth_info": "unknown",
       "death_info": "17 Jul 1916",
       "notes": "Ingested from FaulknerLawrenceDean.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/56254773/f-dean",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 5578,
@@ -1276,7 +1276,7 @@
       "birth_info": "7 Feb 1926",
       "death_info": "14 Aug 2008 (aged 82)",
       "notes": "Ingested from HiltonGladysDean.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/240331523/hilton-cecil-dean",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 165,
@@ -1288,7 +1288,7 @@
       "birth_info": "1842",
       "death_info": "1844 (aged 1\u20132)",
       "notes": "Linked to dean-j1.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/227880084/james-dean",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 613,
@@ -1300,7 +1300,7 @@
       "birth_info": null,
       "death_info": "d. 1787",
       "notes": "Linked to probt-d1.htm | FindAGrave: no match [Suffix 'Sr' realigned from surname field]",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 2361,
@@ -1624,7 +1624,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from DeanRobertBurton.htm | FindAGrave: no match",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 4682,
@@ -1636,7 +1636,7 @@
       "birth_info": "May 1865",
       "death_info": "27 May 1865 (aged less than 1 month)",
       "notes": "Ingested from DeanRobert&Family.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/66366438/robert-dean | Linked to dean-r2.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/66366438/robert-dean | Linked to dean-r.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/66366438/robert-dean",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 4610,

@@ -242,24 +242,6 @@
   "photos": [
     {
       "person_id": 790,
-      "photo_id": 1143,
-      "category": "people",
-      "title_or_caption": "Harman_Vina_Harmon.jpg",
-      "subject_names": "Vina Harmon Harman",
-      "married_surname": "Harman",
-      "approximate_year": "1804",
-      "local_image_path": "assets/archive_media/people/Harman_Vina_Harmon.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 790,
       "photo_id": 1156,
       "category": "people",
       "title_or_caption": "Harmon_Captain_Ephraim_Charles.jpg",

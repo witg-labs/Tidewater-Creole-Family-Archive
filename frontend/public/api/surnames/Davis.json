@@ -3686,7 +3686,7 @@
       "approximate_year": "2001",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 4785,
+      "person_id": null,
       "person_name": "Sabrina Berkley Davis"
     },
     {
@@ -3725,7 +3725,7 @@
       "approximate_year": "2000",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 7960,
+      "person_id": null,
       "person_name": "Terry Wilson Davis"
     },
     {
@@ -3946,7 +3946,7 @@
       "approximate_year": "1993",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 8591,
+      "person_id": null,
       "person_name": "Wm H Davis"
     },
     {
@@ -4232,7 +4232,7 @@
       "approximate_year": "1927",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5273,
+      "person_id": null,
       "person_name": "David Terry"
     },
     {
@@ -4297,7 +4297,7 @@
       "approximate_year": "1927",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6193,
+      "person_id": null,
       "person_name": "Janet Carter Eggleston Davis"
     },
     {
@@ -5147,7 +5147,7 @@
       "birth_info": "1810",
       "death_info": "22 Sep 1879 (aged 68\u201369)",
       "notes": "Ingested from HiltonGladysDean.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/288094343/edward-davis (Buried at Dunwich Benevolent Asylum Cemetery)",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 4556,
@@ -5195,7 +5195,7 @@
       "birth_info": "1876",
       "death_info": "unknown",
       "notes": "Ingested from DavisMaryElizJackson.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197579890/elizabeth-davis (Buried at Mount Zion United Methodist Church Cemetery) | Verified via FindAGrave: https://www.findagrave.com/memorial/197579890/elizabeth-davis (Buried at Mount Zion United Methodist Church Cemetery)",
-      "photo_count": 7
+      "photo_count": 6
     },
     {
       "person_id": 5454,
@@ -5207,7 +5207,7 @@
       "birth_info": "1884",
       "death_info": "27 Jan 1959 (aged 74\u201375)",
       "notes": "Ingested from DavisRobertNehemiahFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/44650278/elizabeth-davis (Buried at Charles Baber Cemetery)",
-      "photo_count": 7
+      "photo_count": 6
     },
     {
       "person_id": 10922,
@@ -5375,7 +5375,7 @@
       "birth_info": "1874",
       "death_info": "7 Jul 1914 (aged 39\u201340)",
       "notes": "Ingested from DavisWilliamHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197400978/henry-davis (Buried at Melbourne General Cemetery) [Suffix 'Jr' realigned from surname field]",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4643,
@@ -5531,7 +5531,7 @@
       "birth_info": "unknown",
       "death_info": "9 Oct 1915",
       "notes": "Ingested from Indiana13Oct2000.htm",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 4869,
@@ -6215,7 +6215,7 @@
       "birth_info": "5 Mar 1892",
       "death_info": "6 Aug 1966 (aged 74)",
       "notes": "Ingested from DavisWHenry&Janet.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/191721892/rock-davis (Buried at St Paul's Anglican Church Cemetery)",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 10808,
@@ -6251,7 +6251,7 @@
       "birth_info": "1809",
       "death_info": "26 Dec 1862 (aged 52\u201353)",
       "notes": "Ingested from DavisRock&Sabrina&son.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/76792108/sabrina-davis (Buried at Davisville Cemetery) | Ingested from DavisWHenry&Janet.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/76792108/sabrina-davis (Buried at Davisville Cemetery)",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 8827,
@@ -6371,7 +6371,7 @@
       "birth_info": "May 1972",
       "death_info": "15 May 1972 (aged less than 1 month)",
       "notes": "Ingested from StricklandAnnaWilson.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259822846/terry-davis (Buried at Elmwood Cemetery)",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 10809,
@@ -6539,7 +6539,7 @@
       "birth_info": "1823",
       "death_info": "25 Mar 1905 (aged 81\u201382)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/280275029/wm-davis (Buried at Fernwood Cemetery and Mausoleum)",
-      "photo_count": 1
+      "photo_count": 0
     }
   ],
   "obituaries": [

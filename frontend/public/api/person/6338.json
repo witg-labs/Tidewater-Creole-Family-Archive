@@ -200,24 +200,6 @@
   "photos": [
     {
       "person_id": 6338,
-      "photo_id": 1269,
-      "category": "people",
-      "title_or_caption": "Holder_Jess_And_Ellen.jpg",
-      "subject_names": "Holder Jess & Ellen",
-      "married_surname": "Holder",
-      "approximate_year": "2004",
-      "local_image_path": "assets/archive_media/people/Holder_Jess_And_Ellen.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6338,
       "photo_id": 1271,
       "category": "people",
       "title_or_caption": "Holder_Jess_And_Ellen_3.jpg",

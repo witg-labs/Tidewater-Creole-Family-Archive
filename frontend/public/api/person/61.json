@@ -795,24 +795,6 @@
   "photos": [
     {
       "person_id": 61,
-      "photo_id": 764,
-      "category": "people",
-      "title_or_caption": "Durham_Ben_And_Anna_And_Kids.jpg",
-      "subject_names": "Ben & Anna & Kids Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1892",
-      "local_image_path": "assets/archive_media/people/Durham_Ben_And_Anna_And_Kids.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 61,
       "photo_id": 766,
       "category": "people",
       "title_or_caption": "Durham_Ben_And_Sally_Green.jpg",

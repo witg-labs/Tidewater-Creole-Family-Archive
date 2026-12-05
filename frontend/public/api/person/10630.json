@@ -225,24 +225,6 @@
   "photos": [
     {
       "person_id": 10630,
-      "photo_id": 1099,
-      "category": "people",
-      "title_or_caption": "Hall_Howard.jpg",
-      "subject_names": "Howard Hall",
-      "married_surname": "Hall",
-      "approximate_year": "1997",
-      "local_image_path": "assets/archive_media/people/Hall_Howard.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 10630,
       "photo_id": 3621,
       "category": "documents",
       "title_or_caption": "1930 Federal Census - Howard Mosley Household",

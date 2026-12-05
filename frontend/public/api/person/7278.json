@@ -236,26 +236,7 @@
       "rel_name": "Mary Elizabeth"
     }
   ],
-  "photos": [
-    {
-      "person_id": 7278,
-      "photo_id": 1121,
-      "category": "people",
-      "title_or_caption": "Hansley_Nehemiah.jpg",
-      "subject_names": "Nehemiah Hansley",
-      "married_surname": "Hansley",
-      "approximate_year": "1880",
-      "local_image_path": "assets/archive_media/people/Hansley_Nehemiah.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {
