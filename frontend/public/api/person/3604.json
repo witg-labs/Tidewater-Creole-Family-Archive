@@ -161,44 +161,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 3604,
-      "photo_id": 255,
-      "category": "people",
-      "title_or_caption": "Carney_Lawrence_Wjr.jpg",
-      "subject_names": "Lawrence Wjr Carney",
-      "married_surname": "Carney",
-      "approximate_year": "1912",
-      "local_image_path": "assets/archive_media/people/Carney_Lawrence_Wjr.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 3604,
-      "photo_id": 253,
-      "category": "family_trees",
-      "title_or_caption": "Carney_Lawrence_Ancestry.jpg",
-      "subject_names": "Lawrence Ancestry Carney",
-      "married_surname": "Carney",
-      "approximate_year": "1912",
-      "local_image_path": "assets/archive_media/family_trees/Carney_Lawrence_Ancestry.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "pedigree_chart",
-      "asset_type": "diagram",
-      "subtype": "pedigree_chart",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "family_trees"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

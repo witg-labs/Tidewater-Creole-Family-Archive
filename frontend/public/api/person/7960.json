@@ -155,24 +155,6 @@
   "photos": [
     {
       "person_id": 7960,
-      "photo_id": 619,
-      "category": "people",
-      "title_or_caption": "Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
-      "subject_names": "Hen & Grace Terry Betty & David Davis",
-      "married_surname": "Davis",
-      "approximate_year": "1927",
-      "local_image_path": "assets/archive_media/people/Davis_Hen_And_Grace_Terry_Betty_And_David.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 7960,
       "photo_id": 2336,
       "category": "people",
       "title_or_caption": "Terry_And_Davis_Family_1985.jpg",

@@ -4388,7 +4388,7 @@
       "approximate_year": "1909",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 10619,
+      "person_id": null,
       "person_name": "James Edward Ned Davis"
     },
     {
@@ -5147,7 +5147,7 @@
       "birth_info": "1810",
       "death_info": "22 Sep 1879 (aged 68\u201369)",
       "notes": "Ingested from HiltonGladysDean.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/288094343/edward-davis (Buried at Dunwich Benevolent Asylum Cemetery)",
-      "photo_count": 3
+      "photo_count": 0
     },
     {
       "person_id": 4556,
@@ -5519,7 +5519,7 @@
       "birth_info": "6 Nov 1935",
       "death_info": "12 Mar 2019 (aged 83)",
       "notes": "",
-      "photo_count": 5
+      "photo_count": 2
     },
     {
       "person_id": 6193,
@@ -5735,7 +5735,7 @@
       "birth_info": "1836",
       "death_info": "8 Oct 1882 (aged 45\u201346)",
       "notes": "Ingested from DavisRobert&Bunny.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/16346833/libby-davis (Buried at Mound Cemetery)",
-      "photo_count": 3
+      "photo_count": 0
     },
     {
       "person_id": 8789,
@@ -6371,7 +6371,7 @@
       "birth_info": "May 1972",
       "death_info": "15 May 1972 (aged less than 1 month)",
       "notes": "Ingested from StricklandAnnaWilson.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259822846/terry-davis (Buried at Elmwood Cemetery)",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 10809,
