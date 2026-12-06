@@ -814,7 +814,7 @@
       "approximate_year": "1898",
       "document_type": "pedigree_chart",
       "transcription": null,
-      "person_id": 2742,
+      "person_id": null,
       "person_name": "Enoch Miller Durham"
     },
     {
@@ -1243,7 +1243,7 @@
       "approximate_year": "2005",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 5504,
+      "person_id": null,
       "person_name": "Anna Mae Durham"
     },
     {
@@ -1308,7 +1308,7 @@
       "approximate_year": "1996",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5504,
+      "person_id": null,
       "person_name": "Anna Mae Durham"
     },
     {
@@ -1581,7 +1581,7 @@
       "approximate_year": "1949",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 4910,
+      "person_id": null,
       "person_name": "Elizabeth Carter Durham"
     },
     {
@@ -2270,7 +2270,7 @@
       "approximate_year": "1898",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5242,
+      "person_id": null,
       "person_name": "Emma Snyder Durham"
     },
     {
@@ -2335,7 +2335,7 @@
       "approximate_year": "1893",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5242,
+      "person_id": null,
       "person_name": "Emma Snyder Durham"
     },
     {
@@ -2348,7 +2348,7 @@
       "approximate_year": "1893",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 5242,
+      "person_id": null,
       "person_name": "Emma Snyder Durham"
     },
     {
@@ -2361,7 +2361,7 @@
       "approximate_year": "1893",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 5242,
+      "person_id": null,
       "person_name": "Emma Snyder Durham"
     },
     {
@@ -2504,7 +2504,7 @@
       "approximate_year": "1867",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 4347,
+      "person_id": null,
       "person_name": "Cuff Durham"
     },
     {
@@ -2608,7 +2608,7 @@
       "approximate_year": "1862",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5147,
+      "person_id": null,
       "person_name": "George S. Durham"
     },
     {
@@ -2751,7 +2751,7 @@
       "approximate_year": "1855",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 4348,
+      "person_id": null,
       "person_name": "Martha Ann Durham"
     },
     {
@@ -3622,7 +3622,7 @@
       "birth_info": null,
       "death_info": "1978",
       "notes": "Ingested from DurhamReunion1996HiRes.htm | FindAGrave: no match",
-      "photo_count": 8
+      "photo_count": 6
     },
     {
       "person_id": 5504,
@@ -3634,7 +3634,7 @@
       "birth_info": "1889",
       "death_info": "1970 (aged 80\u201381)",
       "notes": "Ingested from DurhamJEH&Harriett.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/71785622/anna-durham",
-      "photo_count": 8
+      "photo_count": 6
     },
     {
       "person_id": 5482,
@@ -3718,7 +3718,7 @@
       "birth_info": "1924",
       "death_info": "1928 (aged 3\u20134)",
       "notes": "Linked to durhm-b2.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/52989631/benjamin-durham | Linked to durhm-d4.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/52989631/benjamin-durham",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 4110,
@@ -4054,7 +4054,7 @@
       "birth_info": null,
       "death_info": "1930 (1930 ? (possibly 1945 ) in Fairfield Township, Cumberland Co)",
       "notes": "Ingested from Cuff_Elmer_family.htm | FindAGrave: no match",
-      "photo_count": 17
+      "photo_count": 15
     },
     {
       "person_id": 7041,
@@ -4174,7 +4174,7 @@
       "birth_info": "14 December, 1889",
       "death_info": null,
       "notes": "Ingested from JohnsonJoseph&DorothyDurham.htm | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 341,
@@ -4198,7 +4198,7 @@
       "birth_info": "14 December, 1889",
       "death_info": "2015",
       "notes": "Mentioned in obituary | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 4897,
@@ -4210,7 +4210,7 @@
       "birth_info": "17 Dec 1923",
       "death_info": "29 Nov 2016 (aged 92)",
       "notes": "Ingested from DurhamDonald.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/173359264/dorothy-durham",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 3522,
@@ -4342,7 +4342,7 @@
       "birth_info": null,
       "death_info": "8 Nov. 1924",
       "notes": "Ingested from DurhamAnna&SV.htm | FindAGrave: no match",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 5251,
@@ -4390,7 +4390,7 @@
       "birth_info": "14 December, 1889",
       "death_info": "18 Jun 1866",
       "notes": "Ingested from DurhamLeshiaKelly.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/226181061/elizabeth-durham",
-      "photo_count": 4
+      "photo_count": 2
     },
     {
       "person_id": 2635,
@@ -4522,7 +4522,7 @@
       "birth_info": "10 Nov 1880",
       "death_info": "1 Dec 1908 (aged 28)",
       "notes": "Ingested from DurhamCarlton.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/8679611/emma-durham",
-      "photo_count": 9
+      "photo_count": 8
     },
     {
       "person_id": 5242,
@@ -4534,7 +4534,7 @@
       "birth_info": null,
       "death_info": "1 Sept. 1888",
       "notes": "Ingested from DurhamWilliamMcKinley.htm | FindAGrave: no match",
-      "photo_count": 8
+      "photo_count": 1
     },
     {
       "person_id": 2742,
@@ -4546,7 +4546,7 @@
       "birth_info": "1816",
       "death_info": "16 Jul 1883 (aged 66\u201367)",
       "notes": "Ingested from Durham_EnochD&Martha.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/238509963/enoch-durham | Ingested from PierceEnosW&Emelyn.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/238509963/enoch-durham | Linked to durhm-e1.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/238509963/enoch-durham",
-      "photo_count": 6
+      "photo_count": 2
     },
     {
       "person_id": 1033,
@@ -4678,7 +4678,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from Durham_EnochD&Martha.htm | FindAGrave: no match",
-      "photo_count": 11
+      "photo_count": 10
     },
     {
       "person_id": 5147,
@@ -4690,7 +4690,7 @@
       "birth_info": null,
       "death_info": "July 25, 1848",
       "notes": "Ingested from DurhamJoel.htm | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 2577,
@@ -4726,7 +4726,7 @@
       "birth_info": "8 Mar 1911",
       "death_info": "14 Nov 2000 (aged 89)",
       "notes": "Ingested from DurhamIsaiahZed.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/198978229/gertrude-durham",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 10858,
@@ -4858,7 +4858,7 @@
       "birth_info": "12 Aug 1878",
       "death_info": "15 Nov 1943 (aged 65)",
       "notes": "Ingested from DurhamHelen&Iona.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/157177670/helen-durham | Ingested from DurhamLeshiaKelly.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/157177670/helen-durham | Ingested from preserved SocialSecurityApplications.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/157177670/helen-durham",
-      "photo_count": 6
+      "photo_count": 4
     },
     {
       "person_id": 2563,
@@ -5062,7 +5062,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from DurhamAnthony.htm | FindAGrave: no match",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 4881,
@@ -5074,7 +5074,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from DurhamAnthony.htm | FindAGrave: no match",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 49,
@@ -5158,7 +5158,7 @@
       "birth_info": "1848",
       "death_info": "1913 (aged 64\u201365)",
       "notes": "Ingested from CarterJamesHShimmy.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/47070461/john-durham",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 324,
@@ -5206,7 +5206,7 @@
       "birth_info": "1871",
       "death_info": "1933 (aged 61\u201362)",
       "notes": "Linked to durhm-j1.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/228714183/john-durham | Ingested from DurhamDauOfHewitt&Ann.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/228714183/john-durham",
-      "photo_count": 5
+      "photo_count": 3
     },
     {
       "person_id": 2667,
@@ -5506,7 +5506,7 @@
       "birth_info": "9 Aug 1913",
       "death_info": "27 May 1981 (aged 67)",
       "notes": "Ingested from DurhamBenjaminR&AnnaFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/35322251/mae-durham",
-      "photo_count": 14
+      "photo_count": 11
     },
     {
       "person_id": 3342,
@@ -5554,7 +5554,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from DurhamIsaiahZed.htm | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 5402,
@@ -5734,7 +5734,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from Cuff_Elmer_family.htm | FindAGrave: no match",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 2733,
@@ -5746,7 +5746,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from Durham_EnochD&Martha.htm | FindAGrave: no match",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 1009,
@@ -6322,7 +6322,7 @@
       "birth_info": null,
       "death_info": "8 Nov. 1924",
       "notes": "Ingested from DurhamLeshiaKelly.htm | FindAGrave: no match",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 5466,
@@ -6346,7 +6346,7 @@
       "birth_info": "6 Sep 1875",
       "death_info": "16 Aug 1945 (aged 69)",
       "notes": "Ingested from Durham_EnochD&Martha.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/58790404/roland-durham",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 3961,

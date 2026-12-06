@@ -463,7 +463,7 @@
       "approximate_year": "1867",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 4347,
+      "person_id": null,
       "person_name": "Cuff Durham"
     },
     {
@@ -682,7 +682,7 @@
       "birth_info": null,
       "death_info": "1930 (1930 ? (possibly 1945 ) in Fairfield Township, Cumberland Co)",
       "notes": "Ingested from Cuff_Elmer_family.htm | FindAGrave: no match",
-      "photo_count": 17
+      "photo_count": 15
     },
     {
       "person_id": 8124,
@@ -814,7 +814,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from Durham_EnochD&Martha.htm | FindAGrave: no match",
-      "photo_count": 11
+      "photo_count": 10
     },
     {
       "person_id": 4407,

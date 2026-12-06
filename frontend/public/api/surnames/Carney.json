@@ -1477,7 +1477,7 @@
       "approximate_year": "1873",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 4828,
+      "person_id": null,
       "person_name": "Charles Joseph Kalb"
     },
     {
@@ -2707,7 +2707,7 @@
       "birth_info": "May 04, 1927 (Fairton, NJ on May 04, 1927)",
       "death_info": "11 Sep 1914",
       "notes": "Social Security Application record: Carney, Joseph Perry | Verified via FindAGrave: https://www.findagrave.com/memorial/167698809/joseph-carney | Ingested from CarneyJoseph1904-1966.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/167698809/joseph-carney",
-      "photo_count": 6
+      "photo_count": 5
     },
     {
       "person_id": 3580,
@@ -2827,7 +2827,7 @@
       "birth_info": "14 Jan. 1881",
       "death_info": "23 Jan 1879",
       "notes": "Ingested from CarneyMargaretA.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46744482/margaret-carney",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 6681,

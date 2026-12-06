@@ -493,24 +493,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 5147,
-      "photo_id": 882,
-      "category": "people",
-      "title_or_caption": "Durham_Norris_And_Baby_George.jpg",
-      "subject_names": "Norris & Baby George Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1862",
-      "local_image_path": "assets/archive_media/people/Durham_Norris_And_Baby_George.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

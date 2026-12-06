@@ -1256,24 +1256,6 @@
   "photos": [
     {
       "person_id": 4108,
-      "photo_id": 847,
-      "category": "documents",
-      "title_or_caption": "Durham_John_B_1737_Muncey_2.jpg",
-      "subject_names": "John B 1737 Muncey 2 Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1801",
-      "local_image_path": "assets/archive_media/people/Durham_John_B_1737_Muncey_2.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "compiled_genealogy",
-      "asset_type": "photograph",
-      "subtype": "compiled_genealogy",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4108,
       "photo_id": 907,
       "category": "people",
       "title_or_caption": "Durham_Robert_John.jpg",
