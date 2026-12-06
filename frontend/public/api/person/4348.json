@@ -310,24 +310,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 4348,
-      "photo_id": 942,
-      "category": "people",
-      "title_or_caption": "Durham_Martha_B_6_12_1855.jpg",
-      "subject_names": "Martha B 6 12 Durham (1855)",
-      "married_surname": "Durham",
-      "approximate_year": "1855",
-      "local_image_path": "assets/archive_media/people/Durham_Martha_B_6_12_1855.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

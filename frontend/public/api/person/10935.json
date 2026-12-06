@@ -189,24 +189,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 10935,
-      "photo_id": 1391,
-      "category": "people",
-      "title_or_caption": "Johnson_Dorothy.jpg",
-      "subject_names": "Dorothy Johnson",
-      "married_surname": "Johnson",
-      "approximate_year": "1948",
-      "local_image_path": "assets/archive_media/people/Johnson_Dorothy.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [

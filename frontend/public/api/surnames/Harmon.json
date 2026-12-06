@@ -904,7 +904,7 @@
       "approximate_year": "1987",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 8789,
+      "person_id": null,
       "person_name": "Lillian Eleanor Davis"
     },
     {
@@ -2302,7 +2302,7 @@
       "birth_info": "7 Oct 1933",
       "death_info": "10 May 1991 (aged 57)",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/156795035/charles-harmon",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 9107,
@@ -2314,7 +2314,7 @@
       "birth_info": "Apr 1869 Indian River Hundred, Sussex County, Delaware, USA",
       "death_info": "USA",
       "notes": "",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 10291,
@@ -2326,7 +2326,7 @@
       "birth_info": "Abt. 1843 Indian River Hundred, Sussex County, Delaware, USA",
       "death_info": "Abt. 1905 Sussex County, Delaware, USA",
       "notes": "",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 9612,
@@ -3514,7 +3514,7 @@
       "birth_info": "8 Feb 1898 Broadkill Hundred, Sussex County, Delaware, USA",
       "death_info": "7 Mar 1982 Millsboro, Sussex County, Delaware, USA",
       "notes": "WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342)",
-      "photo_count": 3
+      "photo_count": 1
     },
     {
       "person_id": 5839,
@@ -3526,7 +3526,7 @@
       "birth_info": "7 Jan 1847",
       "death_info": "8 Mar 1923 (aged 76)",
       "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | Verified via FindAGrave: https://www.findagrave.com/memorial/66405904/isaac-harmon\n[Harmon lineage package 2026-11-28] Spouse link to Lavina Ann Harmon added per GMike Harmon's lineage post (2026-11-28), which gives Isaac Wilson's birth as 1863; this profile's Find a Grave based dates are 7 Jan 1847 - 8 Mar 1923. The conflict and this profile's overlap with 5921 are a queued conflation case.",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 5828,
@@ -3550,7 +3550,7 @@
       "birth_info": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
       "death_info": "16 Jul 1930 (aged 62)",
       "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Parent links to Ephraim Charles Harmon (5808) and Eunice Carmean added per GMike Harmon's lineage post (2026-11-28). This profile's stored vitals (b. about 1862, d. 1930) are his son Isaac Wilson's generation, it carries a second spouse link to profile 5920, and its notes cite the same WikiTree ID (Harmon-10342) as profile 5839: the profile is a known conflation and needs its own rebuild, not done here. [Isaac merge package 2026-12-02: profile 5814, Isaac Wilson Willie Harmon, merged into this profile. Same WikiTree profile Harmon-10342 and identical birth (about 1862, Millsboro). Profile 5814's death claim of 6 Sept. 1889 conflicts with this profile's 16 Jul 1930 death and is held unresolved in the package register.]",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 986,
@@ -4810,7 +4810,7 @@
       "birth_info": "1840 (DE in 1840 and died March 11, 1924)",
       "death_info": null,
       "notes": "Ingested from HarmonSisters&Brothers&Jackson2.htm | FindAGrave: no match",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 7030,
