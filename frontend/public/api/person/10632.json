@@ -230,26 +230,7 @@
       "rel_name": "Ella N Mosley"
     }
   ],
-  "photos": [
-    {
-      "person_id": 10632,
-      "photo_id": 2060,
-      "category": "people",
-      "title_or_caption": "Reed_Harry.jpg",
-      "subject_names": "Harry Reed",
-      "married_surname": "Reed",
-      "approximate_year": "1921",
-      "local_image_path": "assets/archive_media/people/Reed_Harry.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

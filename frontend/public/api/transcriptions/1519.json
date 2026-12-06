@@ -1,6 +1,6 @@
 {
   "identifier": "1519",
-  "person_id": 4959,
+  "person_id": null,
   "person_name": "Henry Davis Jr",
   "title": "Henry Jeremy David Mc Jr.",
   "document_type": "Tombstone Photo",
@@ -11,14 +11,13 @@
   "citation": "\"Henry Jeremy David Mc Jr..\" Historical Document Record (2003). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Mc_Henry_Jeremy_David_Jr.jpg",
-  "line_count": 14,
-  "word_count": 82,
+  "line_count": 13,
+  "word_count": 73,
   "lines": [
     "DOCUMENT TITLE: Henry Jeremy David Mc Jr.",
     "RECORD CLASSIFICATION: Tombstone Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 2003",
-    "PRIMARY SUBJECT / PERSON: Henry Davis Jr (Profile #4959)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #1519"
   ],
-  "full_text": "DOCUMENT TITLE: Henry Jeremy David Mc Jr.\nRECORD CLASSIFICATION: Tombstone Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 2003\nPRIMARY SUBJECT / PERSON: Henry Davis Jr (Profile #4959)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_McHenryJeremyDavidJr.jpg\nLineage / Surnames Documented: Mc\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1519",
+  "full_text": "DOCUMENT TITLE: Henry Jeremy David Mc Jr.\nRECORD CLASSIFICATION: Tombstone Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 2003\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_McHenryJeremyDavidJr.jpg\nLineage / Surnames Documented: Mc\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1519",
   "clean_html": null
 }

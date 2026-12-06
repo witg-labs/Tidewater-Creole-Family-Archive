@@ -1256,24 +1256,6 @@
   "photos": [
     {
       "person_id": 702,
-      "photo_id": 1050,
-      "category": "people",
-      "title_or_caption": "Greenage_Evelyn_Durham.jpg",
-      "subject_names": "Evelyn Durham Greenage",
-      "married_surname": "Greenage",
-      "approximate_year": "1908",
-      "local_image_path": "assets/archive_media/people/Greenage_Evelyn_Durham.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 702,
       "photo_id": 2142,
       "category": "people",
       "title_or_caption": "Ridgeway_John_Henry.jpg",

@@ -207,24 +207,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 6156,
-      "photo_id": 1856,
-      "category": "people",
-      "title_or_caption": "Muntz_Gladys_Jackson.jpg",
-      "subject_names": "Gladys Jackson Muntz",
-      "married_surname": "Muntz",
-      "approximate_year": "1878",
-      "local_image_path": "assets/archive_media/people/Muntz_Gladys_Jackson.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],
