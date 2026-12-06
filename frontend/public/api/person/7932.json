@@ -235,24 +235,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 7932,
-      "photo_id": 2558,
-      "category": "people",
-      "title_or_caption": "Wright_Robert_Family.jpg",
-      "subject_names": "Robert Family Wright",
-      "married_surname": "Wright",
-      "approximate_year": "1970",
-      "local_image_path": "assets/archive_media/people/Wright_Robert_Family.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

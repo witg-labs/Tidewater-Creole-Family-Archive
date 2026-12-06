@@ -187,24 +187,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 4828,
-      "photo_id": 2930,
-      "category": "documents",
-      "title_or_caption": "Kalb_Charles_W_WWI_Registration.jpg",
-      "subject_names": "Charles W. Wwi Registration Kalb",
-      "married_surname": "",
-      "approximate_year": "1873",
-      "local_image_path": "assets/archive_media/people/Kalb_Charles_W_WWI_Registration.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "draft_registration_card",
-      "asset_type": "photograph",
-      "subtype": "draft_registration_card",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

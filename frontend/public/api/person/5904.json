@@ -235,24 +235,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 5904,
-      "photo_id": 2407,
-      "category": "people",
-      "title_or_caption": "Whaley_Annie_Price_And_Rosa_Harmon.jpg",
-      "subject_names": "Whaley Annie Price & Rosa Harmon",
-      "married_surname": "Whaley",
-      "approximate_year": "1800",
-      "local_image_path": "assets/archive_media/people/Whaley_Annie_Price_And_Rosa_Harmon.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

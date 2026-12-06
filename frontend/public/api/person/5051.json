@@ -608,24 +608,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 5051,
-      "photo_id": 2170,
-      "category": "people",
-      "title_or_caption": "Ridgway_Durham_Greenage.jpg",
-      "subject_names": "Ridgway Durham Greenage",
-      "married_surname": "Greenage",
-      "approximate_year": "1873",
-      "local_image_path": "assets/archive_media/people/Ridgway_Durham_Greenage.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],
