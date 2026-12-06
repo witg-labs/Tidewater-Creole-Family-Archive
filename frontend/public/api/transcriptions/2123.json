@@ -1,6 +1,6 @@
 {
   "identifier": "2123",
-  "person_id": 7339,
+  "person_id": null,
   "person_name": "James Ridgeway",
   "title": "Ben F & Birdella 1 Ridgeway",
   "document_type": "Group Photo",
@@ -11,14 +11,13 @@
   "citation": "\"Ben F & Birdella 1 Ridgeway.\" Historical Document Record (1914). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Ridgeway_Ben_F_And_Birdella_1.jpg",
-  "line_count": 14,
-  "word_count": 82,
+  "line_count": 13,
+  "word_count": 74,
   "lines": [
     "DOCUMENT TITLE: Ben F & Birdella 1 Ridgeway",
     "RECORD CLASSIFICATION: Group Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1914",
-    "PRIMARY SUBJECT / PERSON: James Ridgeway (Profile #7339)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #2123"
   ],
-  "full_text": "DOCUMENT TITLE: Ben F & Birdella 1 Ridgeway\nRECORD CLASSIFICATION: Group Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1914\nPRIMARY SUBJECT / PERSON: James Ridgeway (Profile #7339)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_RidgewayBenF&Birdella1.jpg\nLineage / Surnames Documented: Ridgeway\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2123",
+  "full_text": "DOCUMENT TITLE: Ben F & Birdella 1 Ridgeway\nRECORD CLASSIFICATION: Group Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1914\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_RidgewayBenF&Birdella1.jpg\nLineage / Surnames Documented: Ridgeway\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2123",
   "clean_html": null
 }

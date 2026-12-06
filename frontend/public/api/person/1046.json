@@ -432,26 +432,7 @@
       "rel_name": "Mae Sammons"
     }
   ],
-  "photos": [
-    {
-      "person_id": 1046,
-      "photo_id": 2061,
-      "category": "people",
-      "title_or_caption": "Reed_John_Allen.jpg",
-      "subject_names": "John Allen Reed",
-      "married_surname": "Reed",
-      "approximate_year": "1921",
-      "local_image_path": "assets/archive_media/people/Reed_John_Allen.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

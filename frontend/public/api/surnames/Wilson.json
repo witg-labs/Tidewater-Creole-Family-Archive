@@ -98,7 +98,7 @@
       "approximate_year": "1945",
       "document_type": "pedigree_chart",
       "transcription": "1st: Clarence W. WILSON\n2nd: Howard Clifton WILSON Sr.; Mabel MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
-      "person_id": 7905,
+      "person_id": null,
       "person_name": "Clarence Wilson"
     },
     {
@@ -371,7 +371,7 @@
       "approximate_year": "1945",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7905,
+      "person_id": null,
       "person_name": "Clarence Wilson"
     },
     {
@@ -384,7 +384,7 @@
       "approximate_year": "1945",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7905,
+      "person_id": null,
       "person_name": "Clarence Wilson"
     },
     {
@@ -397,7 +397,7 @@
       "approximate_year": "1945",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7905,
+      "person_id": null,
       "person_name": "Clarence Wilson"
     },
     {
@@ -736,7 +736,7 @@
       "birth_info": "30 Jul 1786",
       "death_info": "23 Jun 1877 (aged 90)",
       "notes": "Ingested from WilsonHowardC&BessieMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/107431155/anna-wilson | Ingested from FraimJeanetteMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/107431155/anna-wilson",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 5436,
@@ -820,7 +820,7 @@
       "birth_info": "1900",
       "death_info": "23 Jan 1901 (aged 0\u20131)",
       "notes": "Ingested from WilsonClarence&Lillian.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/107635519/clarence-wilson",
-      "photo_count": 4
+      "photo_count": 0
     },
     {
       "person_id": 8046,
@@ -964,7 +964,7 @@
       "birth_info": "1937",
       "death_info": "1942 (aged 4\u20135)",
       "notes": "Ingested from WilsonHowardC&BessieMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/209737602/howard-g-sradep [Suffix 'Sr' realigned from surname field]",
-      "photo_count": 6
+      "photo_count": 4
     },
     {
       "person_id": 8058,
@@ -976,7 +976,7 @@
       "birth_info": "9 Jan 1901",
       "death_info": "28 Jun 1902 (aged 1)",
       "notes": "Ingested from WilsonHowardC&BessieMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/47118708/howard-wilson",
-      "photo_count": 5
+      "photo_count": 3
     },
     {
       "person_id": 4541,
@@ -1408,7 +1408,7 @@
       "birth_info": "May 1972",
       "death_info": "15 May 1972 (aged less than 1 month)",
       "notes": "Ingested from StricklandAnnaWilson.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259822846/terry-davis (Buried at Elmwood Cemetery)",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7850,

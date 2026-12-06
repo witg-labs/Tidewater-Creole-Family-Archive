@@ -252,26 +252,7 @@
       "rel_name": "Mary Augusta Carter Wilson"
     }
   ],
-  "photos": [
-    {
-      "person_id": 8065,
-      "photo_id": 2465,
-      "category": "people",
-      "title_or_caption": "Wilson_Anna_Jteen.jpg",
-      "subject_names": "Anna Jteen Wilson",
-      "married_surname": "Wilson",
-      "approximate_year": "1950",
-      "local_image_path": "assets/archive_media/people/Wilson_Anna_Jteen.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {
