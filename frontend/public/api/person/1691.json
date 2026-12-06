@@ -330,24 +330,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 1691,
-      "photo_id": 1918,
-      "category": "people",
-      "title_or_caption": "Parrish_William_Mabins.jpg",
-      "subject_names": "William Mabins Parrish",
-      "married_surname": "Parrish",
-      "approximate_year": "1894",
-      "local_image_path": "assets/archive_media/people/Parrish_William_Mabins.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

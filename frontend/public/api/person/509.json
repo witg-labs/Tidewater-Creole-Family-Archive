@@ -317,24 +317,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 509,
-      "photo_id": 1590,
-      "category": "people",
-      "title_or_caption": "Morgan_Napoleon_And_Henrietta.jpg",
-      "subject_names": "Napoleon & Henrietta Morgan",
-      "married_surname": "Morgan",
-      "approximate_year": "1862",
-      "local_image_path": "assets/archive_media/people/Morgan_Napoleon_And_Henrietta.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

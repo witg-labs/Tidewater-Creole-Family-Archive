@@ -215,24 +215,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 8895,
-      "photo_id": 1643,
-      "category": "people",
-      "title_or_caption": "Morris_Sarah_Jane_And_Daus.jpg",
-      "subject_names": "Sarah Jane & Daus Morris",
-      "married_surname": "Morris",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Morris_Sarah_Jane_And_Daus.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],
