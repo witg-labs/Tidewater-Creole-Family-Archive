@@ -3855,7 +3855,7 @@
       "approximate_year": "1993",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5454,
+      "person_id": null,
       "person_name": "Elizabeth Wilson Davis"
     },
     {
@@ -3881,7 +3881,7 @@
       "approximate_year": "1993",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 8632,
+      "person_id": null,
       "person_name": "Robert Henry Davis"
     },
     {
@@ -4811,7 +4811,7 @@
       "birth_info": "unknown",
       "death_info": "1906",
       "notes": "Ingested from DavisRobertNehemiahFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/44611688/anna-davis (Buried at Fairview Cemetery)",
-      "photo_count": 5
+      "photo_count": 4
     },
     {
       "person_id": 10620,
@@ -5195,7 +5195,7 @@
       "birth_info": "1876",
       "death_info": "unknown",
       "notes": "Ingested from DavisMaryElizJackson.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197579890/elizabeth-davis (Buried at Mount Zion United Methodist Church Cemetery) | Verified via FindAGrave: https://www.findagrave.com/memorial/197579890/elizabeth-davis (Buried at Mount Zion United Methodist Church Cemetery)",
-      "photo_count": 6
+      "photo_count": 4
     },
     {
       "person_id": 5454,
@@ -5207,7 +5207,7 @@
       "birth_info": "1884",
       "death_info": "27 Jan 1959 (aged 74\u201375)",
       "notes": "Ingested from DavisRobertNehemiahFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/44650278/elizabeth-davis (Buried at Charles Baber Cemetery)",
-      "photo_count": 6
+      "photo_count": 4
     },
     {
       "person_id": 10922,
@@ -6179,7 +6179,7 @@
       "birth_info": "1837",
       "death_info": "9 Mar 1902 (aged 64\u201365)",
       "notes": "| Verified via FindAGrave: https://www.findagrave.com/memorial/135822888/robert-davis (Buried at St. Peter's Churchyard)",
-      "photo_count": 10
+      "photo_count": 8
     },
     {
       "person_id": 4960,
@@ -6191,7 +6191,7 @@
       "birth_info": "1874",
       "death_info": "19 December, 1940 (Wilmington on 19 December, 1940)",
       "notes": "Ingested from DavisWilliamHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/287947066/robert-davis [Suffix 'Sr' realigned from surname field]\n[Merged profile 4984 'Robert Nehemiah Davis' into this profile by the set1-merges package 2026-11-30: a bare duplicate from the same source page (DavisWilliamHenry.htm) with no relationships, photos, or person-row dates; its five template facts (including a Birth dated 1880 from the census template, against this profile's 1874) were retired to the package register.]",
-      "photo_count": 10
+      "photo_count": 9
     },
     {
       "person_id": 5185,
