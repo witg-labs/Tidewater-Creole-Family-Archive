@@ -24,6 +24,7 @@ export default function NetworkNodeCard({
   displayedNodes,
   displayedEdges,
   onFocusHere,
+  onFindPathFromHere,
 }) {
   if (!node) return null;
 
@@ -120,12 +121,11 @@ export default function NetworkNodeCard({
 
         <button
           type="button"
-          disabled
-          title="Coming in Stage 3"
-          className="min-h-[44px] sm:min-h-[36px] px-3 py-1.5 rounded-xl bg-[#0a0d14] border border-white/10 text-slate-500 text-xs inline-flex items-center gap-1.5 cursor-not-allowed"
+          onClick={() => onFindPathFromHere && onFindPathFromHere(node.id)}
+          className="min-h-[44px] sm:min-h-[36px] px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/35 text-amber-200 text-xs font-medium inline-flex items-center gap-1.5 transition-colors"
         >
           <Route className="w-3.5 h-3.5" />
-          <span>Find path from here (coming in Stage 3)</span>
+          <span>Find path from here</span>
         </button>
       </div>
     </div>

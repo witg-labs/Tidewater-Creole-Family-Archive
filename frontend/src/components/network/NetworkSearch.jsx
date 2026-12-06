@@ -10,6 +10,8 @@ export default function NetworkSearch({
   personsSummary = [],
   docNodeMap,
   onFocusPerson,
+  placeholder = 'Search any person to focus...',
+  ariaLabel = 'Search archive people to focus',
 }) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
@@ -57,8 +59,8 @@ export default function NetworkSearch({
               handleSelect(matches[0]);
             }
           }}
-          placeholder="Search any person to focus..."
-          aria-label="Search archive people to focus"
+          placeholder={placeholder}
+          aria-label={ariaLabel}
           className="bg-transparent text-sm text-slate-100 placeholder-slate-500 focus:outline-none w-full"
         />
         {query && (

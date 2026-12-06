@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { Link } from 'react-router-dom';
 import {
   User,
   Users,
@@ -8,6 +9,7 @@ import {
   FileText,
   ExternalLink,
   GitBranch,
+  GitFork,
   ArrowLeft,
   ShieldCheck,
   X,
@@ -264,6 +266,13 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
             )}
 
             <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+              <Link
+                to={`/network?person=${encodeURIComponent(String(personId).replace('.json', ''))}`}
+                className="flex items-center gap-1.5 min-h-[44px] px-3 py-1 text-xs rounded-xl bg-[#171E27] border border-[#2A3644] text-cyan-300 hover:text-cyan-200 hover:border-cyan-400/50 transition-colors"
+              >
+                <GitFork className="w-3.5 h-3.5" />
+                <span>View in Network</span>
+              </Link>
               <button
                 onClick={() => setIsCitationOpen(true)}
                 className="flex items-center gap-1.5 min-h-[44px] px-3 py-1 text-xs rounded-xl bg-[#171E27] border border-[#2A3644] text-[#C87D53] hover:text-[#D4A373] hover:border-[#C87D53] transition-colors cursor-pointer"
