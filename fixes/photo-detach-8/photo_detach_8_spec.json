@@ -1,0 +1,1381 @@
+{
+  "package": "photo-detach-8",
+  "ruling_date": "2026-12-05",
+  "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2777,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2707,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "links_to_detach": [
+    {
+      "packet_index": 1,
+      "row_id": 205889,
+      "person_id": 961,
+      "person_name": "John Mosley",
+      "photo_id": 2061,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "78ed62d66a3087b145e206c9010ebba7914f687b0db315d6b3aada91d3815701"
+    },
+    {
+      "packet_index": 2,
+      "row_id": 205048,
+      "person_id": 985,
+      "person_name": "John M Mosley",
+      "photo_id": 2061,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "8cd2bfb6ff7450a0e40db58aa62b307343945d30125d04ce5492394ccf200727"
+    },
+    {
+      "packet_index": 3,
+      "row_id": 205103,
+      "person_id": 1046,
+      "person_name": "John H Mosley",
+      "photo_id": 2061,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "87821898d8eeac985dee056b1b17d1492a14708ca1d4e48c3d4a500d2e6d77ca"
+    },
+    {
+      "packet_index": 4,
+      "row_id": 206658,
+      "person_id": 7185,
+      "person_name": "Allen Reed Jr",
+      "photo_id": 2061,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d7a022a0cc8efc6b1b6ca4b2a56828ed8d33547bcd9ea707210e727b0742223b"
+    },
+    {
+      "packet_index": 5,
+      "row_id": 206569,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "photo_id": 2064,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "e31c2bd58d48ab4e58794150bffc57e9d12242d0df656277fec1c6b5a4716479"
+    },
+    {
+      "packet_index": 6,
+      "row_id": 206947,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "photo_id": 2066,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "38840667243942a136f04581651d4f292afcf10628aced8a211c13ff94b54746"
+    },
+    {
+      "packet_index": 7,
+      "row_id": 206659,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "photo_id": 2067,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "65236d03a597bb33816035ac160485a1b8bb8aa5b686a08a93f38d8597ed21ff"
+    },
+    {
+      "packet_index": 8,
+      "row_id": 206779,
+      "person_id": 7351,
+      "person_name": "Mary E. Mosley Reed",
+      "photo_id": 2068,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "2459b9d9987e3e5eaa679e0de86026eea9fdaa12e7253ea92158ec9ccccc0b37"
+    },
+    {
+      "packet_index": 9,
+      "row_id": 204759,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "photo_id": 2070,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "713bf9b111c93f4c32fabb08711640dda78fb8ee063dd42c03b835339b10ae0f"
+    },
+    {
+      "packet_index": 10,
+      "row_id": 206597,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "photo_id": 2077,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "9af9e4ebd3627e3221da901c5f72da1fe9305d28df8841e644d4a923fe2aac0e"
+    },
+    {
+      "packet_index": 11,
+      "row_id": 206070,
+      "person_id": 9185,
+      "person_name": "Mary Elizabeth Thomas",
+      "photo_id": 2084,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "27d1a195b03bde57156012354acbbb6f4e344b709637a3c8bf8c00b01eeae0d4"
+    },
+    {
+      "packet_index": 12,
+      "row_id": 206336,
+      "person_id": 5273,
+      "person_name": "David Terry",
+      "photo_id": 2090,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "e9f89ad1edaf28a37c7c99ebe5b7f1f2548ae80e57fc618debf4e59936649e0d"
+    },
+    {
+      "packet_index": 13,
+      "row_id": 205774,
+      "person_id": 5358,
+      "person_name": "David J. Terry",
+      "photo_id": 2090,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "bf6ef91b900812f6b8d5c115c2eb4bc259fe95726009607f9c1f701994797150"
+    },
+    {
+      "packet_index": 14,
+      "row_id": 207435,
+      "person_id": 6341,
+      "person_name": "David Holder",
+      "photo_id": 2090,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "569763d21d98217d909fa2b4cf70a9f1796a2632e5e81cc432f0451659443866"
+    },
+    {
+      "packet_index": 15,
+      "row_id": 205396,
+      "person_id": 479,
+      "person_name": "Mary E. Sammons",
+      "photo_id": 2098,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "f2e50b15f6b0217755240ec5eeeb9ca27bc002ddfe9be12566b4614cc453f2cb"
+    },
+    {
+      "packet_index": 16,
+      "row_id": 204891,
+      "person_id": 10431,
+      "person_name": "Elizabeth Jack Ridgeway",
+      "photo_id": 2115,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "71b9b984b0202b4980922ae5700fefc01c50360e06063a686dcdb2de258d69ab"
+    },
+    {
+      "packet_index": 17,
+      "row_id": 204775,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "photo_id": 2115,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "4a82dd9766271e161e29327634137faea17266b189b9d877162f16f4cbb2c70a"
+    },
+    {
+      "packet_index": 18,
+      "row_id": 206358,
+      "person_id": 4683,
+      "person_name": "Anna Elizabeth",
+      "photo_id": 2116,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "68d4bddaae12c9c033c699159aa8132ffbf63be1a0f4b7b8fa384e4c7b1a9c02"
+    },
+    {
+      "packet_index": 19,
+      "row_id": 207562,
+      "person_id": 10431,
+      "person_name": "Elizabeth Jack Ridgeway",
+      "photo_id": 2116,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "2faee6bfa9f10ff8d8ea27cb7974391acbf7f9eddf765a14d1d25dabc56a6856"
+    },
+    {
+      "packet_index": 20,
+      "row_id": 207436,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "photo_id": 2116,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "8a89c1a4f1ac4a9045260731f095ec395782b08d16d5bab2b97c949fb112daac"
+    },
+    {
+      "packet_index": 21,
+      "row_id": 207046,
+      "person_id": 4683,
+      "person_name": "Anna Elizabeth",
+      "photo_id": 2117,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "5ea006f116b467d585554bbfcf0e11944e3c5121d1c17fb0d3d994b5d913dd9a"
+    },
+    {
+      "packet_index": 22,
+      "row_id": 205265,
+      "person_id": 10431,
+      "person_name": "Elizabeth Jack Ridgeway",
+      "photo_id": 2117,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "cbf8422be509b8b4003e4b4220f6fcb597b097957ef7eaf0828dcae7a486c536"
+    },
+    {
+      "packet_index": 23,
+      "row_id": 205150,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "photo_id": 2117,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "c2ff6d971d9a8b7e38a326473cd744e84a377f2ed38044ce9509fd6f7be19657"
+    },
+    {
+      "packet_index": 24,
+      "row_id": 206769,
+      "person_id": 4683,
+      "person_name": "Anna Elizabeth",
+      "photo_id": 2118,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "239e5214a0b1a57284c98f316e06bebe2929583c4f202d3c7251a2c42efb5169"
+    },
+    {
+      "packet_index": 25,
+      "row_id": 204981,
+      "person_id": 10431,
+      "person_name": "Elizabeth Jack Ridgeway",
+      "photo_id": 2118,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "3907a471e4311080ccfdb88a721d1e835db2c465baadd2ce97aa628ff1c2bbe2"
+    },
+    {
+      "packet_index": 26,
+      "row_id": 204881,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "photo_id": 2118,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "7f9ed26889165b04b591d2a740f7e5cce45da24b7b301982ce106c73563c37b6"
+    },
+    {
+      "packet_index": 27,
+      "row_id": 207427,
+      "person_id": 4683,
+      "person_name": "Anna Elizabeth",
+      "photo_id": 2119,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "a0c03d2b1bce3ec22a180a6567b78eaf1fff41f9aae124d04f07dd84de382932"
+    },
+    {
+      "packet_index": 28,
+      "row_id": 205622,
+      "person_id": 10431,
+      "person_name": "Elizabeth Jack Ridgeway",
+      "photo_id": 2119,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "22f83bd6a84a8d2f5a85eff44bec9ca8b2bec8da4f8bac13aa603737080ad9e4"
+    },
+    {
+      "packet_index": 29,
+      "row_id": 205517,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "photo_id": 2119,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "ad8b31df56f7ef8dcbbe313285bb00cd294685a405c7e65f98ae5e9755ba8b65"
+    },
+    {
+      "packet_index": 30,
+      "row_id": 205145,
+      "person_id": 4683,
+      "person_name": "Anna Elizabeth",
+      "photo_id": 2120,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "63c7c23ac7322888bf072aeeea0ec524433e626fd2729cf73ffa0e521144d85a"
+    },
+    {
+      "packet_index": 31,
+      "row_id": 206313,
+      "person_id": 10431,
+      "person_name": "Elizabeth Jack Ridgeway",
+      "photo_id": 2120,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "6614082ab2629fbc72169de079071e31eecffb2958d9909a90dee46f397131ce"
+    },
+    {
+      "packet_index": 32,
+      "row_id": 205255,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "photo_id": 2120,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "c08cabac14f1227dea0db0a9dc759102a30083c9f7004a50bb5a67e7acac3c1b"
+    },
+    {
+      "packet_index": 33,
+      "row_id": 205877,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2123,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "ab3f013817ed537df0b4250bd9f90424830c397e8f2d6979f34f8d2af518e9a7"
+    },
+    {
+      "packet_index": 34,
+      "row_id": 206272,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2125,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "42f8d9483d7ab9d3aa64e94d8410c8374ac91ed729b8ca57c7a2424f6265936b"
+    },
+    {
+      "packet_index": 35,
+      "row_id": 206971,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2126,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "ba9520659bc310cdbe37e0235962f4823fcd90fed27343019dbcfc5a7d1346cb"
+    },
+    {
+      "packet_index": 36,
+      "row_id": 207351,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2128,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "69a87cfe76b5497003ca4e3ffc6aa0e12bca0d695460edec5c1e6ba8b6d52039"
+    },
+    {
+      "packet_index": 37,
+      "row_id": 206211,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2135,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "e36b8571fc643f9711ee245e4162738687428fa19832aac4b94d4c90d8f85828"
+    },
+    {
+      "packet_index": 38,
+      "row_id": 207099,
+      "person_id": 6931,
+      "person_name": "Sarah Jane Harmon Ridgeway",
+      "photo_id": 2137,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d01433d04df9d42b85caa0ebe13347dbbd93450a41701464a3bf21a2e1914835"
+    },
+    {
+      "packet_index": 39,
+      "row_id": 207004,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2139,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "2eb2641ab085d75bfb2f193db5297b7ee63c3beb3cf167f23a068c0db7378aa8"
+    },
+    {
+      "packet_index": 40,
+      "row_id": 205880,
+      "person_id": 324,
+      "person_name": "John Durham Jr",
+      "photo_id": 2142,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "0f214039691812e3b4384ada150ecb7674c83ec1e3801ee06847776dc0c421e5"
+    },
+    {
+      "packet_index": 41,
+      "row_id": 206221,
+      "person_id": 702,
+      "person_name": "John Durham Sr",
+      "photo_id": 2142,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "ad934d1d46172d8bc38fa6ecc8898d9334efea3cbf831a394a0ca2efc91ecb04"
+    },
+    {
+      "packet_index": 42,
+      "row_id": 206955,
+      "person_id": 10493,
+      "person_name": "John T Durham",
+      "photo_id": 2142,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "7279c4c4824901f89f2835b797391fb91da01f5baeabf750a5274e91d4ce13e3"
+    },
+    {
+      "packet_index": 43,
+      "row_id": 206504,
+      "person_id": 7120,
+      "person_name": "Cott Ridgeway",
+      "photo_id": 2155,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "875e939c8377eec2aaa24be991efefc830ae527ac5f43f2e0e874bee7663ceff"
+    },
+    {
+      "packet_index": 44,
+      "row_id": 207269,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 2161,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "49c4f9eacd7326740f0ea2227e92a5fbfce8f7ec19612bca003564fb91b5b9cd"
+    },
+    {
+      "packet_index": 45,
+      "row_id": 206542,
+      "person_id": 3247,
+      "person_name": "William McKinley Durham",
+      "photo_id": 2164,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "1f175be9938e025c8f67627ed963c48a819c693364cb5da9b9ba2cfdacf013f7"
+    },
+    {
+      "packet_index": 46,
+      "row_id": 206277,
+      "person_id": 4606,
+      "person_name": "Winfield Allen Ridgeway Jr",
+      "photo_id": 2167,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "8e8d166651d1a8626561df5666438d1f55fa66a2645bc425394c1e3b205fbb95"
+    },
+    {
+      "packet_index": 47,
+      "row_id": 207190,
+      "person_id": 7158,
+      "person_name": "Sarah Eunice Ridgeway Sammons",
+      "photo_id": 2183,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "8043ee73f99060ddbd23b09b38849ba3aa7f817add08cfcb3bf4c865c34c0d3c"
+    },
+    {
+      "packet_index": 48,
+      "row_id": 205297,
+      "person_id": 9191,
+      "person_name": "Sarah Collier Miller",
+      "photo_id": 2183,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "fbd45fc141e754380e66f7e7ba65c0c1fc7005bcff63e0533d30ed90716d2e1f"
+    },
+    {
+      "packet_index": 49,
+      "row_id": 205309,
+      "person_id": 283,
+      "person_name": "Mary Elizabeth Dean",
+      "photo_id": 2220,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "7eaaa3ac528addad8589243fd636433526bf5de093972820de9eb58aa92135c7"
+    },
+    {
+      "packet_index": 50,
+      "row_id": 205115,
+      "person_id": 479,
+      "person_name": "Mary E. Sammons",
+      "photo_id": 2220,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "1a6a448e9c43e82736b831efe35f4359afd4e1cb8e3c034c1300482b9a7ab6fc"
+    },
+    {
+      "packet_index": 51,
+      "row_id": 204795,
+      "person_id": 2313,
+      "person_name": "Mary Dean",
+      "photo_id": 2220,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d7b030635aa6ad2d6df4061326ed016911115b679a5bf70d4c48e18bc9b66a66"
+    },
+    {
+      "packet_index": 52,
+      "row_id": 205427,
+      "person_id": 3016,
+      "person_name": "LORRAINE SMITH Bass",
+      "photo_id": 2279,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "2ae25930f08fd89cdbb3d0a32953897bf7ed5d1705cfa3f20571d041cb0cc677"
+    },
+    {
+      "packet_index": 53,
+      "row_id": 207197,
+      "person_id": 7491,
+      "person_name": "David R. Street",
+      "photo_id": 2328,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "c352bc4338a1160b218629b05d85fe6d54de782960c1af384f87d1f49216147f"
+    },
+    {
+      "packet_index": 54,
+      "row_id": 205180,
+      "person_id": 9510,
+      "person_name": "David Street",
+      "photo_id": 2328,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "32397e9fd9b0ef9725055af3410b67354b22b8880db0a3ab7e075e1c21772fa7"
+    },
+    {
+      "packet_index": 55,
+      "row_id": 206029,
+      "person_id": 7487,
+      "person_name": "David P. Street",
+      "photo_id": 2329,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "85804e392ae94fa71f81d47bb5f94ccfe39c02545902fa62e947a095ab9f057d"
+    },
+    {
+      "packet_index": 56,
+      "row_id": 204903,
+      "person_id": 9510,
+      "person_name": "David Street",
+      "photo_id": 2329,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "18bd6e9d380c4dfbd2465266d7627228c03e449750efb48434afb6624d0989b6"
+    },
+    {
+      "packet_index": 57,
+      "row_id": 205160,
+      "person_id": 7960,
+      "person_name": "Terry Wilson Davis",
+      "photo_id": 2336,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "1381ccdcb7d957510264c9b610c4458602c40e5acae8dc77d3acc1881e7859e5"
+    },
+    {
+      "packet_index": 58,
+      "row_id": 205761,
+      "person_id": 5358,
+      "person_name": "David J. Terry",
+      "photo_id": 2342,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "905d4ee981536a480df437d7edf4ab0e7e2796edfef099bcecab5e1ed588e621"
+    },
+    {
+      "packet_index": 59,
+      "row_id": 205906,
+      "person_id": 4496,
+      "person_name": "Pearl Chappelle",
+      "photo_id": 2419,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "c85b6f4f80a8916620fe6a291f9c762f0df26c07300ba514a6e2e4859c68e366"
+    },
+    {
+      "packet_index": 60,
+      "row_id": 206075,
+      "person_id": 6716,
+      "person_name": "Anna Jeanette",
+      "photo_id": 2464,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "788e69f83c3f70013acfbe9e7b8c6369347cd04ca9a06c7df2cd78e7f87cd07e"
+    },
+    {
+      "packet_index": 61,
+      "row_id": 207158,
+      "person_id": 8065,
+      "person_name": "Anna Elizabeth Wilson",
+      "photo_id": 2465,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d171cc170da71e598012edec8e7fc6770d63b29827e8f8672da2adab2306d8f6"
+    },
+    {
+      "packet_index": 62,
+      "row_id": 206003,
+      "person_id": 3586,
+      "person_name": "Charles Edward",
+      "photo_id": 2466,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "28d574ccc7bf8ea2fd36577134bda7268e5846dee383cc3160e935d76dc48114"
+    },
+    {
+      "packet_index": 63,
+      "row_id": 205310,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "photo_id": 2470,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "51e285ce3fcf7b7e7b609e865ffd678d48701966633b56875882e9e27b6945c4"
+    },
+    {
+      "packet_index": 64,
+      "row_id": 205013,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "photo_id": 2471,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "02ad193168902ade637ed7ec7b7937d003bee347b171c6af8ab02998d20aa67e"
+    },
+    {
+      "packet_index": 65,
+      "row_id": 207966,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "photo_id": 2472,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d6fee59b62416eed95d27bb406acfad28b42ef680208438e5b2069cf87faaf42"
+    },
+    {
+      "packet_index": 66,
+      "row_id": 205398,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "photo_id": 2473,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "b0e60ec037b21d18ffc06ac2863b0f927a16abbc97b8c54231faac45a9290ab9"
+    },
+    {
+      "packet_index": 67,
+      "row_id": 206950,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "photo_id": 2482,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "48f7ea271e2022a1f2966c65e946b6e741d1fccf6f20f1c1f4de87323511b8f6"
+    },
+    {
+      "packet_index": 68,
+      "row_id": 207044,
+      "person_id": 8058,
+      "person_name": "Howard Clifton Wilson",
+      "photo_id": 2482,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "984baee082def2bee081b3a58651d17aabbb734393c2942e5d1f62d843372c93"
+    },
+    {
+      "packet_index": 69,
+      "row_id": 207330,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "photo_id": 2484,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "6cf76891c905d70c4d864adb2869854dfcf7fb8c4f9ab898e4faf8ded5fc78ad"
+    },
+    {
+      "packet_index": 70,
+      "row_id": 207422,
+      "person_id": 8058,
+      "person_name": "Howard Clifton Wilson",
+      "photo_id": 2484,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "09c6f3ef2392ada4a61cc42794ebe094e3e1b30efc4b49bac6d7fcd3cbdb659e"
+    }
+  ],
+  "pointer_clears": [
+    {
+      "photo_id": 2067,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "expected_pre_primary_person_id": 7372,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "84bffd927457e6c7f1679ed97184617f03194356a85b895144f91b97fd2b6513"
+    },
+    {
+      "photo_id": 2070,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "expected_pre_primary_person_id": 7372,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "93ccfcc045601cbc476bd1bac70add0e1cf553f3cd9aa82be4e6e18c6b2e47cf"
+    },
+    {
+      "photo_id": 2117,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "expected_pre_primary_person_id": 10447,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "62ad4c3dc75ea73ffcacd3891682626fcce57a04244a98255e60832650843f64"
+    },
+    {
+      "photo_id": 2118,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "expected_pre_primary_person_id": 10447,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d977090c1b4ffce04307d03673174e72d129ad395b36374d30987f0c0a9f38e7"
+    },
+    {
+      "photo_id": 2119,
+      "person_id": 10447,
+      "person_name": "Elizabeth Ann Ridgeway",
+      "expected_pre_primary_person_id": 10447,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "542ad857994ee63bcc40dc676e1c426602c2f14ea3067d115285b4fc3a7ee9b2"
+    },
+    {
+      "photo_id": 2120,
+      "person_id": 4683,
+      "person_name": "Anna Elizabeth",
+      "expected_pre_primary_person_id": 4683,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "69f04e95d80137ef6acdd0b4b20257236188981f8418bdad2eec4c987c3ff0df"
+    },
+    {
+      "photo_id": 2123,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "expected_pre_primary_person_id": 7339,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "ba38906dd7a9ea0dc3aeb55c9fe5ae88a6c47bbb8ba0c43da20f6dedb0811201"
+    },
+    {
+      "photo_id": 2125,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "expected_pre_primary_person_id": 7339,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "d51b98aa136f4074bdb83fae3a389d9fd5e92a5ff8ff35ce68910ed8eec40150"
+    },
+    {
+      "photo_id": 2135,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "expected_pre_primary_person_id": 7339,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "1c505d8ad4eaa06d5a22039f9d7a1a8a3e3e4d56b51536ba96e53228a3e08fd4"
+    },
+    {
+      "photo_id": 2139,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "expected_pre_primary_person_id": 7339,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "9dcefc8246f4a7955bc7d9e057988f085dc361a9aa032dd3a4812573d9c01962"
+    },
+    {
+      "photo_id": 2161,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "expected_pre_primary_person_id": 7339,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "f14c500596fe77b98a134127dbda253f276a41f01b9ecd7bb672782bdeb1651c"
+    },
+    {
+      "photo_id": 2336,
+      "person_id": 7960,
+      "person_name": "Terry Wilson Davis",
+      "expected_pre_primary_person_id": 7960,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "dedcab14541f1f4fa5639e5cf4b9b2dab06bc877aab2168207e6987aed5dc7d9"
+    },
+    {
+      "photo_id": 2419,
+      "person_id": 4496,
+      "person_name": "Pearl Chappelle",
+      "expected_pre_primary_person_id": 4496,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "8d6b4f72af03a72909c8df5e68998af91645e41a8c6e874708c32cfa79ed6f79"
+    },
+    {
+      "photo_id": 2470,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "expected_pre_primary_person_id": 7905,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "e587f6c3a940bd478d34454de7236a33e98613e43ff602a6543216015f9bdcf8"
+    },
+    {
+      "photo_id": 2471,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "expected_pre_primary_person_id": 7905,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "3cc7baf2a33ec5242a525d5b7dfed5179b09033048edafd6a3e325ac200d5887"
+    },
+    {
+      "photo_id": 2472,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "expected_pre_primary_person_id": 7905,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "b61e915a15dc024f7b2afaca2a762447a9d398ee09aa7f91ba4de7b2a36049da"
+    },
+    {
+      "photo_id": 2473,
+      "person_id": 7905,
+      "person_name": "Clarence Wilson",
+      "expected_pre_primary_person_id": 7905,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 8, ruled 2026-12-05",
+      "entry_digest": "91fd19bd34cc243b62c95a1e8298d90df72093193112021afe98cee59509f290"
+    }
+  ],
+  "affected_profiles": {
+    "283": {
+      "person_name": "Mary Elizabeth Dean",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "a6dae31c761fd597393d123482d0c97cf83edacdd3949f293867d4c833286045",
+      "entry_digest": "6200f783f8f54853ce2d5bb1b508309bbca3231af612393c20be68dc8b3dcce6"
+    },
+    "324": {
+      "person_name": "John Durham Jr",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "62b211029944a56ac1e04315b7f46e544360640992fe983c1981e0f3c260f8b3",
+      "entry_digest": "4605fe17e2d4cc5d7929b9ea2afec64f3340aef8f23103f4c548564983e2a6de"
+    },
+    "479": {
+      "person_name": "Mary E. Sammons",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "9bce1ccf50ae4864a8dfe66a32e0cd1f41709683cd79b267429825bb5887d3fc",
+      "entry_digest": "47417749fdb9ea7cef8c754d2b20919bdcc87ac4a0e77d6a37f1f7b8b38bfd42"
+    },
+    "702": {
+      "person_name": "John Durham Sr",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "14fa63369cf9686b2cfd41d1053aadb9b239ac867ea0a567148a92663c3e1bea",
+      "entry_digest": "8ff4ccc14bdff6f3685d6b54bf7675a64ff7c13cdf8334f0d6f1e5fc28b3a335"
+    },
+    "961": {
+      "person_name": "John Mosley",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        243
+      ],
+      "bio_fingerprint": "bdb024b41ae7aeb4255c6dff6cea42020fcbf52005e3a02a7d2af867208403b7",
+      "entry_digest": "04018acd89ae0af87d47b672706558320378d5fc66dc31b4addb729c5f7e191a"
+    },
+    "985": {
+      "person_name": "John M Mosley",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        243
+      ],
+      "bio_fingerprint": "901bbf5141f2d7e616626cd541891b39a9d5a698c5c40caf8bbf7925f522f380",
+      "entry_digest": "d22f1b1242a1687038920930a975a3e8859b03a033be0f42a05d8aa344821501"
+    },
+    "1046": {
+      "person_name": "John H Mosley",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "8bb772813cd7196bb796775bbb59433f0aac3482c2fc49eb92f2ddcea2852c79",
+      "entry_digest": "6ff182c2617d4d444e0915f741b29b970724ed3f2b272b89195362b694a31732"
+    },
+    "2313": {
+      "person_name": "Mary Dean",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        496
+      ],
+      "bio_fingerprint": "6c65d97d3aa6f47478992aeecc8840993c2f1e20e277ecc78253082e7e106486",
+      "entry_digest": "4cc84e306930da59ec904cf0ee8944ae34c9c1ef5d7d26e09621088a48deb7de"
+    },
+    "3016": {
+      "person_name": "LORRAINE SMITH Bass",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        96
+      ],
+      "bio_fingerprint": "15c863d3d6cc29d625a88af78940f694512fcca02b6c20a80df9592f2485c2d3",
+      "entry_digest": "25f5f07e99d8fab904d72d09946ff32cea84c0bad066e43447c1ced156ae605c"
+    },
+    "3247": {
+      "person_name": "William McKinley Durham",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        925,
+        928
+      ],
+      "bio_fingerprint": "7f6c557497c58cdba0b760d9252d789f5ee5c6f025488a9eaafdcd02e7d822f0",
+      "entry_digest": "983a4fafe45b6b325c92774a7e228a537d2069be6a425819c0c3e55a79723385"
+    },
+    "3586": {
+      "person_name": "Charles Edward",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        174,
+        175,
+        177
+      ],
+      "bio_fingerprint": "464da3434842f33220f61a7c2d3718bbd8560ffc99136ba7620ce43873d43ad2",
+      "entry_digest": "fe7499c9e19bb3f4e7f159d1fa9db8661fcc424c28b26573c6b06a8d7bbeccf3"
+    },
+    "4496": {
+      "person_name": "Pearl Chappelle",
+      "pre_link_count": 9,
+      "remaining_photo_ids_ordered": [
+        399,
+        1779,
+        401,
+        1778,
+        393,
+        1780,
+        1706,
+        395
+      ],
+      "bio_fingerprint": "a5890a8b31a146cc413c45fc8d85bb3e716d3a7b3341e5d2465f1da0ccb84c61",
+      "entry_digest": "b7d1c2223689f48fb6366269210f5d8bf7dcc663cb2157aa914c13226c843dd8"
+    },
+    "4606": {
+      "person_name": "Winfield Allen Ridgeway Jr",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "48a6e2460c9082e5539c653ff31526b65ceecf717c4d76ca4f5d6de0e393ff09",
+      "entry_digest": "a885c8d4cf7668f1158385136d070fd5c17303aff46dbdc1296c84d33869e8d4"
+    },
+    "4683": {
+      "person_name": "Anna Elizabeth",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "f5c9ff0164aa94c8caa8b5970cdb639306fea4f984d2f60aa5ed013697168c4c",
+      "entry_digest": "8987dc3417534f846295a24b590a2c2018e0678d2477431e850e83fb93d34780"
+    },
+    "5273": {
+      "person_name": "David Terry",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2342
+      ],
+      "bio_fingerprint": "4bf368e8e148025b71c339391742589e34bfb1331e7b974d5c330e83a6dded62",
+      "entry_digest": "4fbf3577d0bec2a1683bfc8fc1e23354e63e5e82f59d68d57f60dc4a671ae81e"
+    },
+    "5358": {
+      "person_name": "David J. Terry",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "79b533796fad98d5b9b636ddd64a4ad9336c0c2ae35ddc88a776684ded2c5bb3",
+      "entry_digest": "146df50b0b66c97dc0d63711fca02a4d2c640d67451282ad95829930ca916f97"
+    },
+    "6341": {
+      "person_name": "David Holder",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        1268
+      ],
+      "bio_fingerprint": "25efc941a3166503e3dd91a5bad7e6241013877bac660630f2cc95e63d5fbfcc",
+      "entry_digest": "16e0982749e8be40de5e2f9f454bd82c61a29d0b9d20bae51bf94db711206488"
+    },
+    "6716": {
+      "person_name": "Anna Jeanette",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        2340,
+        1663
+      ],
+      "bio_fingerprint": "b504be0a27a3badfb17f261c16599cc0093c289c4b715712d9b8bea71d2b6117",
+      "entry_digest": "77d0e55378882616d96f8d06deda5d0be92ec1d817b905b6513e7ca8f64e4134"
+    },
+    "6931": {
+      "person_name": "Sarah Jane Harmon Ridgeway",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "99821f897e341c036080f79da1eabdd353c69736f70032810355487d2b25b327",
+      "entry_digest": "18ff44d239611aeb9968ee9ebb29b27df3b2746dbce5d335429efd256d1eb3e4"
+    },
+    "7120": {
+      "person_name": "Cott Ridgeway",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "466d785a1a55186ed8b218ea95e48422b77696e19d48d39f185c9dbd32ab6602",
+      "entry_digest": "19a4dd21e574380de9cae6d0046204c0c4d05c7ce6b1121777594f8c8d2ea86e"
+    },
+    "7158": {
+      "person_name": "Sarah Eunice Ridgeway Sammons",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        1105
+      ],
+      "bio_fingerprint": "4038c8684c0557e30ff20ece802c3c50eb667df1d00a41509ca9c17112dde0f9",
+      "entry_digest": "a18d858e5a62f027545509363c7b81f8bbde0ef4cb8951827147e5225eed4a67"
+    },
+    "7185": {
+      "person_name": "Allen Reed Jr",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2074
+      ],
+      "bio_fingerprint": "1bf8986a5d9bf667ca6069533f6e4c8df5f5b8dcfd2af1b45295664839f8cacb",
+      "entry_digest": "e65bc181a706700d0b261f1ab39a4afb654969ead1450145d7176c8e4a0d8703"
+    },
+    "7339": {
+      "person_name": "James Ridgeway",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        3114
+      ],
+      "bio_fingerprint": "2ad397f324954e9b38052e379f96f9df5fbda66c2f9b2770f5531961045c875c",
+      "entry_digest": "9e6e5570cef07a93aa998576951e5e391367726bc5e0293f3c8bd0d68c24f1da"
+    },
+    "7351": {
+      "person_name": "Mary E. Mosley Reed",
+      "pre_link_count": 7,
+      "remaining_photo_ids_ordered": [
+        2064,
+        2077,
+        2066,
+        1760,
+        2067,
+        2070
+      ],
+      "bio_fingerprint": "a133dbac6c61e7427e26132e19d16b5d342c7fb52fcd38894cb864c1cf604856",
+      "entry_digest": "2ffe9723716dd2ae084c2fd249195fd93c4ff321c6d77317059c247626a3ac77"
+    },
+    "7372": {
+      "person_name": "Mary Virginia Sammons Reed",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        2068
+      ],
+      "bio_fingerprint": "b30526162504b4fbe39335eed6a1ff9f10a8c0ca837ab2ffd3219f62f394d693",
+      "entry_digest": "7c61b5d4f38bdc9261e3ca04169194e81c927a1e8546391c0a8fb0d9f57c312c"
+    },
+    "7487": {
+      "person_name": "David P. Street",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        2328,
+        2305
+      ],
+      "bio_fingerprint": "e6adc640488c894beb9de613ec88af9c479757bafd8801ce44c6434fb63d78a3",
+      "entry_digest": "f135ada3bcdb5392b528cd42e22f9cc1843ad59f6c46eb9abfd1396fe899ef2b"
+    },
+    "7491": {
+      "person_name": "David R. Street",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2329
+      ],
+      "bio_fingerprint": "d40dd19c25e113c86e894c2ce0e3fb14887c63d0c5cb187e3feb42f6dd6bc05a",
+      "entry_digest": "89c6d6d1117e74955d6835f3aede40c35b823772b23b39044733c392544f275d"
+    },
+    "7905": {
+      "person_name": "Clarence Wilson",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "0398e14580377d682a54e05e0ffb63827273a54e874287cc8c53037765cdaec4",
+      "entry_digest": "6bd8ff09a6e42e1598040731ed81b2f1ee9f678c4eedf895a8d6cd3e10f34298"
+    },
+    "7960": {
+      "person_name": "Terry Wilson Davis",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "1784ad0a2d5dd528e45b320555e10c72b4446201280e7b2e1289b0f4ae214c4d",
+      "entry_digest": "6d444f61c0f1c61f410ca40ac56d16146f682cb72ca5d5fc454e4abf4b90fc82"
+    },
+    "8025": {
+      "person_name": "Howard C. Wilson Sr",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        2486,
+        2487,
+        2488,
+        10
+      ],
+      "bio_fingerprint": "8df57e10b0204e9ed44d8860da8239dd117c79070b989973dfcebd28b6e1cbca",
+      "entry_digest": "ab421868618ff262b685a33f136ee95a56b51629afc6d605877ca1a8474ea8e8"
+    },
+    "8058": {
+      "person_name": "Howard Clifton Wilson",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        2486,
+        2488,
+        2487
+      ],
+      "bio_fingerprint": "4a4dc904fbe0234b313485f71655228fce1aaf3be6e611d16b31b0d2abcf3257",
+      "entry_digest": "b325675afc1813b293c80c5de9ec1374b093a5de1a47fcbe6a5da32d9e730008"
+    },
+    "8065": {
+      "person_name": "Anna Elizabeth Wilson",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "d5fa32a7c6b46f48bdd739112bfb4a43eb6c85b846d91de77ba6162895796d77",
+      "entry_digest": "9c7439fa6265500fee85a7794de8bc1c6c3359ca4eb13a00215a3cd41de45f5d"
+    },
+    "9185": {
+      "person_name": "Mary Elizabeth Thomas",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "1b6080069bcd6503739b43f62550aa59525de2edf3bf7ab8cdcb73d7d771e170",
+      "entry_digest": "d0f0503d384510b2a6381623e5340ae39e9583874ac1778870222a6bb243cc13"
+    },
+    "9191": {
+      "person_name": "Sarah Collier Miller",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "1c0128a57898a5d56e2fc9a2eed6ddcdd598b6ef51cc5137114fcf21378a57bd",
+      "entry_digest": "a4d28df5aa9d56d38e842a9e71dfa56e41a78aa1538e44316d0c945cc73e1275"
+    },
+    "9510": {
+      "person_name": "David Street",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "0f9ea78f60267802892038ced3c73b9894cabd108867b614558347309828b7a8",
+      "entry_digest": "04c0cd0c342a5c33b20161f753e87d7cf29b495f80ce43ec6bd93fde03dd0162"
+    },
+    "10431": {
+      "person_name": "Elizabeth Jack Ridgeway",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "d7a1beb17e9278d3114086ed44dd45cf677a6b062445ff89bef82c0024ce962e",
+      "entry_digest": "8f74c460a005be1cee2f358b444f952078aa745e1b151bf874b9d9ce8597b2ab"
+    },
+    "10447": {
+      "person_name": "Elizabeth Ann Ridgeway",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "3b5fcb95ba3850d066f765bf5092c958e46eaac707049fce5787176454427735",
+      "entry_digest": "ddd42f17f8c0199100fbb49f421e9eeace33dc98b211436964f73b7d9adb50b2"
+    },
+    "10493": {
+      "person_name": "John T Durham",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "2a75b17e2aad13d041eaa4183fe0038753077e72bda15d4cb87d959a186180a4",
+      "entry_digest": "6e4876e3d3448736aceb926b78df7b3066b4cf3020001328d067bcae55ce199e"
+    }
+  },
+  "zero_photo_profiles_after_detach": [
+    283,
+    324,
+    479,
+    702,
+    1046,
+    4606,
+    4683,
+    5358,
+    6931,
+    7120,
+    7905,
+    7960,
+    8065,
+    9185,
+    9191,
+    9510,
+    10431,
+    10447,
+    10493
+  ]
+}
