@@ -1,33 +1,33 @@
 {
  "package": "graph-export-phase2",
- "generated_at": "2026-12-01T01:17:22Z",
+ "generated_at": "2026-12-06T17:14:12Z",
  "baseline": {
-  "persons": 3830,
-  "relationships": 3943,
-  "personas": 23458,
-  "person_persona_links": 23458
+  "persons": 3846,
+  "relationships": 3920,
+  "personas": 23477,
+  "person_persona_links": 23477
  },
  "row_classes": {
-  "documented": 863,
-  "compiled": 953,
+  "documented": 852,
+  "compiled": 950,
   "excluded_cross_dataset_match": 98,
-  "asserted": 2029
+  "asserted": 2020
  },
- "rows_total": 3943,
+ "rows_total": 3920,
  "excluded_cross_dataset_rows": 98,
- "family_rows_on_edges": 3845,
+ "family_rows_on_edges": 3822,
  "pair_strongest": {
-  "documented": 528,
+  "documented": 521,
   "compiled": 532,
   "excluded_cross_dataset_match": 97,
-  "asserted": 1469
+  "asserted": 1457
  },
- "pairs_total": 2626,
- "pairs_spanning_classes": 58,
+ "pairs_total": 2607,
+ "pairs_spanning_classes": 64,
  "excluded_only_pairs": 97,
- "family_edges": 2529,
- "persons_in_any_pair": 1875,
- "nodes_exported": 1824,
+ "family_edges": 2510,
+ "persons_in_any_pair": 1876,
+ "nodes_exported": 1825,
  "parent_child_direction_conflicts": 3,
  "null_evidence_rows": [
   {
@@ -105,7 +105,7 @@
     "Agnes Beatrice Wright",
     "Samuel Jackson"
    ],
-   "documented_paths_len_le_4": 0
+   "documented_paths_len_le_4": 7
   },
   {
    "pair": [
@@ -113,7 +113,7 @@
     11872
    ],
    "names": [
-    "Isaac W. Harmon",
+    "Isaac Wilson Willie Harmon",
     "Lillie White"
    ],
    "documented_paths_len_le_4": 0
@@ -132,12 +132,12 @@
  ],
  "outputs": {
   "documented-links.json": {
-   "bytes": 1990871,
-   "sha256": "217e3c00e2f215f265c9f3d8faf2bb8ad21a31a83aa0957baa238afa7490a017"
+   "bytes": 2314908,
+   "sha256": "d60014c48d2dcbce0d9494b0f5a706cb6d479084293f8b07219ac375d71cb854"
   },
   "documented-links.graphml": {
-   "bytes": 778967,
-   "sha256": "22976f8b9be56a8850930e20ea478b79dbf15f33580a713689b10df64d7f6ed7"
+   "bytes": 775613,
+   "sha256": "5da392dd7799bf063779bd8391eed152e60a43312822ace3dd47e0aa7c8e5f84"
   }
  },
  "gates_passed": true

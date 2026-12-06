@@ -29,7 +29,17 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape as xml_escape
 
+REPO_ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+)
+if REPO_ROOT not in sys.path:
+    sys.path.insert(0, REPO_ROOT)
+
+from pipeline.clean.archive_naming_rules import get_clean_surname  # noqa: E402
+from pipeline.export.export_static_build_for_vercel import is_probably_living  # noqa: E402
+
 YEAR_RE = re.compile(r"\b(1[6-9]\d\d|20\d\d)\b")
+SUMMARY_YEAR_RE = re.compile(r"\b(1[6789]\d\d|20[012]\d)\b")
 KW_RE = re.compile(
     r"\b(census|certificate|deed|probate|obituary|bible|register|church|court|will)\b",
     re.IGNORECASE,
@@ -121,6 +131,92 @@ def build_graphml(nodes, edges):
     return "\n".join(lines) + "\n"
 
 
+def extract_summary_year(info_text):
+    """Extract first 4-digit year matching persons_summary.json logic."""
+    if not info_text:
+        return None
+    matches = SUMMARY_YEAR_RE.findall(str(info_text))
+    return int(matches[0]) if matches else None
+
+
+def load_person_metadata(cur):
+    """Load person biographical fields and audit flag categories read-only."""
+    cols = {r[1] for r in cur.execute("PRAGMA table_info(persons)").fetchall()}
+    wanted = ["person_id", "name", "birth_info", "death_info", "notes", "evidence_level"]
+    select_exprs = [c if c in cols else f"NULL AS {c}" for c in wanted]
+    person_rows = {}
+    for row in cur.execute(f"SELECT {', '.join(select_exprs)} FROM persons").fetchall():
+        pid, name, birth_info, death_info, notes, evidence_level = row
+        person_rows[pid] = {
+            "person_id": pid,
+            "name": name,
+            "birth_info": birth_info,
+            "death_info": death_info,
+            "notes": notes,
+            "evidence_level": int(evidence_level) if evidence_level is not None else 1,
+        }
+
+    audit_cats = defaultdict(set)
+    has_audit = cur.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='audit_flags'"
+    ).fetchone()
+    if has_audit:
+        for cat, p1, p2 in cur.execute(
+            "SELECT category, person_id, person_id_secondary FROM audit_flags"
+        ).fetchall():
+            if not cat:
+                continue
+            if p1 is not None:
+                audit_cats[p1].add(cat)
+            if p2 is not None:
+                audit_cats[p2].add(cat)
+    return person_rows, audit_cats
+
+
+def compute_aggregates(nodes, edges):
+    """Compute clan summaries and cross-clan pair counts from exported nodes and edges."""
+    tiers = ("documented", "compiled", "asserted")
+    node_surname = {n["id"]: n["surname"] for n in nodes}
+    clans = {}
+    for n in nodes:
+        sn = n["surname"]
+        if sn not in clans:
+            clans[sn] = {
+                "surname": sn,
+                "persons": 0,
+                "documented_links": 0,
+                "compiled_links": 0,
+                "asserted_links": 0,
+                "internal_documented_links": 0,
+                "internal_compiled_links": 0,
+                "internal_asserted_links": 0,
+            }
+        clans[sn]["persons"] += 1
+
+    pairs = {}
+    for e in edges:
+        cls = e["class"]
+        if cls not in tiers:
+            continue
+        sa = node_surname[e["source"]]
+        sb = node_surname[e["target"]]
+        if sa == sb:
+            clans[sa][f"{cls}_links"] += 1
+            clans[sa][f"internal_{cls}_links"] += 1
+        else:
+            clans[sa][f"{cls}_links"] += 1
+            clans[sb][f"{cls}_links"] += 1
+            a, b = (sa, sb) if sa < sb else (sb, sa)
+            if (a, b) not in pairs:
+                pairs[(a, b)] = {"a": a, "b": b, "documented": 0, "compiled": 0, "asserted": 0}
+            pairs[(a, b)][cls] += 1
+
+    return {
+        "clans": [clans[k] for k in sorted(clans)],
+        "clan_pairs": [pairs[k] for k in sorted(pairs)],
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     here = os.path.dirname(os.path.abspath(__file__))
@@ -157,7 +253,8 @@ def main():
         abort("baseline mismatch: got %s, spec %s" % (baseline, spec["baseline"]))
     print("baseline OK: %s" % baseline)
 
-    names = dict(qall("SELECT person_id, name FROM persons"))
+    person_meta, audit_cats = load_person_metadata(cur)
+    names = {pid: p["name"] for pid, p in person_meta.items()}
     rows = qall("SELECT id, person_a_id, person_b_id, relationship_type, "
                 "certainty, evidence_text FROM relationships ORDER BY id")
 
@@ -285,11 +382,25 @@ def main():
         node_ids.add(a)
         node_ids.add(b)
 
-    nodes = [{"id": pid, "name": names.get(pid),
-              "fact_count": fact_counts.get(pid, 0),
-              "citation_count": citation_counts.get(pid, 0),
-              "persona_count": persona_counts.get(pid, 0)}
-             for pid in sorted(node_ids)]
+    nodes = []
+    for pid in sorted(node_ids):
+        p = person_meta.get(pid, {})
+        name = p.get("name")
+        nodes.append({
+            "id": pid,
+            "name": name,
+            "surname": get_clean_surname(name) or "Other",
+            "birth_year": extract_summary_year(p.get("birth_info")),
+            "death_year": extract_summary_year(p.get("death_info")),
+            "is_living": bool(is_probably_living(p)) if p else False,
+            "evidence_level": p.get("evidence_level", 1),
+            "flags": sorted(audit_cats.get(pid, ())),
+            "fact_count": fact_counts.get(pid, 0),
+            "citation_count": citation_counts.get(pid, 0),
+            "persona_count": persona_counts.get(pid, 0),
+        })
+
+    aggregates = compute_aggregates(nodes, edges)
 
     # Spot-checks: documented-graph path counts (report-only)
     doc_adj = defaultdict(set)
@@ -325,6 +436,7 @@ def main():
         },
         "nodes": nodes,
         "edges": edges,
+        "aggregates": aggregates,
     }
     json_text = json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
     graphml_text = build_graphml(nodes, edges)
