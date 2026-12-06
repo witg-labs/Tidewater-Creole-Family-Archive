@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, CalendarClock, GitFork } from 'lucide-react';
+import { CalendarClock, GitFork, Route, Users } from 'lucide-react';
 import { fetchCachedJson } from '../utils/apiCache';
 import {
   buildFocusModel,
@@ -12,6 +12,7 @@ import FocusGraphCanvas from '../components/network/FocusGraphCanvas';
 import NetworkEdgePanel from '../components/network/NetworkEdgePanel';
 import NetworkNodeCard from '../components/network/NetworkNodeCard';
 import NetworkSearch from '../components/network/NetworkSearch';
+import PathFinderPanel from '../components/network/PathFinderPanel';
 
 export default function NetworkPage() {
   const [searchParams] = useSearchParams();
@@ -28,10 +29,16 @@ export default function NetworkPage() {
 
   const personParam = searchParams.get('person');
   const focalId = personParam ? Number(personParam) : null;
+  const fromParam = searchParams.get('from');
+  const toParam = searchParams.get('to');
+  const fromId = fromParam ? Number(fromParam) : null;
+  const toId = toParam ? Number(toParam) : null;
+  const isPathMode = !focalId && Boolean(fromParam || toParam || searchParams.get('mode') === 'path');
   const surnameParam = searchParams.get('surname') || null;
   const depth = Math.max(1, Math.min(3, Number(searchParams.get('depth')) || 1));
   const showAsserted = searchParams.get('asserted') === '1';
   const showCompiled = searchParams.get('compiled') !== '0';
+  const pathIncludeCompiled = searchParams.get('compiled') === '1';
 
   useEffect(() => {
     let active = true;
@@ -123,6 +130,10 @@ export default function NetworkPage() {
     setSelectedClanEdge(null);
     updateQuery((params) => {
       params.delete('surname');
+      params.delete('from');
+      params.delete('to');
+      params.delete('mode');
+      params.delete('compiled');
       params.set('person', String(numId));
       params.set('depth', '1');
     });
@@ -133,6 +144,10 @@ export default function NetworkPage() {
     updateQuery((params) => {
       params.delete('person');
       params.delete('depth');
+      params.delete('from');
+      params.delete('to');
+      params.delete('mode');
+      params.delete('compiled');
       params.set('surname', surname);
     });
   };
@@ -143,6 +158,77 @@ export default function NetworkPage() {
       params.delete('person');
       params.delete('depth');
       params.delete('surname');
+      params.delete('from');
+      params.delete('to');
+      params.delete('mode');
+      params.delete('compiled');
+    });
+  };
+
+  const handleOpenPathFinder = (startFromId = null) => {
+    setSelectedClanEdge(null);
+    updateQuery((params) => {
+      params.delete('person');
+      params.delete('depth');
+      params.delete('surname');
+      params.delete('asserted');
+      params.delete('compiled');
+      if (startFromId) {
+        params.delete('mode');
+        params.set('from', String(startFromId));
+      } else {
+        params.set('mode', 'path');
+      }
+    });
+  };
+
+  const handleSetPathFrom = (id) => {
+    updateQuery((params) => {
+      params.delete('person');
+      params.delete('depth');
+      params.delete('surname');
+      if (id) {
+        params.delete('mode');
+        params.set('from', String(id));
+      } else {
+        params.delete('from');
+        if (!params.get('to')) params.set('mode', 'path');
+      }
+    });
+  };
+
+  const handleSetPathTo = (id) => {
+    updateQuery((params) => {
+      params.delete('person');
+      params.delete('depth');
+      params.delete('surname');
+      if (id) {
+        params.delete('mode');
+        params.set('to', String(id));
+      } else {
+        params.delete('to');
+        if (!params.get('from')) params.set('mode', 'path');
+      }
+    });
+  };
+
+  const handleSwapPathEndpoints = () => {
+    updateQuery((params) => {
+      const f = params.get('from');
+      const t = params.get('to');
+      if (t) params.set('from', t);
+      else params.delete('from');
+      if (f) params.set('to', f);
+      else params.delete('to');
+      if (!f && !t) params.set('mode', 'path');
+      else params.delete('mode');
+    });
+  };
+
+  const handleTogglePathCompiled = () => {
+    updateQuery((params) => {
+      if (pathIncludeCompiled) params.delete('compiled');
+      else params.set('compiled', '1');
     });
   };
 
@@ -189,12 +275,20 @@ export default function NetworkPage() {
           <div className="space-y-2 max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-xs font-mono text-cyan-300">
               <GitFork className="w-3.5 h-3.5" />
-              <span>{focalId ? 'Neighborhood Focus View' : 'Clan Interconnection Overview'}</span>
+              <span>
+                {focalId
+                  ? 'Neighborhood Focus View'
+                  : isPathMode
+                    ? 'Kinship Path Finder'
+                    : 'Clan Interconnection Overview'}
+              </span>
             </div>
             <h1 className="font-serif-header text-2xl sm:text-3xl font-bold text-slate-100">
               {focalId && focusModel?.focalNode
                 ? `${focusModel.focalNode.name} — Neighborhood`
-                : 'Archive Kinship Network'}
+                : isPathMode
+                  ? 'How Are Two People Connected?'
+                  : 'Archive Kinship Network'}
             </h1>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Explore how the archive&apos;s families connect. Solid lines are links backed by record evidence in the archive; dashed lines rest on compiled sources; faint dotted lines are asserted in trees and not yet proven.
@@ -207,16 +301,32 @@ export default function NetworkPage() {
               docNodeMap={docNodeMap}
               onFocusPerson={handleFocusPerson}
             />
-            {focalId && (
+            <div className="flex items-center gap-1.5 bg-[#0a0d14] border border-white/10 rounded-xl p-1">
               <button
                 type="button"
                 onClick={handleBackToOverview}
-                className="min-h-[48px] sm:min-h-[40px] px-3.5 py-2 rounded-xl bg-[#0a0d14] hover:bg-white/5 border border-white/15 text-xs font-medium text-cyan-300 inline-flex items-center justify-center gap-1.5 transition-colors"
+                className={`min-h-[40px] sm:min-h-[34px] px-3 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 transition-colors ${
+                  !focalId && !isPathMode
+                    ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-400/30'
+                    : 'text-slate-300 hover:text-white hover:bg-white/5'
+                }`}
               >
-                <ArrowLeft className="w-3.5 h-3.5" />
-                <span>Family Overview</span>
+                <Users className="w-3.5 h-3.5" />
+                <span>Overview</span>
               </button>
-            )}
+              <button
+                type="button"
+                onClick={() => handleOpenPathFinder(null)}
+                className={`min-h-[40px] sm:min-h-[34px] px-3 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 transition-colors ${
+                  isPathMode
+                    ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-400/30'
+                    : 'text-slate-300 hover:text-white hover:bg-white/5'
+                }`}
+              >
+                <Route className="w-3.5 h-3.5" />
+                <span>Path Finder</span>
+              </button>
+            </div>
           </div>
         </div>
 
@@ -249,28 +359,30 @@ export default function NetworkPage() {
             <span className="font-mono text-slate-500">Loading archive export metadata…</span>
           )}
 
-          <div className="flex flex-wrap items-center gap-4">
-            {!focalId && (
-              <label className="inline-flex items-center gap-2 cursor-pointer text-slate-300 select-none min-h-[40px] sm:min-h-0">
+          {!isPathMode && (
+            <div className="flex flex-wrap items-center gap-4">
+              {!focalId && (
+                <label className="inline-flex items-center gap-2 cursor-pointer text-slate-300 select-none min-h-[40px] sm:min-h-0">
+                  <input
+                    type="checkbox"
+                    checked={showCompiled}
+                    onChange={handleToggleCompiled}
+                    className="rounded border-white/20 bg-[#0a0d14] text-amber-400 focus:ring-amber-400"
+                  />
+                  <span>Show compiled links</span>
+                </label>
+              )}
+              <label className="inline-flex items-center gap-2 cursor-pointer text-slate-200 select-none min-h-[40px] sm:min-h-0">
                 <input
                   type="checkbox"
-                  checked={showCompiled}
-                  onChange={handleToggleCompiled}
-                  className="rounded border-white/20 bg-[#0a0d14] text-amber-400 focus:ring-amber-400"
+                  checked={showAsserted}
+                  onChange={handleToggleAsserted}
+                  className="rounded border-white/20 bg-[#0a0d14] text-cyan-400 focus:ring-cyan-400"
                 />
-                <span>Show compiled links</span>
+                <span>Show asserted (unproven) links</span>
               </label>
-            )}
-            <label className="inline-flex items-center gap-2 cursor-pointer text-slate-200 select-none min-h-[40px] sm:min-h-0">
-              <input
-                type="checkbox"
-                checked={showAsserted}
-                onChange={handleToggleAsserted}
-                className="rounded border-white/20 bg-[#0a0d14] text-cyan-400 focus:ring-cyan-400"
-              />
-              <span>Show asserted (unproven) links</span>
-            </label>
-          </div>
+            </div>
+          )}
         </div>
       </div>
 
@@ -284,6 +396,22 @@ export default function NetworkPage() {
         <div className="bg-[#0f1420] border border-rose-500/30 rounded-2xl p-10 text-center text-sm text-rose-300">
           {error}
         </div>
+      ) : isPathMode ? (
+        <PathFinderPanel
+          doc={doc}
+          personsSummary={personsSummary}
+          docNodeMap={docNodeMap}
+          summaryById={summaryById}
+          fromId={fromId}
+          toId={toId}
+          includeCompiled={pathIncludeCompiled}
+          onSetFrom={handleSetPathFrom}
+          onSetTo={handleSetPathTo}
+          onSwap={handleSwapPathEndpoints}
+          onToggleCompiled={handleTogglePathCompiled}
+          onFocusPerson={handleFocusPerson}
+          onOpenClan={handleSelectClan}
+        />
       ) : focalId ? (
         focusModel?.found ? (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
@@ -314,6 +442,7 @@ export default function NetworkPage() {
                   displayedNodes={focusModel.nodes}
                   displayedEdges={focusModel.edges}
                   onFocusHere={handleFocusPerson}
+                  onFindPathFromHere={(id) => handleOpenPathFinder(id)}
                 />
               )}
               {selectedFocusEdge && (
