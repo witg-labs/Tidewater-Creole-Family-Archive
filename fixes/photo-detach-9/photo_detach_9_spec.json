@@ -1,0 +1,970 @@
+{
+  "package": "photo-detach-9",
+  "ruling_date": "2026-12-06",
+  "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2707,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2671,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "links_to_detach": [
+    {
+      "packet_index": 1,
+      "row_id": 204761,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "photo_id": 2486,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "5bffa0e31d7a52f4625e20ac379b650d857e2471ae71e7c41f700a4cb77f1eb7"
+    },
+    {
+      "packet_index": 2,
+      "row_id": 204866,
+      "person_id": 8058,
+      "person_name": "Howard Clifton Wilson",
+      "photo_id": 2486,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "950338b3f5ad6437689035640233d8cbf4d4d36c2bd16ab43bdf0d5550195f69"
+    },
+    {
+      "packet_index": 3,
+      "row_id": 207218,
+      "person_id": 4538,
+      "person_name": "Howard Attix Carter",
+      "photo_id": 2487,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "ce5d5837c52026fa4e05d67854a793318a4e420edff2de8738193aa44721b3b9"
+    },
+    {
+      "packet_index": 4,
+      "row_id": 205431,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "photo_id": 2487,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "081d1cf80c58bbfc3df7bb2a8aa16bf6e01320dae047a36fb038f07d0669da6d"
+    },
+    {
+      "packet_index": 5,
+      "row_id": 205504,
+      "person_id": 8058,
+      "person_name": "Howard Clifton Wilson",
+      "photo_id": 2487,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "a7488c6e8af05e829e357ce8eb1022646579ac7ba296f1c382f397397abe494c"
+    },
+    {
+      "packet_index": 6,
+      "row_id": 206101,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "photo_id": 2488,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "43cb9c2d7ae7390e13ac528d2e9559233e32a1b0a65d95d215fb7b0ecbe2f1ae"
+    },
+    {
+      "packet_index": 7,
+      "row_id": 205244,
+      "person_id": 8058,
+      "person_name": "Howard Clifton Wilson",
+      "photo_id": 2488,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "8b4f4f12a57d09e078007923b350d24f0d431c6d6eb4c2d733b48bbe120109c8"
+    },
+    {
+      "packet_index": 8,
+      "row_id": 206857,
+      "person_id": 77,
+      "person_name": "Mabel Carter",
+      "photo_id": 2496,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "68ae620062e533e6f73dcd27865e1fb1c848ffa4f8f27d365f99b22d0ad4c2be"
+    },
+    {
+      "packet_index": 9,
+      "row_id": 207384,
+      "person_id": 4030,
+      "person_name": "Seever Wright",
+      "photo_id": 2545,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "ed002bc19faec440186f0bbc6f84c023a6c5a6d0e2e5930f1fff4a43d3654837"
+    },
+    {
+      "packet_index": 10,
+      "row_id": 205181,
+      "person_id": 4047,
+      "person_name": "Nancy Wright",
+      "photo_id": 2561,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "780dc151e9c9656bf1f453c07469bd8ba20580782c67276cee26a73c640cb627"
+    },
+    {
+      "packet_index": 11,
+      "row_id": 205535,
+      "person_id": 4047,
+      "person_name": "Nancy Wright",
+      "photo_id": 2563,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "28524b8f1db151aa6d9284e02cf758688b3251653ba895fb9ae458edc49cdc14"
+    },
+    {
+      "packet_index": 12,
+      "row_id": 207710,
+      "person_id": 1709,
+      "person_name": "Custis Johnson",
+      "photo_id": 2636,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "10b1665a82eaa6c4f9c48aa4a101dd7b5ad01fc66e105b00479ddd44460b951b"
+    },
+    {
+      "packet_index": 13,
+      "row_id": 207712,
+      "person_id": 1710,
+      "person_name": "Phillip Jackson",
+      "photo_id": 2641,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "6e53de6d506b1e4e979b71e2a2cded9f583f9c357bcc2519f9bba6e5811d4de4"
+    },
+    {
+      "packet_index": 14,
+      "row_id": 208094,
+      "person_id": 10513,
+      "person_name": "Charles Harold hanzer Sr",
+      "photo_id": 2672,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "5fd47c62f4da06ff93f147ba3ca1f0d4aa3ccdbdb7c7911f8c5be3ae64b91b7b"
+    },
+    {
+      "packet_index": 15,
+      "row_id": 207991,
+      "person_id": 969,
+      "person_name": "Ernest Carney",
+      "photo_id": 2678,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "693709c40f0da50e5d47bc8eba0a6d5acb1148a79367f2e166825f8b04e7742a"
+    },
+    {
+      "packet_index": 16,
+      "row_id": 207995,
+      "person_id": 4176,
+      "person_name": "Daniel Coker",
+      "photo_id": 2700,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "f57bf19a3793039a010d1870f4bd48718369e7464a5e98dc7cefbfefd688cf5c"
+    },
+    {
+      "packet_index": 17,
+      "row_id": 207996,
+      "person_id": 4176,
+      "person_name": "Daniel Coker",
+      "photo_id": 2701,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "15382998e595f005b6cc5a2a460cb6d5205458295e7f5bf7fc94418295a27326"
+    },
+    {
+      "packet_index": 18,
+      "row_id": 207999,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2714,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "d86d9799dbab77073268453205b5a95911bbad1a441bd33debaf1ea8d9462e7e"
+    },
+    {
+      "packet_index": 19,
+      "row_id": 208000,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2715,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "e93c21d4a6b5253108c80e748654d8c7d288eaafe48acd09b9512a38284d3987"
+    },
+    {
+      "packet_index": 20,
+      "row_id": 208001,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2716,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "10b2b483ef9223800be8059cc383013ae63be1f0c4879592dd70fc91adbcf088"
+    },
+    {
+      "packet_index": 21,
+      "row_id": 208002,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2717,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "7dc4da93d5594754b1c48999859dfce24898d31446b6dba6148b90578b2b2339"
+    },
+    {
+      "packet_index": 22,
+      "row_id": 208003,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2718,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "d9d9b2f453d4cb790b413f15c94f566d222e62bb1710ea673da82aa6414dcf48"
+    },
+    {
+      "packet_index": 23,
+      "row_id": 208004,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2719,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "e76ee6feb1a94114ef9eac976ae61de5bc98984781b76194a8aca76df811397e"
+    },
+    {
+      "packet_index": 24,
+      "row_id": 208005,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2720,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "81c3191ef8486826f057d36ef88d456e85aa937904d952e9e1de223bf96edad1"
+    },
+    {
+      "packet_index": 25,
+      "row_id": 208006,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2721,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "3d69b6ffab2924bed9db862502b7d7c2871a0ea70cc7e92591d0fb3b879eb0e9"
+    },
+    {
+      "packet_index": 26,
+      "row_id": 208007,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "photo_id": 2722,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "362432c1c24f940a723a36af3d8a5cb59ab7ec3c5502c80fcdfc60c013e1c043"
+    },
+    {
+      "packet_index": 27,
+      "row_id": 208023,
+      "person_id": 2070,
+      "person_name": "Emmanuel Harmon",
+      "photo_id": 2895,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "2b961e28977df6a9a41417c09a37ef55a20c5610e82abd3c3f3bfcb76ae3bbd8"
+    },
+    {
+      "packet_index": 28,
+      "row_id": 208024,
+      "person_id": 2070,
+      "person_name": "Emmanuel Harmon",
+      "photo_id": 2896,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "e9cc847eb662ea7ae9464376441e07b0523d7c49dee382981da4d1de6f2e83d6"
+    },
+    {
+      "packet_index": 29,
+      "row_id": 208025,
+      "person_id": 2070,
+      "person_name": "Emmanuel Harmon",
+      "photo_id": 2897,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "1a74e54ef522f685ef75491d59461e329fd3d8d1f4410c95fec347fac975c7f1"
+    },
+    {
+      "packet_index": 30,
+      "row_id": 208416,
+      "person_id": 75,
+      "person_name": "Sarah Carter",
+      "photo_id": 3051,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "4b86b229da0912bb7e61cb33530321c19586f54e7363157aad2a23137e0d18f2"
+    },
+    {
+      "packet_index": 31,
+      "row_id": 208054,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "photo_id": 3114,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "47f19ae2e36bd0854baf6322852ecc9410f4d2d74cbef2e9b298f92a68f377b1"
+    },
+    {
+      "packet_index": 32,
+      "row_id": 208114,
+      "person_id": 7242,
+      "person_name": "Alfred Perkins Sammons",
+      "photo_id": 3126,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "fe0cb38081276f477ab71093812ac7a2f27a95f05743869f45545e8ef881e123"
+    },
+    {
+      "packet_index": 33,
+      "row_id": 208142,
+      "person_id": 8187,
+      "person_name": "Alsup Davis",
+      "photo_id": 3400,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "e07b1fea67efb7f0f8efbb818fbb99e1e091080707a9ef9f813af75786aeadbe"
+    },
+    {
+      "packet_index": 34,
+      "row_id": 208146,
+      "person_id": 4980,
+      "person_name": "James Edward Davis",
+      "photo_id": 3404,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "fb7b207793b3ac2b1aa73f7a2895c9ad563c816f6923f937482524cd2b3aed7f"
+    },
+    {
+      "packet_index": 35,
+      "row_id": 208276,
+      "person_id": 4455,
+      "person_name": "Eleanor Davis",
+      "photo_id": 3608,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "75270fc20644a4e90180af8995fbea512b2a4557b0d9fdb6b43dd35de7e58563"
+    },
+    {
+      "packet_index": 36,
+      "row_id": 208278,
+      "person_id": 8530,
+      "person_name": "NICHOLAS Davis Thomas",
+      "photo_id": 3616,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "dc30b2528aefe1e83b3f895e459e0a9ffb3553f3e6f134e9b64d437e0189447e"
+    }
+  ],
+  "pointer_clears": [
+    {
+      "photo_id": 2486,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "expected_pre_primary_person_id": 8025,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "4d0e6ee56464d6167ac7c883c765afada5095968a04ac908c69bc44a40acf838"
+    },
+    {
+      "photo_id": 2487,
+      "person_id": 8025,
+      "person_name": "Howard C. Wilson Sr",
+      "expected_pre_primary_person_id": 8025,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "76adade9ab789f7372f7b0188f832a181ca1568742aeb2f8141ca0d94b697d39"
+    },
+    {
+      "photo_id": 2561,
+      "person_id": 4047,
+      "person_name": "Nancy Wright",
+      "expected_pre_primary_person_id": 4047,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "0109b4b7bec8e670e3c23619a998424d55871d119b8f099b8c6ab5a6255bbfe2"
+    },
+    {
+      "photo_id": 2563,
+      "person_id": 4047,
+      "person_name": "Nancy Wright",
+      "expected_pre_primary_person_id": 4047,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "7fd34321e65bc0de58e200882d92efc675d296216392b387b60afce41dd27334"
+    },
+    {
+      "photo_id": 2636,
+      "person_id": 1709,
+      "person_name": "Custis Johnson",
+      "expected_pre_primary_person_id": 1709,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "e80f2fd8f42f8fcfb939165fa6bcbbe8571795cbfcc9889c67566fd092d16575"
+    },
+    {
+      "photo_id": 2641,
+      "person_id": 1710,
+      "person_name": "Phillip Jackson",
+      "expected_pre_primary_person_id": 1710,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "fe01f53e2c79a05cc11021ccb572c52e49175688dfdbf4fa0c42cab7a1d6b22b"
+    },
+    {
+      "photo_id": 2672,
+      "person_id": 10513,
+      "person_name": "Charles Harold hanzer Sr",
+      "expected_pre_primary_person_id": 10513,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "aee091bea53c04f0cec5de4b5996c71b7106e0937487dfc6725ff1d3fca895e7"
+    },
+    {
+      "photo_id": 2678,
+      "person_id": 969,
+      "person_name": "Ernest Carney",
+      "expected_pre_primary_person_id": 969,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "f13de1b04f31f93a05e88fc35457587e3efaf2252bcb8ce4c0a20179547f1d1e"
+    },
+    {
+      "photo_id": 2700,
+      "person_id": 4176,
+      "person_name": "Daniel Coker",
+      "expected_pre_primary_person_id": 4176,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "8526001fc9b3aa7239f1e0968d2018df483e09bbe9c2f894dbe2d41887b372b7"
+    },
+    {
+      "photo_id": 2701,
+      "person_id": 4176,
+      "person_name": "Daniel Coker",
+      "expected_pre_primary_person_id": 4176,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "6bda1e43a66a79e28e0335f2f7f9323293a175e9026b01491bb9a343172bcb51"
+    },
+    {
+      "photo_id": 2714,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "554e371a3eab4c58ce1fed79faee74cff45b1f78de6fd34d1ff4382250399f0e"
+    },
+    {
+      "photo_id": 2715,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "69fd04ca6881fdd428f739a4a9d440e1e58737a7250461624f0c9b9288f77e6c"
+    },
+    {
+      "photo_id": 2716,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "8b1511499efaddc38b491a4e09bd6bcaf4f5c74722dc0316e9111582b1293154"
+    },
+    {
+      "photo_id": 2717,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "53967612b44b9e6799e2f59b6048fb784889344a5dd4400b88267258d165758c"
+    },
+    {
+      "photo_id": 2718,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "7dcdf1094dd0e897d9d3ffb2160cf4157431d36a2da3534b6f862faa1ef2c77c"
+    },
+    {
+      "photo_id": 2719,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "4c07b1d57780350e4fa9fa7f7934b82066ffe6bc125adb4545ceae8a2fb7c8ba"
+    },
+    {
+      "photo_id": 2720,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "ca6eec35006fc262eb8dd0c8db403925b7c927f22a227226ac254cf96a337aef"
+    },
+    {
+      "photo_id": 2721,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "6179b4366aa5b18e8b17d9dd302ea601178e5ccf73ac493bd9ca82116441b8ad"
+    },
+    {
+      "photo_id": 2722,
+      "person_id": 186,
+      "person_name": "Perry Cork",
+      "expected_pre_primary_person_id": 186,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "74e9622b32db66fef052a1df3845ede9280974a3e50c3d2921c47166ed38015d"
+    },
+    {
+      "photo_id": 2895,
+      "person_id": 2070,
+      "person_name": "Emmanuel Harmon",
+      "expected_pre_primary_person_id": 2070,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "c0820f3251dd998387bc574137c442abe21572da528585dc6642050bc350e333"
+    },
+    {
+      "photo_id": 2896,
+      "person_id": 2070,
+      "person_name": "Emmanuel Harmon",
+      "expected_pre_primary_person_id": 2070,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "398f3934acc2e681c36ed71428d616bcbf0023ffd5fdf2128de90d0c964ffb1c"
+    },
+    {
+      "photo_id": 2897,
+      "person_id": 2070,
+      "person_name": "Emmanuel Harmon",
+      "expected_pre_primary_person_id": 2070,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "fca2b5488a9ba68982fd26949089915db7ab48e4c0c09c932e939bd28865ba4d"
+    },
+    {
+      "photo_id": 3114,
+      "person_id": 7339,
+      "person_name": "James Ridgeway",
+      "expected_pre_primary_person_id": 7339,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "47b6ac92a90aa5ca16d7914e970f0af9eab033bce1bd59f4916881ad079e0fbc"
+    },
+    {
+      "photo_id": 3126,
+      "person_id": 7242,
+      "person_name": "Alfred Perkins Sammons",
+      "expected_pre_primary_person_id": 7242,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "9d9da481d8a06884c783ec236c7957330438e9a3674223a915e55a1683cfb5c7"
+    },
+    {
+      "photo_id": 3400,
+      "person_id": 8187,
+      "person_name": "Alsup Davis",
+      "expected_pre_primary_person_id": 8187,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "74292e93920c3cc1ddd802e5199889b804938fe3cc7d8f7d970fc98764924c13"
+    },
+    {
+      "photo_id": 3404,
+      "person_id": 4980,
+      "person_name": "James Edward Davis",
+      "expected_pre_primary_person_id": 4980,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "75e0e5a46a5bf3ed7555847ea954e824d26d1d0a15396aa6fe0d9d03b2e6886b"
+    },
+    {
+      "photo_id": 3608,
+      "person_id": 4455,
+      "person_name": "Eleanor Davis",
+      "expected_pre_primary_person_id": 4455,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "8a01a7faa864c8f1aa4deb74a58b74a85b7721b122672f09a0d6e5690918349b"
+    },
+    {
+      "photo_id": 3616,
+      "person_id": 8530,
+      "person_name": "NICHOLAS Davis Thomas",
+      "expected_pre_primary_person_id": 8530,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 9, ruled 2026-12-06",
+      "entry_digest": "cb467aad2c200e8d6f0ecab67857783e41e140db21688d0724c49ec35896c8a5"
+    }
+  ],
+  "affected_profiles": {
+    "75": {
+      "person_name": "Sarah Carter",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "f0c3f386fe564c4e7f5534188a13b4fabc136e1f58bf9d90319d6c5d3afd96c2",
+      "entry_digest": "c7e75a7918f83b7e46f4e4cda16fa6c551e3f04fc67ecdd8c73123e097521406"
+    },
+    "77": {
+      "person_name": "Mabel Carter",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2480
+      ],
+      "bio_fingerprint": "34982dc8e932fbe8391cf2f36a94abe71ee62609ace15be4fe8a12b2a97089a1",
+      "entry_digest": "d875b9511b8cf3aa74097b4028acd7125391556453a6342c33861a049937647d"
+    },
+    "186": {
+      "person_name": "Perry Cork",
+      "pre_link_count": 10,
+      "remaining_photo_ids_ordered": [
+        2712
+      ],
+      "bio_fingerprint": "508ebcdf735bd4e5c8ce7809dedf224dacf7b868e82abc65048cea632c7f8ab1",
+      "entry_digest": "8c19711038300d7a4c54bb0aa334910067819cf149846c4c34efbf64b2120af0"
+    },
+    "969": {
+      "person_name": "Ernest Carney",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2674
+      ],
+      "bio_fingerprint": "ce0d3691f39183a4830d0478a29a40ff53b6bc56a0fc89163e0bde8e19e4cb1e",
+      "entry_digest": "426ecb6d3c747a4931a69eb4e26d81eb81b68efcbb3561a7056b0717549c9e35"
+    },
+    "1709": {
+      "person_name": "Custis Johnson",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "529055e45c2d88037601d24db9d8f5f68ec416dae6c6e29901fee3fd554a87ea",
+      "entry_digest": "65bd9ddddef50f08f7ec11a900e19c53be7fec293f126229cce42cbad548b0e2"
+    },
+    "1710": {
+      "person_name": "Phillip Jackson",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "e1d69308d337130f8ad53a8078c019bed61561b0f8e98252d546eb0b2d3d183a",
+      "entry_digest": "887d802566b7f7febb20b3df380130e2066ba3c5802d6131bec1d676f8f95571"
+    },
+    "2070": {
+      "person_name": "Emmanuel Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "e3dd1cf12afbc72f41820570cbfc17a5e5190e4417c7fcc02cd118f4b86b6060",
+      "entry_digest": "a8dd82bea9e06e72bb2bcaa9e203efdab1ea68b14fbb93a58835bfcdeaeac707"
+    },
+    "4030": {
+      "person_name": "Seever Wright",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "0919d3b9b10843f74fa121a3e908cc107b7909925cd4a7b6430010dd2abf347c",
+      "entry_digest": "36512853842c3835c66d89de6b3f4d82b9aee64ca929becdaf7fcd9d1103326b"
+    },
+    "4047": {
+      "person_name": "Nancy Wright",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "55aa583e3430f2016f49cb62ff157879087a283bed17b184d54e58468c557eb5",
+      "entry_digest": "67d1783bc3d7d4b0283b541831db90dfc15862ac85d1cb21103cba2a7ba54ad3"
+    },
+    "4176": {
+      "person_name": "Daniel Coker",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "0f77094e708ffa5fc7f95beadc8a730dc65195aab4e392cadc95ac5e325ab534",
+      "entry_digest": "f8a2a39a144de5e07cdc8fd0055519d535b9a23f1fdb595a74eca10cb0b84c31"
+    },
+    "4455": {
+      "person_name": "Eleanor Davis",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "10ae0d8faf37a7c90ef40a77cc8db3f424d2d9bc4ed18c17cacb4530792b0ebe",
+      "entry_digest": "8652203ef08a614fbf57a548778a9eefa9b4fdaaf9f860da826e3951d6e2ef68"
+    },
+    "4538": {
+      "person_name": "Howard Attix Carter",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        351
+      ],
+      "bio_fingerprint": "2be183b07ae0db7b6037bc1852a6d5fbbaa45d09e02b094332b48558957de9d0",
+      "entry_digest": "bec32c1d86d4111235afb974b75d667fbb5a6893a2b468b808c797412b0d71b9"
+    },
+    "4980": {
+      "person_name": "James Edward Davis",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "be42445613834bf1abe71c94611bb063ac82c7d58c84ebad8ae42afce6ebfa05",
+      "entry_digest": "3cd8b75178f3af48561e1348b6278857b9599eb5d5c0c2f0cb92a273f37ce371"
+    },
+    "7242": {
+      "person_name": "Alfred Perkins Sammons",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "9fcc18f0d0ff1ce8c652b27148587a716e109b4f6db571485fd5684cadeb573b",
+      "entry_digest": "19d663e48a9eefc4427b802c37260fcae607bfde6bb94b401935d12e096ef31e"
+    },
+    "7339": {
+      "person_name": "James Ridgeway",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "2ad397f324954e9b38052e379f96f9df5fbda66c2f9b2770f5531961045c875c",
+      "entry_digest": "6cf05608b5ad19cc2fab4902a32939b8b4f89b30ccda893be0bd06f13ea93f18"
+    },
+    "8025": {
+      "person_name": "Howard C. Wilson Sr",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        10
+      ],
+      "bio_fingerprint": "8df57e10b0204e9ed44d8860da8239dd117c79070b989973dfcebd28b6e1cbca",
+      "entry_digest": "014859d55d3387564fba0c9fd2203a16c5892cafe5f11ff871becd801f8a707e"
+    },
+    "8058": {
+      "person_name": "Howard Clifton Wilson",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "4a4dc904fbe0234b313485f71655228fce1aaf3be6e611d16b31b0d2abcf3257",
+      "entry_digest": "df588916be1c4364a1c6ad4139c04892c9d712949ddc797dd409873e1565daca"
+    },
+    "8187": {
+      "person_name": "Alsup Davis",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "17701c2e7d6e133d4ce831d4a0e5a36edbc511775e9199db2571421beef5b613",
+      "entry_digest": "67383c2f7ea768e6bb17691cf5e825f6a2ac1bace55a909753f0b346908a56f5"
+    },
+    "8530": {
+      "person_name": "NICHOLAS Davis Thomas",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "9db1d2b316fb0e7e96370cdedd922c031e4b238100facb74fcd855ab45d7d8e3",
+      "entry_digest": "1a138b55a8ec6e3b1daeef76e752ff0a46ea670272bb9fc39cdf97f1d270b5b5"
+    },
+    "10513": {
+      "person_name": "Charles Harold hanzer Sr",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "c55a2b2e045137e8c7c5bb8c6fab6ffcb1be4235161016382a33c06ef63c31e5",
+      "entry_digest": "737190912bf05413fd1d76f87563ce06206f2e4552dbf12da1b3d3d566cb1ed9"
+    }
+  },
+  "zero_photo_profiles_after_detach": [
+    75,
+    1709,
+    1710,
+    2070,
+    4030,
+    4047,
+    4176,
+    4455,
+    4980,
+    7242,
+    7339,
+    8058,
+    8187,
+    8530,
+    10513
+  ]
+}
