@@ -152,26 +152,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 7960,
-      "photo_id": 2336,
-      "category": "people",
-      "title_or_caption": "Terry_And_Davis_Family_1985.jpg",
-      "subject_names": "Terry & Davis Family 1985",
-      "married_surname": "Terry",
-      "approximate_year": "1954",
-      "local_image_path": "assets/archive_media/people/Terry_And_Davis_Family_1985.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

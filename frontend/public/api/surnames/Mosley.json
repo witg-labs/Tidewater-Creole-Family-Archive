@@ -1437,7 +1437,7 @@
       "approximate_year": "1921",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7372,
+      "person_id": null,
       "person_name": "Mary Virginia Sammons Reed"
     },
     {
@@ -1450,7 +1450,7 @@
       "approximate_year": "1921",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7372,
+      "person_id": null,
       "person_name": "Mary Virginia Sammons Reed"
     },
     {
@@ -4009,7 +4009,7 @@
       "birth_info": "1765",
       "death_info": "9 Feb 1842 (aged 76\u201377)",
       "notes": "Moor/Nanticoke lineage record - Mosley cluster | Verified via FindAGrave: https://www.findagrave.com/memorial/228567598/john-mosley",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 10128,
@@ -4033,7 +4033,7 @@
       "birth_info": null,
       "death_info": "1918",
       "notes": "Moor/Nanticoke lineage record - Mosley cluster | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 961,
@@ -4045,7 +4045,7 @@
       "birth_info": null,
       "death_info": "1918",
       "notes": "Moor/Nanticoke lineage record - Mosley cluster | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 6607,
@@ -4357,7 +4357,7 @@
       "birth_info": "1827",
       "death_info": "1903 (aged 75\u201376)",
       "notes": "Ingested from ReedThomas&MaryMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/107409860/mary-reed | Ingested from ReedAllen&MaryVirginia.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/107409860/mary-reed",
-      "photo_count": 7
+      "photo_count": 6
     },
     {
       "person_id": 7053,

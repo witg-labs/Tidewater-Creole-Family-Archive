@@ -197,24 +197,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 7487,
-      "photo_id": 2329,
-      "category": "people",
-      "title_or_caption": "Street_David_R.jpg",
-      "subject_names": "David R Street",
-      "married_surname": "Street",
-      "approximate_year": "1822",
-      "local_image_path": "assets/archive_media/people/Street_David_R.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

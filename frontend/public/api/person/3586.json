@@ -262,24 +262,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 3586,
-      "photo_id": 2466,
-      "category": "people",
-      "title_or_caption": "Wilson_Charles_Edward.jpg",
-      "subject_names": "Charles Edward Wilson",
-      "married_surname": "Wilson",
-      "approximate_year": "1883",
-      "local_image_path": "assets/archive_media/people/Wilson_Charles_Edward.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [

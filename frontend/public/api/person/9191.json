@@ -220,26 +220,7 @@
       "rel_name": "Sarah J Davis"
     }
   ],
-  "photos": [
-    {
-      "person_id": 9191,
-      "photo_id": 2183,
-      "category": "family_trees",
-      "title_or_caption": "Sammons_Ben_And_Sarah_Miller.jpg",
-      "subject_names": "Ben & Sarah Miller Sammons",
-      "married_surname": "Sammons",
-      "approximate_year": "1854",
-      "local_image_path": "assets/archive_media/people/Sammons_Ben_And_Sarah_Miller.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "pedigree_chart",
-      "asset_type": "photograph",
-      "subtype": "pedigree_chart",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

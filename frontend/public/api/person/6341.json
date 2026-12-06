@@ -215,24 +215,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 6341,
-      "photo_id": 2090,
-      "category": "people",
-      "title_or_caption": "Reichard_David_Quinn.jpg",
-      "subject_names": "David Quinn Reichard",
-      "married_surname": "Reichard",
-      "approximate_year": "2004",
-      "local_image_path": "assets/archive_media/people/Reichard_David_Quinn.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],
