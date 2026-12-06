@@ -1,0 +1,1553 @@
+{
+  "package": "photo-detach-11",
+  "ruling_date": "2026-12-06",
+  "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2601,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2531,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "links_to_detach": [
+    {
+      "packet_index": 1,
+      "row_id": 207567,
+      "person_id": 4960,
+      "person_name": "Robert Nehemiah Davis Sr",
+      "photo_id": 655,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "9d68eb9d7b4bda49784866c10af1d21666c2f21415dbf74830e27c6d5ed1206c"
+    },
+    {
+      "packet_index": 2,
+      "row_id": 205582,
+      "person_id": 8632,
+      "person_name": "Robert Henry Davis",
+      "photo_id": 655,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "068adc49ca4068ac1f221dfd5330df4b4f0bbae0abb981e57e75141d55a6c559"
+    },
+    {
+      "packet_index": 3,
+      "row_id": 205626,
+      "person_id": 4960,
+      "person_name": "Robert Nehemiah Davis Sr",
+      "photo_id": 658,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "b3bb1a8c96a976c83dd22e03e3a6ac6c9d92b9c1fef1a2aa4b72d6052dbe11ae"
+    },
+    {
+      "packet_index": 4,
+      "row_id": 206674,
+      "person_id": 8632,
+      "person_name": "Robert Henry Davis",
+      "photo_id": 658,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "56a7bde7c849a90b8fe2c72ee751663282831ad35ce0a365c437f230e417c663"
+    },
+    {
+      "packet_index": 5,
+      "row_id": 206104,
+      "person_id": 4960,
+      "person_name": "Robert Nehemiah Davis Sr",
+      "photo_id": 659,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "94cd32547d2346b6238b8c1ed09235f705a7866206e1443f4f090b4da0824209"
+    },
+    {
+      "packet_index": 6,
+      "row_id": 207350,
+      "person_id": 8632,
+      "person_name": "Robert Henry Davis",
+      "photo_id": 659,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "70ec57d60a044f6af148436d49205c429e62b7865d852752a6a618bb735777b3"
+    },
+    {
+      "packet_index": 7,
+      "row_id": 207060,
+      "person_id": 8632,
+      "person_name": "Robert Henry Davis",
+      "photo_id": 660,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "469f38eab07b5465c7683cf10a04a4068c080220406ccfa6b942e1949e475269"
+    },
+    {
+      "packet_index": 8,
+      "row_id": 205158,
+      "person_id": 8632,
+      "person_name": "Robert Henry Davis",
+      "photo_id": 663,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "2490bb92c2cc219b64a07f285adf07298aec458deaa00bc36cea36f62a03bc0c"
+    },
+    {
+      "packet_index": 9,
+      "row_id": 205857,
+      "person_id": 4960,
+      "person_name": "Robert Nehemiah Davis Sr",
+      "photo_id": 699,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "9b33026dda766f62b394128b931e125f2117d6f86ee36edec13a319b663f2be1"
+    },
+    {
+      "packet_index": 10,
+      "row_id": 207319,
+      "person_id": 5001,
+      "person_name": "Mae Durham",
+      "photo_id": 764,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "96b9b7b726201059626b7eb64b0d392d5329dabdec74ecc44ff226b0f60a6e3f"
+    },
+    {
+      "packet_index": 11,
+      "row_id": 206238,
+      "person_id": 61,
+      "person_name": "Benjamin R. Durham",
+      "photo_id": 769,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "536a3f042aed88088a3220887cdfe6defc1710ec790b128a6a219549fccc6a1b"
+    },
+    {
+      "packet_index": 12,
+      "row_id": 205782,
+      "person_id": 5001,
+      "person_name": "Mae Durham",
+      "photo_id": 769,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "8724a24060c724ea13e2693b54a8c3686ae9f7212635d3e14ff93185c95be54c"
+    },
+    {
+      "packet_index": 13,
+      "row_id": 205927,
+      "person_id": 4919,
+      "person_name": "Emma Eliza Durham",
+      "photo_id": 773,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "831739a33250a13e7244ac91b1a18ffcf4d45f195299a64af4006cffc9a6e35a"
+    },
+    {
+      "packet_index": 14,
+      "row_id": 207541,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 773,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "4457b6cd1aaa49eb92d00cc9e2b776d22456600f387741016b44445a70d28718"
+    },
+    {
+      "packet_index": 15,
+      "row_id": 207411,
+      "person_id": 4680,
+      "person_name": "Almira Wilson Dean",
+      "photo_id": 797,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "73d19f43668c5d9afd90007e8065df9cba57ad7f7c1cef1072b2e6261911f33d"
+    },
+    {
+      "packet_index": 16,
+      "row_id": 205874,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 798,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "c6863e218b4aa43f4edd8fd432c3107d2869c67aef82fd5e1d65455d79c25666"
+    },
+    {
+      "packet_index": 17,
+      "row_id": 206271,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 800,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "f81cf8ee0bcade7ef7113315bf89d99bc7dac3505515036a808c6268bcd6c6d1"
+    },
+    {
+      "packet_index": 18,
+      "row_id": 206672,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 802,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "2c6b1b39a76a864485a061c521f90770e9d50c7eacdc9a772b7f825bb0f40abe"
+    },
+    {
+      "packet_index": 19,
+      "row_id": 206940,
+      "person_id": 2742,
+      "person_name": "Enoch Miller Durham",
+      "photo_id": 803,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "27fb02f702e3d25feb9fdf9c49ad62b0c7379c1a37dba26755e44b43d3ffeca9"
+    },
+    {
+      "packet_index": 20,
+      "row_id": 204919,
+      "person_id": 4910,
+      "person_name": "Elizabeth Carter Durham",
+      "photo_id": 806,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "d51a1ad276a7de52b9b3c137e99993f02948b085f7fc647c65a8143ccfb35372"
+    },
+    {
+      "packet_index": 21,
+      "row_id": 205272,
+      "person_id": 5051,
+      "person_name": "Elizabeth Mae Betty Durham",
+      "photo_id": 806,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "7d632f276a773ad8cae2740333380df9076f1b4f59606bc06460f2eb99b2948d"
+    },
+    {
+      "packet_index": 22,
+      "row_id": 205441,
+      "person_id": 2716,
+      "person_name": "Helen Mildred Durham",
+      "photo_id": 827,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "a7d6fcb270bf0c432b2047ad75f01b0a39d498cfd121c07db2f995ccb8f5f2e6"
+    },
+    {
+      "packet_index": 23,
+      "row_id": 205273,
+      "person_id": 4347,
+      "person_name": "Cuff Durham",
+      "photo_id": 839,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "ba31f73da0efb06fc12fc2f46e2fbfe4fcf49a77f6d734eef64abf4e6ddc14b6"
+    },
+    {
+      "packet_index": 24,
+      "row_id": 207066,
+      "person_id": 164,
+      "person_name": "John W. Durham",
+      "photo_id": 847,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "3e886face6e193967fa4cf18ccee1f9a24830e87de83f1c70a084c5f5e3789b9"
+    },
+    {
+      "packet_index": 25,
+      "row_id": 205606,
+      "person_id": 4108,
+      "person_name": "John Daniel Durham",
+      "photo_id": 847,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "1c9e6770b3524a24401ac77e6f001c4068bd38bff907d1e9250cb5b393a095fe"
+    },
+    {
+      "packet_index": 26,
+      "row_id": 205072,
+      "person_id": 5405,
+      "person_name": "Gertrude Ridgeway Durham",
+      "photo_id": 862,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "421e01bbed01911c968825a0a2f871c5913db1336cf41cc6427a03decc37a7c9"
+    },
+    {
+      "packet_index": 27,
+      "row_id": 207052,
+      "person_id": 7846,
+      "person_name": "Mary Augusta Carter",
+      "photo_id": 878,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "ffd83b2ad4d617e74128dc7687e461b868b6cf2777fb747a4ac6caf90cc881f8"
+    },
+    {
+      "packet_index": 28,
+      "row_id": 206137,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 879,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "5ca5bd4013896e7cd86ccc5fd538cc0fe29f5b4c06a9953ca0112284d49d7b6d"
+    },
+    {
+      "packet_index": 29,
+      "row_id": 205163,
+      "person_id": 5411,
+      "person_name": "Mahala Songo Durham",
+      "photo_id": 881,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "31107f948b67fc3c621dae56e646901bcf6fc8b85dd5f25d965eef4b551a6c06"
+    },
+    {
+      "packet_index": 30,
+      "row_id": 206789,
+      "person_id": 5147,
+      "person_name": "George S. Durham",
+      "photo_id": 882,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "e0e6c327b405abad80873cd91d1103087aa1f716bae324d15f452f15bf9835fd"
+    },
+    {
+      "packet_index": 31,
+      "row_id": 207466,
+      "person_id": 5163,
+      "person_name": "Anna Carter Durham",
+      "photo_id": 899,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "cdfe7c2f25f12a2a2de6ebd09f3f7c964904cabb449e379501758796c0baf951"
+    },
+    {
+      "packet_index": 32,
+      "row_id": 205352,
+      "person_id": 5504,
+      "person_name": "Anna Mae Durham",
+      "photo_id": 899,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "cb9aeb873761874d79ae9c06ad1fb1d87ea0d8f806375ce0770fd7a925cf212e"
+    },
+    {
+      "packet_index": 33,
+      "row_id": 206297,
+      "person_id": 4881,
+      "person_name": "Janice Morris Durham",
+      "photo_id": 915,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "a6e63b67463acd7a219b32034816ef7ff3457eada48ba1c78319728781e4ab66"
+    },
+    {
+      "packet_index": 34,
+      "row_id": 206062,
+      "person_id": 4883,
+      "person_name": "Janice Durham",
+      "photo_id": 915,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "797048c0e1e69dc3f71fab76a419d36f60d10350b3707d14c7d9e1d3d7aa6507"
+    },
+    {
+      "packet_index": 35,
+      "row_id": 207074,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 925,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "7a2226302fde145ee2738b757ee96c2a96804bd1c17301bcae6ef6d3f3721497"
+    },
+    {
+      "packet_index": 36,
+      "row_id": 205184,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 928,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "71209f3487c1273bd617efe849313237a30404280ce43bcd7f47bcd43bfcc25a"
+    },
+    {
+      "packet_index": 37,
+      "row_id": 206603,
+      "person_id": 2742,
+      "person_name": "Enoch Miller Durham",
+      "photo_id": 935,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "19195f04573c6b336c8c70452994d8cc4ab622b80613594f07f08c4f0a45aea2"
+    },
+    {
+      "packet_index": 38,
+      "row_id": 207211,
+      "person_id": 2744,
+      "person_name": "Roland Durham",
+      "photo_id": 935,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "a51acd178920481e262801c257e96c9c758c20e6e40a4b3375187d343776f9f4"
+    },
+    {
+      "packet_index": 39,
+      "row_id": 206986,
+      "person_id": 2742,
+      "person_name": "Enoch Miller Durham",
+      "photo_id": 937,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "84fc42fdd5dadb8c088daa6768d3c4321c40bee66d52ab08af9011f1beca74bf"
+    },
+    {
+      "packet_index": 40,
+      "row_id": 207296,
+      "person_id": 2743,
+      "person_name": "Geneva Mae Cuff Durham",
+      "photo_id": 937,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "4d8feed98f34513a53a387b4d053b638ffda63b1a3626498ba29ec36c6712bcb"
+    },
+    {
+      "packet_index": 41,
+      "row_id": 207308,
+      "person_id": 4347,
+      "person_name": "Cuff Durham",
+      "photo_id": 937,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "48955cd8383cd2eef0663935938592d7da35ef40745ef456663c11cd82c89b21"
+    },
+    {
+      "packet_index": 42,
+      "row_id": 206456,
+      "person_id": 5001,
+      "person_name": "Mae Durham",
+      "photo_id": 937,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "453614350bcf2fc8fc16c850e8101b815dabd64a67db48c1de05d0c46100e034"
+    },
+    {
+      "packet_index": 43,
+      "row_id": 205633,
+      "person_id": 164,
+      "person_name": "John W. Durham",
+      "photo_id": 940,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "87cc142270fd502522ba9b72fe3d8c28874028d7f5fd71875823d29d36178cac"
+    },
+    {
+      "packet_index": 44,
+      "row_id": 207468,
+      "person_id": 2733,
+      "person_name": "Martha Durham",
+      "photo_id": 942,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "a724c3e9b2facc1ebae52b9c26fc6ae303955486d877ac6638fd3a4a95a53f80"
+    },
+    {
+      "packet_index": 45,
+      "row_id": 205259,
+      "person_id": 4348,
+      "person_name": "Martha Ann Durham",
+      "photo_id": 942,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "d85b85b063f623ddf8b7a962ed142bf88d32d454303435047e71f24094df895f"
+    },
+    {
+      "packet_index": 46,
+      "row_id": 205485,
+      "person_id": 2742,
+      "person_name": "Enoch Miller Durham",
+      "photo_id": 955,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "f5aba2dd94f59f8a14c5127a0905757f297659b1720804eb1a096a3c43b6b632"
+    },
+    {
+      "packet_index": 47,
+      "row_id": 206708,
+      "person_id": 5578,
+      "person_name": "Faulkner Dean",
+      "photo_id": 994,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "f856fcc2d5662e8e13a1c225fe2d9014fe61cdb56aa6d3e63c5330f6dbdc3c92"
+    },
+    {
+      "packet_index": 48,
+      "row_id": 205520,
+      "person_id": 3606,
+      "person_name": "Margaret A. Carney Coker Carney",
+      "photo_id": 1042,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "4bcbe73716e01fb9c4d5b793dbccdaff69e61abf681f740479739a6265ffdcd6"
+    },
+    {
+      "packet_index": 49,
+      "row_id": 207019,
+      "person_id": 5163,
+      "person_name": "Anna Carter Durham",
+      "photo_id": 1051,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "db07268f60a9c01151b0c2d461c5bdd99acc7b3363f415e0609e7f53d98d8a1f"
+    },
+    {
+      "packet_index": 50,
+      "row_id": 204910,
+      "person_id": 5504,
+      "person_name": "Anna Mae Durham",
+      "photo_id": 1051,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "d2a53c2b3391f5be1aee23d605e4c184117d6a04bb5fd027a7fbf7a2dd402889"
+    },
+    {
+      "packet_index": 51,
+      "row_id": 206701,
+      "person_id": 5051,
+      "person_name": "Elizabeth Mae Betty Durham",
+      "photo_id": 1063,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "07abe4238236020da8cc85091a71b4d2750c2256e0f864592d7526fe1f4155e4"
+    },
+    {
+      "packet_index": 52,
+      "row_id": 206457,
+      "person_id": 5027,
+      "person_name": "Robert Elisha Durham",
+      "photo_id": 1075,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "68c8e0c20ebfb9e683b3256a6943a54ce47eb3b3900792e39faf7b7b8d9a3a2c"
+    },
+    {
+      "packet_index": 53,
+      "row_id": 207461,
+      "person_id": 5791,
+      "person_name": "Sarah Miller Sammons",
+      "photo_id": 1106,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "4708c1c3ff6931117dda82ce113a350fa8c313d52eeb0924ff119df2e6289fb1"
+    },
+    {
+      "packet_index": 54,
+      "row_id": 206855,
+      "person_id": 6105,
+      "person_name": "Sarah Elizabeth Mosley Harmon Sammons",
+      "photo_id": 1106,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "3ff64284f069632745958b837be2156cca0c308b5edbc5065084ad8f4c96c28b"
+    },
+    {
+      "packet_index": 55,
+      "row_id": 206656,
+      "person_id": 2716,
+      "person_name": "Helen Mildred Durham",
+      "photo_id": 1160,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "bcff34c8539101edc48b9402adeb01b34896efcec938c9a523c06766c5d0bc2c"
+    },
+    {
+      "packet_index": 56,
+      "row_id": 205479,
+      "person_id": 9107,
+      "person_name": "Charles Charley Harmon",
+      "photo_id": 1169,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "4cfd2a82a4261f82ad6c3437d6874fd4420a2a7f4a4ba84669500473f3932fc5"
+    },
+    {
+      "packet_index": 57,
+      "row_id": 206189,
+      "person_id": 9879,
+      "person_name": "Charles A. Harmon",
+      "photo_id": 1169,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "cd440314112792e92d0a6641114763252608e8cc46accb7a8335ca1b2f3c10cc"
+    },
+    {
+      "packet_index": 58,
+      "row_id": 206084,
+      "person_id": 10291,
+      "person_name": "Charles S Harmon",
+      "photo_id": 1169,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "68989e868f724f02de90901d5ba23b734fed4ec570c0bd51ff23047b621bd1d5"
+    },
+    {
+      "packet_index": 59,
+      "row_id": 205957,
+      "person_id": 9726,
+      "person_name": "Isaac Willis Harmon",
+      "photo_id": 1188,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "6eff4929e4fe5aa226218193766738185a9305fc24e80e4d8e6b2d0369d56f14"
+    },
+    {
+      "packet_index": 60,
+      "row_id": 205872,
+      "person_id": 5839,
+      "person_name": "Isaac Wilson Harmon",
+      "photo_id": 1197,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "e05cd8c3ad3b93274669ef2be7058bdc6ab4e499e76cd29a5cef9e2bc3a430b9"
+    },
+    {
+      "packet_index": 61,
+      "row_id": 205295,
+      "person_id": 5921,
+      "person_name": "Isaac Wilson Willie Harmon",
+      "photo_id": 1197,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "3f2517552841914ec386baece2b95038e616d52d426670457b2bcaf69f23ac1f"
+    },
+    {
+      "packet_index": 62,
+      "row_id": 206206,
+      "person_id": 9726,
+      "person_name": "Isaac Willis Harmon",
+      "photo_id": 1197,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "2f3ed47e039264f823cf300a84ef2772e70d88ede522814c01e27fb61b6cbc10"
+    },
+    {
+      "packet_index": 63,
+      "row_id": 204923,
+      "person_id": 8789,
+      "person_name": "Lillian Eleanor Davis",
+      "photo_id": 1198,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "f5305bdbe7110af3af2030e3771d97a7c7f6d4267a1d02c0c005c909cf9afbcd"
+    },
+    {
+      "packet_index": 64,
+      "row_id": 207264,
+      "person_id": 7978,
+      "person_name": "Lydia Ann Wright Jackson",
+      "photo_id": 1358,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "ce48cda3593fcd7221450637f7e14d2f46e568d6fdd8dcb87afaed5017c8c4c6"
+    },
+    {
+      "packet_index": 65,
+      "row_id": 205279,
+      "person_id": 4897,
+      "person_name": "Dorothy Winona Durham",
+      "photo_id": 1391,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "fd260f983b80bdcdc056530215f3635b8ab3af7dbe256cce70aa0da460278e34"
+    },
+    {
+      "packet_index": 66,
+      "row_id": 207655,
+      "person_id": 6286,
+      "person_name": "Dorothy Durham",
+      "photo_id": 1391,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "e5ea2705e3a6b446141e87e952f968d6b51ae74aab5724c349dc0faeee95112c"
+    },
+    {
+      "packet_index": 67,
+      "row_id": 207382,
+      "person_id": 10935,
+      "person_name": "Dorothy Leona McGinnis Durham",
+      "photo_id": 1391,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "f02cc69dbe5fa634d605660775fcbe5de0dd05fca4ae4a7a1ef659c216ce4853"
+    },
+    {
+      "packet_index": 68,
+      "row_id": 204885,
+      "person_id": 1651,
+      "person_name": "Joseph Perry Carney",
+      "photo_id": 1457,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "1034a4781530f3bddf97f8c6ca3c24782b93eb6224ee551f0193b9b53d7edcbb"
+    },
+    {
+      "packet_index": 69,
+      "row_id": 207253,
+      "person_id": 4107,
+      "person_name": "James Shimmy H. Carter",
+      "photo_id": 1459,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "d4c0ab09259e1decd836fb1bb8df07fa8ad951d0092cd00b2d93fd7c6faa4c83"
+    },
+    {
+      "packet_index": 70,
+      "row_id": 205239,
+      "person_id": 4828,
+      "person_name": "Charles Joseph Kalb",
+      "photo_id": 1459,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "387f33c0e2301dcec4a113652a9487b49468c540f00f49828c91074e842e280b"
+    }
+  ],
+  "pointer_clears": [
+    {
+      "photo_id": 655,
+      "person_id": 8632,
+      "person_name": "Robert Henry Davis",
+      "expected_pre_primary_person_id": 8632,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "a7b0b25156a407359b09115a166f16e2f2f6cb6e5152424a185719209d29b712"
+    },
+    {
+      "photo_id": 699,
+      "person_id": 4960,
+      "person_name": "Robert Nehemiah Davis Sr",
+      "expected_pre_primary_person_id": 4960,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "7ff80bb74897b83e90f9be5fb3482cd4ac5b136330414c26ee010fe0de5e39e6"
+    },
+    {
+      "photo_id": 798,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "expected_pre_primary_person_id": 5242,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "465488aa7b15005df54e885ca5f1af262140ef96c0f41a5467b094ff402a9b38"
+    },
+    {
+      "photo_id": 800,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "expected_pre_primary_person_id": 5242,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "19bf507e42467bd8df3cf21b847e4ca7f06bcbbb36696c917a0b59e8a7ac4512"
+    },
+    {
+      "photo_id": 802,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "expected_pre_primary_person_id": 5242,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "b25664acecbcaccd994f61ae581a4dd7d4493be8edba21a29021bde855b2a2f0"
+    },
+    {
+      "photo_id": 806,
+      "person_id": 4910,
+      "person_name": "Elizabeth Carter Durham",
+      "expected_pre_primary_person_id": 4910,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "0e6f76c47a971eac55e9a9dce41f698ea685fcb0c7c732c33fd4b589db939767"
+    },
+    {
+      "photo_id": 839,
+      "person_id": 4347,
+      "person_name": "Cuff Durham",
+      "expected_pre_primary_person_id": 4347,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "c8b43281b870f229da1f3c627f309218d7dffe62b3511d89eba87759f54f46d9"
+    },
+    {
+      "photo_id": 882,
+      "person_id": 5147,
+      "person_name": "George S. Durham",
+      "expected_pre_primary_person_id": 5147,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "7a039bffbac116a40a630fcc887dd36ef5c8abff1cf5a35ce4c030612a29ec15"
+    },
+    {
+      "photo_id": 899,
+      "person_id": 5504,
+      "person_name": "Anna Mae Durham",
+      "expected_pre_primary_person_id": 5504,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "34b37e9d5076250f19ac1fcbb6e8d6cd5a326e3b81596cab1cbd27cdef13f3b1"
+    },
+    {
+      "photo_id": 928,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "expected_pre_primary_person_id": 5242,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "0c56b05e2cabd7673abc986d78740f941c5ab0872f8e9677f6320ea69da5fb1c"
+    },
+    {
+      "photo_id": 942,
+      "person_id": 4348,
+      "person_name": "Martha Ann Durham",
+      "expected_pre_primary_person_id": 4348,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "84cfc1ec32e702f65098949042a8e27db0e1b6a371b7b486b3ddc4ef4b1f68f2"
+    },
+    {
+      "photo_id": 955,
+      "person_id": 2742,
+      "person_name": "Enoch Miller Durham",
+      "expected_pre_primary_person_id": 2742,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "8c559d5035518c54088c51ef29d77ae3779957850ec6d85b9b902e80671db6d4"
+    },
+    {
+      "photo_id": 994,
+      "person_id": 5578,
+      "person_name": "Faulkner Dean",
+      "expected_pre_primary_person_id": 5578,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "9f75bcaad04903227327d1692684b576ac5b13f206e3a5d94ab38b5eed5b35b2"
+    },
+    {
+      "photo_id": 1051,
+      "person_id": 5504,
+      "person_name": "Anna Mae Durham",
+      "expected_pre_primary_person_id": 5504,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "d635bdd3f75040539f98e14ea575c160e958d5a329d7cd73885eb88b0003102f"
+    },
+    {
+      "photo_id": 1198,
+      "person_id": 8789,
+      "person_name": "Lillian Eleanor Davis",
+      "expected_pre_primary_person_id": 8789,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "6a21c0b84c852ae479ca6c7ff89ef5ab14b3322294a0358466131ab1c369bdf1"
+    },
+    {
+      "photo_id": 1459,
+      "person_id": 4828,
+      "person_name": "Charles Joseph Kalb",
+      "expected_pre_primary_person_id": 4828,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 11, ruled 2026-12-06",
+      "entry_digest": "c13ea8484f6e0ed3eb3c80a437433012a05796c108c5d42e6d5e867eb3d5cbc4"
+    }
+  ],
+  "affected_profiles": {
+    "61": {
+      "person_name": "Benjamin R. Durham",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        766,
+        3241
+      ],
+      "bio_fingerprint": "dc37b663007626dfd7483952824f4deff4ea4325516c24f0123484aa0392b1fa",
+      "entry_digest": "790d83ee834950fb8f7389f5026f030b963380bd40174fb0d61caed97f6c0676"
+    },
+    "164": {
+      "person_name": "John W. Durham",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        907,
+        1050,
+        2142
+      ],
+      "bio_fingerprint": "f7789aae529fe46367137192bc324118f1fce5fc5f25811d45c5bea3ce489a69",
+      "entry_digest": "7967769f26a928dd2c931893569aee23a7b44b606cf5a91d89360ae84f268457"
+    },
+    "1651": {
+      "person_name": "Joseph Perry Carney",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        2428,
+        248,
+        250,
+        2424,
+        3315
+      ],
+      "bio_fingerprint": "d2e07b65bda896db98252cf1052edf8c1405ed44bd1bdd50babd5a89131fdd68",
+      "entry_digest": "42b471798eb43163c2da3578a17ffe11a7e13fb5b5b4dee8520cd5006891ddd6"
+    },
+    "2716": {
+      "person_name": "Helen Mildred Durham",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        69,
+        154,
+        1490,
+        2000
+      ],
+      "bio_fingerprint": "371c1f30b631d88720676e0827f96206d960b57891377d9f8e1347138a0e1246",
+      "entry_digest": "de05725a0cda3aa490247ed4084a407a0e6baef5f4022f6b7ef051b0224eaf85"
+    },
+    "2733": {
+      "person_name": "Martha Durham",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        935,
+        574,
+        937,
+        573
+      ],
+      "bio_fingerprint": "c9eaeaf8e3ff46b2f4841a0395c6bf054c80092876908abf0b609320c46879f0",
+      "entry_digest": "d634b0abe3044eb31eef84512c4c05fb3b0861a7c3f0f4079eca82dd39a7d47a"
+    },
+    "2742": {
+      "person_name": "Enoch Miller Durham",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        954,
+        2820
+      ],
+      "bio_fingerprint": "b2077f26fe4db05935d9f780d39d22f9922cda94a03a4d210ef8a11c4b4327b7",
+      "entry_digest": "5cfdbd1ff5cf61abe6fee641a813a8e05625b41acfb6d564aa38c6a379a532eb"
+    },
+    "2743": {
+      "person_name": "Geneva Mae Cuff Durham",
+      "pre_link_count": 11,
+      "remaining_photo_ids_ordered": [
+        929,
+        103,
+        996,
+        943,
+        887,
+        889,
+        803,
+        891,
+        933,
+        825
+      ],
+      "bio_fingerprint": "4a787059677f6147938d85938c2ca6c756511dd19279b1feb2b2a9b3213a88b1",
+      "entry_digest": "d33d5cc43357cbf64cc3cc0941b96490dd940ddb69c37bed40749782b3160fe6"
+    },
+    "2744": {
+      "person_name": "Roland Durham",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        931,
+        955,
+        947
+      ],
+      "bio_fingerprint": "8e8ce2b0f59cef0f45cc8f33f8fca202f9fd939edce628b67f17b0452ca70b89",
+      "entry_digest": "badc97166422164abedbdcab06606212d8b1d50dac598496dc5f9b7c05c61fa6"
+    },
+    "3606": {
+      "person_name": "Margaret A. Carney Coker Carney",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        262,
+        1755
+      ],
+      "bio_fingerprint": "65eb2af6f7ee97b0c97729617e11d223ef2e077d87bfe0279d406e6d157d8f98",
+      "entry_digest": "eb859e631a2ab3d17ced01e52094e8baa900336f44ad9178d730e6204fb25145"
+    },
+    "4107": {
+      "person_name": "James Shimmy H. Carter",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        231,
+        352,
+        354,
+        353,
+        355,
+        382,
+        2692
+      ],
+      "bio_fingerprint": "c213ffdf9d42f230a984c723e7936ee0da21fff1984dbcea1fb27a7c984241f5",
+      "entry_digest": "c85699a2dc0b9381d8fe2b7483227934850a016b519151e4f9f8610121204741"
+    },
+    "4108": {
+      "person_name": "John Daniel Durham",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        1050,
+        2142,
+        940,
+        907
+      ],
+      "bio_fingerprint": "f18d85bb5c3d98eaf25670e3a12e89bee58dcfe44e6d24452e11f41e61e193a0",
+      "entry_digest": "9560e87df989495261c4722e4b735595fd47d99007cbcaf98c8c409ebfe36211"
+    },
+    "4347": {
+      "person_name": "Cuff Durham",
+      "pre_link_count": 17,
+      "remaining_photo_ids_ordered": [
+        103,
+        996,
+        887,
+        576,
+        929,
+        931,
+        943,
+        933,
+        837,
+        889,
+        849,
+        803,
+        891,
+        825,
+        2811
+      ],
+      "bio_fingerprint": "f384afd066b1209495e1f30bcf170b983f114431e317375a8d94b0e6f5e7446e",
+      "entry_digest": "9a464f4315580f944e0ff9aec90034664aff278621b1508cdaefc21ba662254c"
+    },
+    "4348": {
+      "person_name": "Martha Ann Durham",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        935,
+        574,
+        937,
+        573
+      ],
+      "bio_fingerprint": "f496b3d4fb1c18beb10e0f4e460b57ccc90be7a53ef0444cbb8a825446007239",
+      "entry_digest": "cd00e0dba4225f68808665bb9e056a32e72c3cca72591028df29f85a5943660e"
+    },
+    "4680": {
+      "person_name": "Almira Wilson Dean",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        710,
+        723,
+        724,
+        672,
+        1258
+      ],
+      "bio_fingerprint": "61dd8c7ba71d121ea384012a8a38cb38783ddf10e60ba4ca2d2547a4f45798bb",
+      "entry_digest": "98f7420d33027860dad020f94ef97f34e29b8a823530774d96364eff3eb65e0d"
+    },
+    "4828": {
+      "person_name": "Charles Joseph Kalb",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        1457,
+        1461,
+        1463,
+        2930
+      ],
+      "bio_fingerprint": "0af434c8ab0eff8ba105f8cf23ecb5423a79f785811fa698858c7f51bfe0dd70",
+      "entry_digest": "0448df21e779a18c31265121aded3237b3493e9d2f1769afd48e1e6b2033001b"
+    },
+    "4881": {
+      "person_name": "Janice Morris Durham",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        759,
+        919
+      ],
+      "bio_fingerprint": "9006e901f804907855bec9bb26580dc27c393fd9af540fb9214a16ff563fff2e",
+      "entry_digest": "812affa9663b57c0f1624aa792563e130819a4b8434b48dda5e192df15019dd6"
+    },
+    "4883": {
+      "person_name": "Janice Durham",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        759,
+        919
+      ],
+      "bio_fingerprint": "f2dbfd4f745d60ed4f519ccc513d425b2fe7a1b444811515fb0131628d9a552f",
+      "entry_digest": "805476cda5183d667a1e423370c48cb6fa85628e08869f222221247aedfe03cb"
+    },
+    "4897": {
+      "person_name": "Dorothy Winona Durham",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        884
+      ],
+      "bio_fingerprint": "0d4554ef083d7a2125a42134a8e8259fe390ee0ea1e849545c51ddae47830d9c",
+      "entry_digest": "aa55ab1f75c4146307a1bf7ffae124ef90e5e50c8af5cbcf5dc3f2408cbfa2c8"
+    },
+    "4910": {
+      "person_name": "Elizabeth Carter Durham",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1063,
+        130,
+        2170
+      ],
+      "bio_fingerprint": "7f10255b95f64c39f0a9f879a9c9bbcde2de22b3b540dd73bd9530ddd699f6df",
+      "entry_digest": "7e99a87e76d446e906cb3f50d7ee5c9e2d852806f0479e8a00ac0644b90daf49"
+    },
+    "4919": {
+      "person_name": "Emma Eliza Durham",
+      "pre_link_count": 9,
+      "remaining_photo_ids_ordered": [
+        928,
+        2164,
+        798,
+        800,
+        802,
+        307,
+        925,
+        879
+      ],
+      "bio_fingerprint": "9bf32b195583eac42f49820a06d8e586380d4b3a5e6c7acfaddc505cb4dd5153",
+      "entry_digest": "0f3b612c4f04ba0cbf006a53c9735e2dc2f3cb52d920092881cc7ec0e4dd8bf6"
+    },
+    "4960": {
+      "person_name": "Robert Nehemiah Davis Sr",
+      "pre_link_count": 9,
+      "remaining_photo_ids_ordered": [
+        663,
+        653,
+        660,
+        649,
+        651
+      ],
+      "bio_fingerprint": "a4dc2b2ff43349474c6d7a471ae8392a50b15cf8565a58f67852eff2fc168884",
+      "entry_digest": "dfaec21d65756e456fe5f7a0584257eacd764222773ff1a6cc923dc1b56e97f7"
+    },
+    "5001": {
+      "person_name": "Mae Durham",
+      "pre_link_count": 14,
+      "remaining_photo_ids_ordered": [
+        887,
+        889,
+        758,
+        803,
+        891,
+        933,
+        825,
+        929,
+        103,
+        996,
+        943
+      ],
+      "bio_fingerprint": "a53b5b836b77848c791d2a4ec3b04af51899866ec82640339daf62288dbed530",
+      "entry_digest": "aba1a18f4267c88322570c9c88ee94f344c2ac4075afb84dd8d3d97f529a691a"
+    },
+    "5027": {
+      "person_name": "Robert Elisha Durham",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        907,
+        1050,
+        905,
+        906
+      ],
+      "bio_fingerprint": "6c5b228b27c4a161c8b4e9b2d738d56cee0a1f2b4bc342f287316e047a94364b",
+      "entry_digest": "3ade1a27894e7762877fed89e234fe47ff8440e6401bdceb47454ebceac22b85"
+    },
+    "5051": {
+      "person_name": "Elizabeth Mae Betty Durham",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        130,
+        2170
+      ],
+      "bio_fingerprint": "c7ca6ae6852163e6f9bfea2008a9a972247327a51c1dc58c4335e8e4f0ec6668",
+      "entry_digest": "150232c74248bd5b9ac3585c08649482fe3c376f5e580e50f13e4884c8a3ab33"
+    },
+    "5147": {
+      "person_name": "George S. Durham",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        815
+      ],
+      "bio_fingerprint": "988483086f1bcabcb77588e5e44eb18d6e299ab4f0d16bf1c0a82e50224f27f5",
+      "entry_digest": "1aad98a48cdde1e8070d38fbc10f31e87d2f32917b86b15cb9e2293911139e5f"
+    },
+    "5163": {
+      "person_name": "Anna Carter Durham",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        900,
+        756,
+        769,
+        758,
+        764,
+        849
+      ],
+      "bio_fingerprint": "99428f2b5c23ca41aaadf985541c3105bbef3ae6461ac19cbb61405eb4dd45f8",
+      "entry_digest": "16e1dfd2488fe3428783a727d5796e696f9c09067cdc81265437347df07688e2"
+    },
+    "5242": {
+      "person_name": "Emma Snyder Durham",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        307
+      ],
+      "bio_fingerprint": "729ff51cc38c07afa5bd6b6f021f8178aea54ac8a6d0d1bb5486674a841982a5",
+      "entry_digest": "22d5faef9c8410223ff6208204765ab47ac26245bc3d2d78a1f6bc4d421a15fa"
+    },
+    "5405": {
+      "person_name": "Gertrude Ridgeway Durham",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        831,
+        833,
+        1075,
+        835
+      ],
+      "bio_fingerprint": "c2a36eddc1349efc89d726bbfc5229c87cb0b941defb79cea67fd59e90f07d98",
+      "entry_digest": "0c56038cb345a84aa8cb96b048eb462d050ecb799b4a79621ee270363e8f850d"
+    },
+    "5411": {
+      "person_name": "Mahala Songo Durham",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        862
+      ],
+      "bio_fingerprint": "199218d36df90583bd8a064a16869f3ccc37ab65fe648c14cfa94b6706fe6ca8",
+      "entry_digest": "28bf133a1914e4fb4be180b63b383484b7c7f5c6d98a6d2b170594d903016e5b"
+    },
+    "5504": {
+      "person_name": "Anna Mae Durham",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        900,
+        756,
+        769,
+        758,
+        849,
+        764
+      ],
+      "bio_fingerprint": "10a5ccaaad1a4eaf9d343c0cbdfdac1f8061cd47c8ba2f54c4a15faa50e7b7bb",
+      "entry_digest": "8080527cfe7b0444c1bad0c754fafb2991ca3c00036ea2cf67b9cc3886bac4bb"
+    },
+    "5578": {
+      "person_name": "Faulkner Dean",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        989,
+        992,
+        995
+      ],
+      "bio_fingerprint": "a9866601938def331e192a3973844a2770ddd8451940856c644df0768b3e8a6b",
+      "entry_digest": "24a1ff92f07ece4e0b397b18a8d9382a5ed48ccc6860235566f7da9c0b01d2bc"
+    },
+    "5791": {
+      "person_name": "Sarah Miller Sammons",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        2183,
+        1105
+      ],
+      "bio_fingerprint": "6a8f8dd39e2411e2debd163b42dd5b3cf6922e636f24dc3bf26e843b3d002a8c",
+      "entry_digest": "9369abe8f7f6bee609c62964590f269e888112995b2d32801e9453540ff3d7ed"
+    },
+    "5839": {
+      "person_name": "Isaac Wilson Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1185,
+        1188
+      ],
+      "bio_fingerprint": "0cc22a1e4a5e5e3f33d1e4e0c718f8d03bdc10a69867226be4f4f7ff0868cea8",
+      "entry_digest": "fe8f9ca0531b4cae40af5bbb5581ab7f80bc9116a2a39c39ae27c9ec14956e35"
+    },
+    "5921": {
+      "person_name": "Isaac Wilson Willie Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1185,
+        1188
+      ],
+      "bio_fingerprint": "d6b7d7eabf554c586b7a03d4d97608aa17682941d4845570da160bc6426a2f90",
+      "entry_digest": "5081326f470e3a3921074c3318c9f30b2b3f947b3a37ea31c835bc6bce7a572b"
+    },
+    "6105": {
+      "person_name": "Sarah Elizabeth Mosley Harmon Sammons",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        2183,
+        199,
+        1105
+      ],
+      "bio_fingerprint": "47b1974111f96c98a1ba832b501f7bce0d8e563a660857103bdc0bc9934566d3",
+      "entry_digest": "15f4a0f5687b9a74867a29adc8864fcfc02367ec2da2067776271ecd655e5f5a"
+    },
+    "6286": {
+      "person_name": "Dorothy Durham",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        884
+      ],
+      "bio_fingerprint": "569639c91d65a20793357e70a0a2b8a12ff2f2dae94720876e55fb08634491a1",
+      "entry_digest": "83039b7ffdf6de0268a08f8c5590881ae5230e52c78d8632ea4d50972fa17995"
+    },
+    "7846": {
+      "person_name": "Mary Augusta Carter",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        2501,
+        99,
+        1758,
+        2502
+      ],
+      "bio_fingerprint": "b1e0867b33b2013780ebdb19017f16e20742a3296a39268d586c62d132be4080",
+      "entry_digest": "65a58bc71e1506d013c475dccb951fd4620fbe198e2c2ecc85e8fdb8d0f31797"
+    },
+    "7978": {
+      "person_name": "Lydia Ann Wright Jackson",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1356,
+        1357
+      ],
+      "bio_fingerprint": "3a8e87f69ddd49fd6bb4c1f346c39b579e0b5dfbb97b9cb8c0625e9626a57940",
+      "entry_digest": "0695e75cc977ff22e6069ebc6efe91115cee46b02ba841c13fb2299bec1736b2"
+    },
+    "8632": {
+      "person_name": "Robert Henry Davis",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        653,
+        699,
+        648
+      ],
+      "bio_fingerprint": "46a0de636de0a060061c499dd2d9c6dff0d1af29ac91803f64f735143423c99c",
+      "entry_digest": "662c7c99e766e96f1c29b85cb6874b1062650ab5445db76416d569e1fa451879"
+    },
+    "8789": {
+      "person_name": "Lillian Eleanor Davis",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        2015,
+        1472,
+        653,
+        633,
+        635,
+        634,
+        3471
+      ],
+      "bio_fingerprint": "70ad2238756c2983d81b90d785578d7ff6c29ff2d3bc3501cacb040a634365e6",
+      "entry_digest": "c0e77fb7ab267b2c6c6f4419b2d708c574d8cb717bc11a73d7e30512a4d5d489"
+    },
+    "9107": {
+      "person_name": "Charles Charley Harmon",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1157,
+        1154,
+        1156
+      ],
+      "bio_fingerprint": "0622ef0c9595c6db8e8b2d63cdcb4085807f3eda6795d337aa94dbf856e4f105",
+      "entry_digest": "b18146c653314e497b45de551388edc30887abfb61791d2859033406374f74b1"
+    },
+    "9726": {
+      "person_name": "Isaac Willis Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1185
+      ],
+      "bio_fingerprint": "ede59b54e8e321b1e3293e5e7372d12e9a069dd7739e66762e0dbb3513cc76b1",
+      "entry_digest": "3596ff6fb9cbdccbefeb095b17f2d2398d03083bbb1b20f7c972c50ca9ffc48c"
+    },
+    "9879": {
+      "person_name": "Charles A. Harmon",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1154,
+        1156,
+        1157
+      ],
+      "bio_fingerprint": "e574dd0c59c385dc264e08e4f6928fd07073c2519d99b34980cc9dabb89d79f8",
+      "entry_digest": "a567a806b3d51c505d1172ded235b31fb80a6abe9d76e833280f19a987fd8f88"
+    },
+    "10291": {
+      "person_name": "Charles S Harmon",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1154,
+        1157,
+        1156
+      ],
+      "bio_fingerprint": "5410c7f392b6296dafce5f9e999802afef47c3405ac64962f07064b796a3d0ab",
+      "entry_digest": "9e0ee7ec23f795e5204b54ec005e7653c8933ea5fc42dc276554eed7af9f9c6b"
+    },
+    "10935": {
+      "person_name": "Dorothy Leona McGinnis Durham",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        884
+      ],
+      "bio_fingerprint": "5eb48ec143e924c54d323b2b6edd28eca2e49e5e294a64f4a30cc00d90fa8839",
+      "entry_digest": "ab17dedd8e7d23ea17606d65c2021b68915bdfd316ca28e5509048cf7bdc3331"
+    }
+  },
+  "zero_photo_profiles_after_detach": []
+}
