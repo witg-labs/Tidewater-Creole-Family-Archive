@@ -235,24 +235,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 4964,
-      "photo_id": 1258,
-      "category": "people",
-      "title_or_caption": "Hilton_Gladys_Dean.jpg",
-      "subject_names": "Gladys Dean Hilton",
-      "married_surname": "Hilton",
-      "approximate_year": "1900",
-      "local_image_path": "assets/archive_media/people/Hilton_Gladys_Dean.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

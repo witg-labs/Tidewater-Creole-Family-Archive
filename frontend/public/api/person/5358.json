@@ -183,24 +183,6 @@
   "photos": [
     {
       "person_id": 5358,
-      "photo_id": 1268,
-      "category": "people",
-      "title_or_caption": "Holder_David.jpg",
-      "subject_names": "David Holder",
-      "married_surname": "Holder",
-      "approximate_year": "2004",
-      "local_image_path": "assets/archive_media/people/Holder_David.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 5358,
       "photo_id": 2090,
       "category": "people",
       "title_or_caption": "Reichard_David_Quinn.jpg",

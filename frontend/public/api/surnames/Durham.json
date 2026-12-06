@@ -2933,7 +2933,7 @@
       "approximate_year": "1800",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 3671,
+      "person_id": null,
       "person_name": "Jane Price"
     },
     {
@@ -2946,7 +2946,7 @@
       "approximate_year": "1800",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 3671,
+      "person_id": null,
       "person_name": "Jane Price"
     },
     {
@@ -2959,7 +2959,7 @@
       "approximate_year": "1800",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 3671,
+      "person_id": null,
       "person_name": "Jane Price"
     },
     {
@@ -4714,7 +4714,7 @@
       "birth_info": "9 Apr 1903",
       "death_info": "13 Oct 1938 (aged 35)",
       "notes": "Ingested from DurhamJEH&Harriett.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/123660077/gertrude-durham",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 5405,
@@ -5170,7 +5170,7 @@
       "birth_info": "5 Jul 1943",
       "death_info": "24 Oct 2024 (aged 81)",
       "notes": "Linked to durhm-j3.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/304442917/john-anthony-beran_jr [Suffix 'Jr' realigned from surname field]",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 702,
@@ -5182,7 +5182,7 @@
       "birth_info": "8 Apr 1932",
       "death_info": "14 Dec 2008 (aged 76)",
       "notes": "Linked to durhm-j1.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46092814/john-c-srabian [Suffix 'Sr' realigned from surname field]",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 10493,
@@ -5194,7 +5194,7 @@
       "birth_info": "1733 Kent County, Delaware, USA",
       "death_info": "13 May 1788 Little Creek, Kent, Delaware, USA",
       "notes": "",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 164,
@@ -5470,7 +5470,7 @@
       "birth_info": "9 Sep 1888",
       "death_info": "31 Jul 1962 (aged 73)",
       "notes": "Ingested from MosleyCharlesHenryFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/5088481/lulu-mosley | Ingested from MosleyGeoffrey&Lulu.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/5088481/lulu-mosley",
-      "photo_count": 9
+      "photo_count": 7
     },
     {
       "person_id": 5456,

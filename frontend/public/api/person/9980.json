@@ -234,24 +234,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 9980,
-      "photo_id": 1106,
-      "category": "people",
-      "title_or_caption": "Handsor_Sarah_Sammons_4.jpg",
-      "subject_names": "Sarah Sammons Handsor",
-      "married_surname": "Handsor",
-      "approximate_year": "1854",
-      "local_image_path": "assets/archive_media/people/Handsor_Sarah_Sammons_4.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],
