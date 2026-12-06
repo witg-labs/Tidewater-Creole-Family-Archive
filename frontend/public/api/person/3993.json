@@ -132,24 +132,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 3993,
-      "photo_id": 205,
-      "category": "people",
-      "title_or_caption": "Carney_Donald_And_Isaac.jpg",
-      "subject_names": "Donald & Isaac Carney",
-      "married_surname": "Carney",
-      "approximate_year": "2011",
-      "local_image_path": "assets/archive_media/people/Carney_Donald_And_Isaac.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

@@ -136,24 +136,6 @@
   "photos": [
     {
       "person_id": 3494,
-      "photo_id": 215,
-      "category": "people",
-      "title_or_caption": "Carney_Garland_And_Eleanor_1996.jpg",
-      "subject_names": "Garland & Eleanor Carney (1996)",
-      "married_surname": "Carney",
-      "approximate_year": "1970",
-      "local_image_path": "assets/archive_media/people/Carney_Garland_And_Eleanor_1996.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 3494,
       "photo_id": 1902,
       "category": "people",
       "title_or_caption": "Olin_Eleanor_Carney.jpg",

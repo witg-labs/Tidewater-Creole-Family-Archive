@@ -217,24 +217,6 @@
   "photos": [
     {
       "person_id": 10436,
-      "photo_id": 376,
-      "category": "people",
-      "title_or_caption": "Carter_Sarah_Catherine_Ridgeway.jpg",
-      "subject_names": "Sarah Catherine Ridgeway Carter",
-      "married_surname": "Carter",
-      "approximate_year": "1857",
-      "local_image_path": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 10436,
       "photo_id": 2137,
       "category": "people",
       "title_or_caption": "Ridgeway_Greensbury_Sarah_Durham.jpg",
