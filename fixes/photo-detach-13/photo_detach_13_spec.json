@@ -1,0 +1,1702 @@
+{
+  "package": "photo-detach-13",
+  "ruling_date": "2026-12-06",
+  "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2461,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 2396,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "links_to_detach": [
+    {
+      "packet_index": 1,
+      "row_id": 206191,
+      "person_id": 7053,
+      "person_name": "Mary Elizabeth Mosley",
+      "photo_id": 2066,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "e1af6ff8eb1bfade07dfa321eca247e4ca6013a5ea8e57caa28bced934e313a7"
+    },
+    {
+      "packet_index": 2,
+      "row_id": 206902,
+      "person_id": 7053,
+      "person_name": "Mary Elizabeth Mosley",
+      "photo_id": 2067,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "7b356b842f89557116e0da382db8f835f48406c3e50458e3ec3a3ea416f00e17"
+    },
+    {
+      "packet_index": 3,
+      "row_id": 205003,
+      "person_id": 7053,
+      "person_name": "Mary Elizabeth Mosley",
+      "photo_id": 2070,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "a46a4ef8937a7938a3f261d5cc85261412f626b6cb7558faf27b9f07c91ade53"
+    },
+    {
+      "packet_index": 4,
+      "row_id": 206854,
+      "person_id": 7053,
+      "person_name": "Mary Elizabeth Mosley",
+      "photo_id": 2077,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "01cfd5e56cc9c5473f4d50cd29086f75b686bb91bc493336ac0c371b4692b852"
+    },
+    {
+      "packet_index": 5,
+      "row_id": 205289,
+      "person_id": 164,
+      "person_name": "John W. Durham",
+      "photo_id": 2142,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "ff4771484307b1e5ec2308a2a889082ae18dab9ebdd7591406e9975bb1e16a02"
+    },
+    {
+      "packet_index": 6,
+      "row_id": 206831,
+      "person_id": 4108,
+      "person_name": "John Daniel Durham",
+      "photo_id": 2142,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "3029f7a0693c346e9216593b06281af5337b421237bb47eeae0bd006d67a4812"
+    },
+    {
+      "packet_index": 7,
+      "row_id": 207337,
+      "person_id": 5051,
+      "person_name": "Elizabeth Mae Betty Durham",
+      "photo_id": 2170,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "4d1f40145d1ca8c8874b880d83efcf9e4ba1a8dfbcc4977390592b7c3474ec6d"
+    },
+    {
+      "packet_index": 8,
+      "row_id": 205912,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "photo_id": 2176,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "9cc954e8ed328b05ba8084115567dd8b662871c592e958379fb0c3b9066b8209"
+    },
+    {
+      "packet_index": 9,
+      "row_id": 205650,
+      "person_id": 6105,
+      "person_name": "Sarah Elizabeth Mosley Harmon Sammons",
+      "photo_id": 2183,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "d1fce681797fd39e33d8a9c3fec8b2dd6a38fb2fa7e68be12cd473aad4d663f5"
+    },
+    {
+      "packet_index": 10,
+      "row_id": 206528,
+      "person_id": 7270,
+      "person_name": "Bertha Dean Sammons",
+      "photo_id": 2220,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f2e638861b8b67fa93bed2aeaa324efd1e68f00a4772f4b9c31c9cf4e91b8382"
+    },
+    {
+      "packet_index": 11,
+      "row_id": 207127,
+      "person_id": 8919,
+      "person_name": "Bertha Caroline Sammons",
+      "photo_id": 2220,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "b5a1a9bae86ce912fb21dd121eef28c9340895c904943fd74e59a63a0fa9e72a"
+    },
+    {
+      "packet_index": 12,
+      "row_id": 206725,
+      "person_id": 8919,
+      "person_name": "Bertha Caroline Sammons",
+      "photo_id": 2241,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "4da7f215387fa2c62e3430b459159a2ba3b8cdbb5070983efb1cffa39fb155ca"
+    },
+    {
+      "packet_index": 13,
+      "row_id": 208321,
+      "person_id": 7401,
+      "person_name": "Hester Dean Seeney",
+      "photo_id": 2260,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "1b545df42ab5b3f35ab184f83c2c3c31daa223ddbb4c4ac8d9439c5ce331caf6"
+    },
+    {
+      "packet_index": 14,
+      "row_id": 207247,
+      "person_id": 5904,
+      "person_name": "Annie Patience Johnson Harmon",
+      "photo_id": 2407,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "886c25cd028b33453480801910dce384e1552f2648d843b304518f641985578e"
+    },
+    {
+      "packet_index": 15,
+      "row_id": 207075,
+      "person_id": 9299,
+      "person_name": "Annie MILLER CADE Harmon",
+      "photo_id": 2407,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "b066209108507eb4d534613b1e8c03356c99a95a79f352785c49284c19e731f2"
+    },
+    {
+      "packet_index": 16,
+      "row_id": 207343,
+      "person_id": 10140,
+      "person_name": "Annie Mae Harmon",
+      "photo_id": 2407,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "09aa790e87554925f630dcba490317a39cfd177423827127d187270517344399"
+    },
+    {
+      "packet_index": 17,
+      "row_id": 207277,
+      "person_id": 1651,
+      "person_name": "Joseph Perry Carney",
+      "photo_id": 2424,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "02147d507839046a076c84b094d4fd41f625ad865893437410737e72f25fecaf"
+    },
+    {
+      "packet_index": 18,
+      "row_id": 205090,
+      "person_id": 1651,
+      "person_name": "Joseph Perry Carney",
+      "photo_id": 2428,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "24c0ad8ead463fb6b64c6b48f8af7f487131fc40ed9a87d579fe0559373d7ffc"
+    },
+    {
+      "packet_index": 19,
+      "row_id": 207290,
+      "person_id": 4541,
+      "person_name": "Howard Clifton Wilson Jr",
+      "photo_id": 2487,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "cf7b8e667f4633ac19d485feb3e33eb5a7360cee2dfcd63a6ffeaedeab5ac534"
+    },
+    {
+      "packet_index": 20,
+      "row_id": 205008,
+      "person_id": 4541,
+      "person_name": "Howard Clifton Wilson Jr",
+      "photo_id": 2488,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "ed3a09f33bfd820b215e16eeed4ad57cf12b7f13dd272c6673690feb14785e36"
+    },
+    {
+      "packet_index": 21,
+      "row_id": 206897,
+      "person_id": 4096,
+      "person_name": "William James Carter",
+      "photo_id": 2508,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "09fae442f807876e7e7b2e8affa91bb9bb223bc7cfc04cd43d6ce9555caa1d83"
+    },
+    {
+      "packet_index": 22,
+      "row_id": 205369,
+      "person_id": 11238,
+      "person_name": "Caroline Wright",
+      "photo_id": 2535,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "1cb9b37e578782c25f3319d69cb511507050ffbc544934d70a4d1cdb78bb96d5"
+    },
+    {
+      "packet_index": 23,
+      "row_id": 206065,
+      "person_id": 11238,
+      "person_name": "Caroline Wright",
+      "photo_id": 2549,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "228883180c9163d2ad234f1da5c94b8bf1f171c580b646dff5aa540fd99ea1f6"
+    },
+    {
+      "packet_index": 24,
+      "row_id": 206875,
+      "person_id": 11238,
+      "person_name": "Caroline Wright",
+      "photo_id": 2553,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "a331ff7cd2750c5184ae2b2075f7c9f691b07c05cf43932f315260a8829d0323"
+    },
+    {
+      "packet_index": 25,
+      "row_id": 207553,
+      "person_id": 11238,
+      "person_name": "Caroline Wright",
+      "photo_id": 2554,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "83bc89afe877105ee7c048913cf1e211d2570e20446cee911151261f80feaefc"
+    },
+    {
+      "packet_index": 26,
+      "row_id": 205068,
+      "person_id": 7932,
+      "person_name": "Robert Wright",
+      "photo_id": 2558,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "873c20ed79a8b56037db2a3e17bf0652cc0d317bc94e00280567fdaa8dd07b64"
+    },
+    {
+      "packet_index": 27,
+      "row_id": 207450,
+      "person_id": 8576,
+      "person_name": "Walter A Davis",
+      "photo_id": 2567,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "da834e5dda29101570aa9d4ca8a7b48a6651acec79e583379393304bd9b85611"
+    },
+    {
+      "packet_index": 28,
+      "row_id": 208031,
+      "person_id": 4828,
+      "person_name": "Charles Joseph Kalb",
+      "photo_id": 2930,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "5517e78de74eea5c53c73eaaaed53b0c6d09013c7f4a6b514e160747a2dd443e"
+    },
+    {
+      "packet_index": 29,
+      "row_id": 208032,
+      "person_id": 2072,
+      "person_name": "Samuel Loatman",
+      "photo_id": 2940,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "58109f542a74a8fffea130940f1be4c7284cc37eadba79341c532172e889ea30"
+    },
+    {
+      "packet_index": 30,
+      "row_id": 208033,
+      "person_id": 2072,
+      "person_name": "Samuel Loatman",
+      "photo_id": 2941,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "dd2e511e7d6f1dbf793b9129aeb38cb4523e66ba3503105f8f686e8954742550"
+    },
+    {
+      "packet_index": 31,
+      "row_id": 208418,
+      "person_id": 6812,
+      "person_name": "Agnes Letitia Carter",
+      "photo_id": 3052,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "64a70907388160d5893bde261f2fe289004e2fa5a9723cd6b2dc6290582d8c2f"
+    },
+    {
+      "packet_index": 32,
+      "row_id": 208057,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "photo_id": 3132,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "2f1ec974b69bfb112d2080c47163ef602cdc2688d5acd2101019942d7ba7f681"
+    },
+    {
+      "packet_index": 33,
+      "row_id": 208058,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "photo_id": 3133,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "bdaeaa55a6be99a4e750627ab41b56adf9352bab1267e2e709dc5bf4d339c7ce"
+    },
+    {
+      "packet_index": 34,
+      "row_id": 208059,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "photo_id": 3135,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "c43fbd93803bb123bc7047df129b9d05bbfd5624d9831ae0f3e59f22913f9bd1"
+    },
+    {
+      "packet_index": 35,
+      "row_id": 208060,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "photo_id": 3136,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "7110bd10c7f857a3d65a03983ec7f036e8b3a9e683273380efd81e9559521342"
+    },
+    {
+      "packet_index": 36,
+      "row_id": 208061,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "photo_id": 3137,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "14977efb7c6e8fdc7877ac5db4dfb61d5e030ea70e8e9b10f398228df867918b"
+    },
+    {
+      "packet_index": 37,
+      "row_id": 208066,
+      "person_id": 9292,
+      "person_name": "Sarah Wright",
+      "photo_id": 3172,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "382c7638235ed57e554a859ca4ce07d7ef694400987ee6bd4044697d038b21dd"
+    },
+    {
+      "packet_index": 38,
+      "row_id": 207305,
+      "person_id": 572,
+      "person_name": "Hopewell Umphrey Carter SR",
+      "photo_id": 3226,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "1cfa256ee3241df4359c53c4b4d1d5f451cffbb022d69473642a057227751b15"
+    },
+    {
+      "packet_index": 39,
+      "row_id": 206782,
+      "person_id": 573,
+      "person_name": "Hopewell Umphrey Carter JR",
+      "photo_id": 3226,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "2ebfb8d919fe02867dbcccf3edfc8cf17c8b554eed1bd7fa5416eeaa7b79e932"
+    },
+    {
+      "packet_index": 40,
+      "row_id": 205677,
+      "person_id": 4110,
+      "person_name": "Benjamin Robert Durham Jr",
+      "photo_id": 3241,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "adac311408539eb71e6378c5581563d71db20c77def385d3df7d659e73c324d6"
+    },
+    {
+      "packet_index": 41,
+      "row_id": 208129,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "photo_id": 3383,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "85e4d12d9f3040c8f48d5cb582cfb15d548e228abf30d79d4bb1adcc780fdab9"
+    },
+    {
+      "packet_index": 42,
+      "row_id": 208135,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "photo_id": 3385,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "32dc335f5cfd77858cd68bb33621fef40b153673214b5b30adf9870ee5eb458c"
+    },
+    {
+      "packet_index": 43,
+      "row_id": 208123,
+      "person_id": 8675,
+      "person_name": "Bertha May Davis Harmon",
+      "photo_id": 3389,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "332dc864304351a4faf1ffb60b14ff719b2557695272d0c3578380ac86fb96eb"
+    },
+    {
+      "packet_index": 44,
+      "row_id": 208143,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3401,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "415d7696a020cdd317a000196a2d858b4f7a353f153c685424d3ab297aecc3d9"
+    },
+    {
+      "packet_index": 45,
+      "row_id": 208145,
+      "person_id": 8157,
+      "person_name": "George A. Davis",
+      "photo_id": 3403,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "94f422c3d72c393e0aebf1fa50c57181eeefedac7a6e1650855469afd59143ad"
+    },
+    {
+      "packet_index": 46,
+      "row_id": 208190,
+      "person_id": 8525,
+      "person_name": "JOHN Davis",
+      "photo_id": 3458,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "fe8c0c6fb3eeb14bd62967b83d849424d33d02f0335923805d9e0a08ffe8ffb7"
+    },
+    {
+      "packet_index": 47,
+      "row_id": 208191,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3459,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "da0ea0ffac6bd314ef056ecea4039ea7e5d4e73a30618fbfd4387cedaf008d06"
+    },
+    {
+      "packet_index": 48,
+      "row_id": 208194,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "photo_id": 3463,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "8b4e63b485d44bcd71873ec2077dc0ceab61ebb0d925db879a278da96a68785f"
+    },
+    {
+      "packet_index": 49,
+      "row_id": 208217,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3498,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "5b4e682c182619f4d41994faca7018e0659d0c6be9826bb93c821e065d182efe"
+    },
+    {
+      "packet_index": 50,
+      "row_id": 208219,
+      "person_id": 8675,
+      "person_name": "Bertha May Davis Harmon",
+      "photo_id": 3500,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "4c349a269c561b79d8ad3d050974c83e75b1230bac1c1d6a8a73f17d7ae85f40"
+    },
+    {
+      "packet_index": 51,
+      "row_id": 208224,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "photo_id": 3505,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f87c8a2379aa36d5f91c63a189ff5e2f7d4d5a50be9bad9066dc380596c11e22"
+    },
+    {
+      "packet_index": 52,
+      "row_id": 208228,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "photo_id": 3509,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "6bcd75d4f7b85a0e0eb73a43493f110adb7d6011050baa5826e62e0f1bdcde4b"
+    },
+    {
+      "packet_index": 53,
+      "row_id": 208230,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "photo_id": 3511,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "fcddb828193baf6b568e2ea9400526f02343bbe87be2c5829a298a1cb32df023"
+    },
+    {
+      "packet_index": 54,
+      "row_id": 208251,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3554,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "b49edb4023a2edaf5531bcf07bdbfe955c061188b5a1c1777996ff180a1132a5"
+    },
+    {
+      "packet_index": 55,
+      "row_id": 208253,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "photo_id": 3556,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "804ab1d97ebaa61528fcdd6482863534470134dd7c539af572ae85af1b993919"
+    },
+    {
+      "packet_index": 56,
+      "row_id": 208256,
+      "person_id": 6311,
+      "person_name": "Lillie Mae Johnson Davis",
+      "photo_id": 3562,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f83cf828ce35310ecc5c541a7045751fe78472e708912fdf958ee71e2b61fa20"
+    },
+    {
+      "packet_index": 57,
+      "row_id": 208258,
+      "person_id": 6311,
+      "person_name": "Lillie Mae Johnson Davis",
+      "photo_id": 3565,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "e2333676f595011cc5f1f5358db34643a538d91c2b2e3f02791e8bc70d791f95"
+    },
+    {
+      "packet_index": 58,
+      "row_id": 208265,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3580,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "a57153270c9e0d14f9362e876c5a7370735e5cb83fb7540584e0bedd52460a38"
+    },
+    {
+      "packet_index": 59,
+      "row_id": 208266,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3583,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "30198e37cfbdcba868952f741e1ea80d5bdff3b794b6dcf5204dae8ba2fc425c"
+    },
+    {
+      "packet_index": 60,
+      "row_id": 208267,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3584,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "190f0b41367cad81618bb051e905b72f71a35f289b57606ff5fe00d855632e30"
+    },
+    {
+      "packet_index": 61,
+      "row_id": 208268,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3588,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f547112cb198d2f210f3bdbb8742b7b1819e10b6441a6e0e5c29dd099fef0189"
+    },
+    {
+      "packet_index": 62,
+      "row_id": 208277,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "photo_id": 3611,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "4b75722eef70eb45a9cba799f1fe1693b8d7895ddfcba9b693ea7809f2bde7b6"
+    },
+    {
+      "packet_index": 63,
+      "row_id": 208284,
+      "person_id": 8575,
+      "person_name": "Charles Davis Jr",
+      "photo_id": 3638,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "4dd9a05605c4de8cbed2c3debe51640d460caa379ac96a66c513d9e96a76a85b"
+    },
+    {
+      "packet_index": 64,
+      "row_id": 208333,
+      "person_id": 11965,
+      "person_name": "Elias Bookram",
+      "photo_id": 3655,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "cdec70094878b46ab8a47f10689014bbbb86f9fe645e1d4c4ba1fe38aeb9a859"
+    },
+    {
+      "packet_index": 65,
+      "row_id": 208340,
+      "person_id": 11965,
+      "person_name": "Elias Bookram",
+      "photo_id": 3666,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "0de59bf77144072f63a760416ea36cbb984ad19cbbeb0a39d8471e7927a60dcb"
+    }
+  ],
+  "pointer_clears": [
+    {
+      "photo_id": 2176,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "expected_pre_primary_person_id": 3170,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "8161c2cdfc4f9c4fe314c79589a42e1cc0d3e85a53d0312639893f8f5b0766c5"
+    },
+    {
+      "photo_id": 2407,
+      "person_id": 9299,
+      "person_name": "Annie MILLER CADE Harmon",
+      "expected_pre_primary_person_id": 9299,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "0fa3d7c9d5f43b2b54c3ca1b9eba2bdd5c86cfd9dab51f143bc82b58e1ad7445"
+    },
+    {
+      "photo_id": 2488,
+      "person_id": 4541,
+      "person_name": "Howard Clifton Wilson Jr",
+      "expected_pre_primary_person_id": 4541,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "6203cc1de794116d560782058e162c36bd647bbe10d5f0fe28afb0844f5c4802"
+    },
+    {
+      "photo_id": 2549,
+      "person_id": 11238,
+      "person_name": "Caroline Wright",
+      "expected_pre_primary_person_id": 11238,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "19696280d91a4f41440b5844525768444f924bbe5683b4d9df17eb7247b90633"
+    },
+    {
+      "photo_id": 2558,
+      "person_id": 7932,
+      "person_name": "Robert Wright",
+      "expected_pre_primary_person_id": 7932,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "6d8b6a6d4e41bb53b9c250b12a77c72264387ddb48e6c55a92c2c7456113119e"
+    },
+    {
+      "photo_id": 2930,
+      "person_id": 4828,
+      "person_name": "Charles Joseph Kalb",
+      "expected_pre_primary_person_id": 4828,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "2df3b1ddfd1eae69f89bcabf8d2caea49aa988be06933a0dcd62009ef74840fc"
+    },
+    {
+      "photo_id": 2940,
+      "person_id": 2072,
+      "person_name": "Samuel Loatman",
+      "expected_pre_primary_person_id": 2072,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "3f55f4dc4a3854f5986936ab0418f3dd2ba916f4928adf8657077b74ffeb5420"
+    },
+    {
+      "photo_id": 2941,
+      "person_id": 2072,
+      "person_name": "Samuel Loatman",
+      "expected_pre_primary_person_id": 2072,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "6a6ea8a2f4809ed8e860442d35804f9dc8ca51f41cf3cad36059e4b783cd1f31"
+    },
+    {
+      "photo_id": 3132,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "expected_pre_primary_person_id": 7474,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "d47da8eef4b30b0819562d8566b3b2bdf658d6f867be6171fa3209cabc958462"
+    },
+    {
+      "photo_id": 3133,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "expected_pre_primary_person_id": 7474,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "497662549a283626aa81f23e8949a9dd154b275b08e21e393b3215a31abf5803"
+    },
+    {
+      "photo_id": 3135,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "expected_pre_primary_person_id": 7474,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "de1c48ea2736e65570dbc6ae2e4cb4fe201249d2768e81f6798e4a31dfb0ff9a"
+    },
+    {
+      "photo_id": 3136,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "expected_pre_primary_person_id": 7474,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "bc5babeaa3e9801c13813d9cf352348bb784b9fad92935d1c43bd75e29729998"
+    },
+    {
+      "photo_id": 3137,
+      "person_id": 7474,
+      "person_name": "James Seeney",
+      "expected_pre_primary_person_id": 7474,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "1e122662a5e73ce45fd1f1ee7bd6ca80b0c05195e623f0394f0b2a1a00b3d099"
+    },
+    {
+      "photo_id": 3172,
+      "person_id": 9292,
+      "person_name": "Sarah Wright",
+      "expected_pre_primary_person_id": 9292,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "9af98a0d626fab8799e7c9a3a4747e0b652ac33a16d52522deeaa1d2b5ec093c"
+    },
+    {
+      "photo_id": 3241,
+      "person_id": 4110,
+      "person_name": "Benjamin Robert Durham Jr",
+      "expected_pre_primary_person_id": 4110,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "5440f46072ca32e4c52b10993aa25ce936e1ae48432d18f1abdd2731c5a0a0ac"
+    },
+    {
+      "photo_id": 3383,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "expected_pre_primary_person_id": 8676,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "c9e9ca73f7d8dbc78f48596f14793447a7403ebdcfcf04640a9fbddd4d28891f"
+    },
+    {
+      "photo_id": 3385,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "expected_pre_primary_person_id": 8676,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f58d87495cf92a95a4d4c935fcf862a9b33816f37ae361b6ba61b97c49a8a674"
+    },
+    {
+      "photo_id": 3389,
+      "person_id": 8675,
+      "person_name": "Bertha May Davis Harmon",
+      "expected_pre_primary_person_id": 8675,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "33c9e1b9870d80475119f01634ecea3794273ac7dcf208065b9c8d69cff03612"
+    },
+    {
+      "photo_id": 3401,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "0a9ef574635f1ea4051abcc879a57dcd4fd5146878e010d32ac1d82f4443846c"
+    },
+    {
+      "photo_id": 3403,
+      "person_id": 8157,
+      "person_name": "George A. Davis",
+      "expected_pre_primary_person_id": 8157,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "af7b642ce51ff3b85c2ab459228e5bc609c9e2476d198157c580c9e4137fbad1"
+    },
+    {
+      "photo_id": 3458,
+      "person_id": 8525,
+      "person_name": "JOHN Davis",
+      "expected_pre_primary_person_id": 8525,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "0a9c65394bcfdc6f3d4e189925f134df94d6e9b75270d4b1fa61df9bf4352a91"
+    },
+    {
+      "photo_id": 3459,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "7a3a43e428e69125659df3834624c416591496a90c5b1677693e7a6894bc3c00"
+    },
+    {
+      "photo_id": 3463,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "expected_pre_primary_person_id": 8676,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "0e76e37c4ca0111f4eb348f87f82198c53644a830ec78fba248d81adf8d57ba2"
+    },
+    {
+      "photo_id": 3498,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "0137fe2558e2edd2252d8d7585354e84bd50aa1d74a3af492a432cc18b074695"
+    },
+    {
+      "photo_id": 3500,
+      "person_id": 8675,
+      "person_name": "Bertha May Davis Harmon",
+      "expected_pre_primary_person_id": 8675,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f371cac23e2609c8d3a3a1534a6232ff89eb9414535503d1becb157c13b05094"
+    },
+    {
+      "photo_id": 3505,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "expected_pre_primary_person_id": 3170,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "14e5dc446b662ba9baa7422328a7287529b620e313225ec0d6836c9cad5304a1"
+    },
+    {
+      "photo_id": 3509,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "expected_pre_primary_person_id": 3170,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "29e82dffe2c5103b6d28a266849b76f7bbc0598f1070c92b4da7343eb9cb5f09"
+    },
+    {
+      "photo_id": 3511,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "expected_pre_primary_person_id": 3170,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "d5a87981c2f29cdbd19866515b6bd26be546d108d31f9878d7062a9587505275"
+    },
+    {
+      "photo_id": 3554,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "d888ca7f283287d1dd60946a7af1e6a1ba50d72f6fff35ee57de766704d67b35"
+    },
+    {
+      "photo_id": 3556,
+      "person_id": 8676,
+      "person_name": "Charles Morris Davis",
+      "expected_pre_primary_person_id": 8676,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "20718b00c5e9859b46ed4681852e7b61554eb0d3b61e1ce4cdd63475138bf59d"
+    },
+    {
+      "photo_id": 3562,
+      "person_id": 6311,
+      "person_name": "Lillie Mae Johnson Davis",
+      "expected_pre_primary_person_id": 6311,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "45a955282f2f72801be62427d865e598693779ffcb21c5ac0b320fa45b70a7a7"
+    },
+    {
+      "photo_id": 3565,
+      "person_id": 6311,
+      "person_name": "Lillie Mae Johnson Davis",
+      "expected_pre_primary_person_id": 6311,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "e7e2f90ce0301b8a3f38d856426aea9a1b8b3ea8234d546fcb9a72c992426d79"
+    },
+    {
+      "photo_id": 3580,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "a68977e3fc4fd88754c4ac5f3618fe969e6d1f37314f9f31e77351d179196d46"
+    },
+    {
+      "photo_id": 3583,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "33388673fc09a65b2934232791b894302715ec6371bff72334e2337e2d504de5"
+    },
+    {
+      "photo_id": 3584,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "6556e2bc672882e3646cf0d4e6b0596fa3249e9bee3dab592953e8d4519468fd"
+    },
+    {
+      "photo_id": 3588,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "aad69027e01793c2c896babe3c1ddca530cd50e7c6d667b50dff00c5d549af8f"
+    },
+    {
+      "photo_id": 3611,
+      "person_id": 3173,
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "expected_pre_primary_person_id": 3173,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f083f4797f9e623f4688658d1b7ac1855835858133f790165993c8df82f390de"
+    },
+    {
+      "photo_id": 3638,
+      "person_id": 8575,
+      "person_name": "Charles Davis Jr",
+      "expected_pre_primary_person_id": 8575,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "c6ed030a9d6090f02ddd1b9cc4591796486af24c397ed9cb15d7a999fff52620"
+    },
+    {
+      "photo_id": 3655,
+      "person_id": 11965,
+      "person_name": "Elias Bookram",
+      "expected_pre_primary_person_id": 11965,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "f79575b9ce4963ee3365ca5a5af55c67fc7929ae03d5faf534519d9327e0ca37"
+    },
+    {
+      "photo_id": 3666,
+      "person_id": 11965,
+      "person_name": "Elias Bookram",
+      "expected_pre_primary_person_id": 11965,
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 13, ruled 2026-12-06",
+      "entry_digest": "3ee0954f27bfd1bbd1fbc7201c647e874c77ea185f4f78b4d87c622ce9b9a949"
+    }
+  ],
+  "affected_profiles": {
+    "164": {
+      "person_name": "John W. Durham",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        907,
+        1050
+      ],
+      "bio_fingerprint": "f7789aae529fe46367137192bc324118f1fce5fc5f25811d45c5bea3ce489a69",
+      "entry_digest": "c03f0b704db7a1553dc6bf77f8713abbb58a7991c68ac14e00149fda00d5906e"
+    },
+    "572": {
+      "person_name": "Hopewell Umphrey Carter SR",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        3229,
+        344,
+        3228,
+        3051
+      ],
+      "bio_fingerprint": "a129653696cc147bd6387af80a1e37de52e98b2ca914f678520c0d175b0bbf4a",
+      "entry_digest": "4cf6b215e1f755dd6e6829a5a6356ffc3bc3f82cc3616e92ae170b19dbf43a88"
+    },
+    "573": {
+      "person_name": "Hopewell Umphrey Carter JR",
+      "pre_link_count": 9,
+      "remaining_photo_ids_ordered": [
+        3229,
+        344,
+        348,
+        347,
+        350,
+        349,
+        3228,
+        3051
+      ],
+      "bio_fingerprint": "87bb5f6aaa0b10c07611e60fdf286117a501693d59d6696ee4578694bc03d3c7",
+      "entry_digest": "917826dab6a50441fae9bbc790698b8ac13cc6c70fdd9221cb9ac6a88da67dad"
+    },
+    "1651": {
+      "person_name": "Joseph Perry Carney",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        248,
+        250,
+        3315
+      ],
+      "bio_fingerprint": "d2e07b65bda896db98252cf1052edf8c1405ed44bd1bdd50babd5a89131fdd68",
+      "entry_digest": "0557880acda584556bfcf2452af2b658f51abed8576f71fb94020bee66785670"
+    },
+    "2072": {
+      "person_name": "Samuel Loatman",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1498
+      ],
+      "bio_fingerprint": "e62c625bbed23242241beae2da6f647eef619d2d00ebbfe76ae70d9f9fd1176f",
+      "entry_digest": "5f8a3fc42cdaae49c91e37523481296c6e9a71014584fcbf1a896aa21cef0326"
+    },
+    "3170": {
+      "person_name": "Anna Catherine Davis Wright",
+      "pre_link_count": 13,
+      "remaining_photo_ids_ordered": [
+        616,
+        2523,
+        2565,
+        2522,
+        2521,
+        3499,
+        3514,
+        3606,
+        3628
+      ],
+      "bio_fingerprint": "d73bc53da33218c071ffc438f3e0ee86edea9ec5640f8e1519c973e27aa802a0",
+      "entry_digest": "7bc651325c559ffcfd2ec9a345c8344cbd50f225bb8a08b1bd8782728cdb7e4a"
+    },
+    "3173": {
+      "person_name": "Mary Elizabeth Jackson Davis",
+      "pre_link_count": 23,
+      "remaining_photo_ids_ordered": [
+        636,
+        3430,
+        3438,
+        3439,
+        3479,
+        3480,
+        3486,
+        3487,
+        3488,
+        3489,
+        3521,
+        3601,
+        3602,
+        3603
+      ],
+      "bio_fingerprint": "e71279accbb98515b99e1107056c73e8d16f558b9c870aef5187ebadb9247b8f",
+      "entry_digest": "d833770e625f35cd2e172099ae3db5d1aba71ac9b096b04968f6e4a1490e79fb"
+    },
+    "4096": {
+      "person_name": "William James Carter",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        381
+      ],
+      "bio_fingerprint": "88b61a0e3d6b71c81da6840e21f767d706fb7609c6f1035b478384cc35dedde5",
+      "entry_digest": "3d1fb8924397b0a39f886fd338b6e93e9cf6179987228876413e49693358d23e"
+    },
+    "4108": {
+      "person_name": "John Daniel Durham",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1050,
+        940,
+        907
+      ],
+      "bio_fingerprint": "f18d85bb5c3d98eaf25670e3a12e89bee58dcfe44e6d24452e11f41e61e193a0",
+      "entry_digest": "e203149bd087178cd4c8ebee8c96bf5d170e90ebf58d678637a88647655898be"
+    },
+    "4110": {
+      "person_name": "Benjamin Robert Durham Jr",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        769,
+        764,
+        766,
+        3318
+      ],
+      "bio_fingerprint": "79adfaacf84c4c67e897801ec3376836bd314f525f80026d31ed7f376c1748c6",
+      "entry_digest": "729320cbb121b6dc78a33a74a4ea34a782f76f13773b886bb71add47ea516d91"
+    },
+    "4541": {
+      "person_name": "Howard Clifton Wilson Jr",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        10,
+        2482,
+        2484,
+        2486
+      ],
+      "bio_fingerprint": "a16f760379494cf11be6582f13304dcc29f2dd004cb505a14557471fe9d96266",
+      "entry_digest": "99daf249f619f1869b9b62b75dd2fc540efb1f5ddbf956d42e47e32a2d0cc90c"
+    },
+    "4828": {
+      "person_name": "Charles Joseph Kalb",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1457,
+        1461,
+        1463
+      ],
+      "bio_fingerprint": "0af434c8ab0eff8ba105f8cf23ecb5423a79f785811fa698858c7f51bfe0dd70",
+      "entry_digest": "eb28a33038f3c1794d740d79c43c96e1315a58c567a053e175b4600d99e77f1f"
+    },
+    "5051": {
+      "person_name": "Elizabeth Mae Betty Durham",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        130
+      ],
+      "bio_fingerprint": "c7ca6ae6852163e6f9bfea2008a9a972247327a51c1dc58c4335e8e4f0ec6668",
+      "entry_digest": "98c19413b4a47febed6545ecd16cca51879fcae6788af59c5b466df1ae1aa20d"
+    },
+    "5904": {
+      "person_name": "Annie Patience Johnson Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1152,
+        1150
+      ],
+      "bio_fingerprint": "976b61eaf7aeee12a01026abf443187bf0ff0b2cee31e20b2b9a56d63936248e",
+      "entry_digest": "96d32f1bb49ae063a4b983b2a4646815013eba194133979f7b2f5e86971516f1"
+    },
+    "6105": {
+      "person_name": "Sarah Elizabeth Mosley Harmon Sammons",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        199,
+        1105
+      ],
+      "bio_fingerprint": "47b1974111f96c98a1ba832b501f7bce0d8e563a660857103bdc0bc9934566d3",
+      "entry_digest": "09f4c927ac84eb333fb655b66269ebf220ab119c306848dc7ed5fbf767332da4"
+    },
+    "6311": {
+      "person_name": "Lillie Mae Johnson Davis",
+      "pre_link_count": 7,
+      "remaining_photo_ids_ordered": [
+        635,
+        653,
+        3630,
+        3636,
+        3643
+      ],
+      "bio_fingerprint": "bcb2ac199e17a66994deb48d61aeda22e0fa7b9646e79eed1e0681b910b41c6b",
+      "entry_digest": "04e5f25464e4d228366ffb9f7a3d3a6f0972ce36ff80afc07c2d49e0706c3827"
+    },
+    "6812": {
+      "person_name": "Agnes Letitia Carter",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1876,
+        318,
+        3051
+      ],
+      "bio_fingerprint": "09598c1b9520fb51334cdc971f8bea8f700557751f36e83517d6d18be13aed60",
+      "entry_digest": "f8c72a63258ad5830f7cfb575b67aa117002548d85cec3033e5b7bb4170b43ec"
+    },
+    "7053": {
+      "person_name": "Mary Elizabeth Mosley",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        1758,
+        3260,
+        2147,
+        1751
+      ],
+      "bio_fingerprint": "82fe39b8a68ee98acfb19d82cd89a78a82cea5dd60f33cc74879a9f9872afad1",
+      "entry_digest": "a35ceea19284b1ceeb4b633dc5fff9dbc8d81f72042227037dc8d73c07773616"
+    },
+    "7270": {
+      "person_name": "Bertha Dean Sammons",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        2241,
+        2185
+      ],
+      "bio_fingerprint": "5022235237ef97e83e5620fd93b7f9a02b8883bc849b85e998ec27e6e6d231fe",
+      "entry_digest": "4572eaa3a7ff477367c7c20469050a640d34f7f71afca96cbc1d718e982e80af"
+    },
+    "7401": {
+      "person_name": "Hester Dean Seeney",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        521,
+        2261
+      ],
+      "bio_fingerprint": "6a7189004b58f12afe38563a0f17f6387bfe2f80c67d8aa20e2ed8385c077f87",
+      "entry_digest": "9a2d09a25530f520fcd797501bf169262bab2f57838553fd5f05c03f329873f6"
+    },
+    "7474": {
+      "person_name": "James Seeney",
+      "pre_link_count": 7,
+      "remaining_photo_ids_ordered": [
+        2262,
+        2264
+      ],
+      "bio_fingerprint": "a4c7807806c26af03b79b4d69cc1ff10883b346c7223347c7a239d143066bcb2",
+      "entry_digest": "ab011e0c25f55faccaeff41c2af923cf1de5dd5cb30b051b88da17992ac38141"
+    },
+    "7932": {
+      "person_name": "Robert Wright",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2557
+      ],
+      "bio_fingerprint": "6bd14479510a87f646210189c5acc107cee5ffeeef7c7e8fc8a2ba2bce3a6da8",
+      "entry_digest": "8ca1d8661f0f7c1d75ee03ce53a0c5594e6ef17eceee4641d945a897ba46befe"
+    },
+    "8157": {
+      "person_name": "George A. Davis",
+      "pre_link_count": 12,
+      "remaining_photo_ids_ordered": [
+        3402,
+        3409,
+        3411,
+        3414,
+        3416,
+        3432,
+        3440,
+        3441,
+        3449,
+        3454,
+        3571
+      ],
+      "bio_fingerprint": "5cf122cae83c7ec09a35a8a9e91d69d4944bcfe37cfdc7e9ffed9a4404293650",
+      "entry_digest": "460703dbcff6b12aad288569e432904bf3ebc8a79736691bc8140446935c5d36"
+    },
+    "8525": {
+      "person_name": "JOHN Davis",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        3461,
+        3464,
+        3475,
+        3476,
+        3477
+      ],
+      "bio_fingerprint": "0927a6f25390945d55b37916c0f379d9dd2d7b7c14edabd567285244bb8b1548",
+      "entry_digest": "a6f1847977080c0f91e0b60e1d9d0897e60e6c94e1e44b941f3d8359e0a5373e"
+    },
+    "8575": {
+      "person_name": "Charles Davis Jr",
+      "pre_link_count": 13,
+      "remaining_photo_ids_ordered": [
+        3524,
+        3525,
+        3526,
+        3541,
+        3544,
+        3545,
+        3546,
+        3551,
+        3592,
+        3639,
+        3640,
+        3641
+      ],
+      "bio_fingerprint": "c04147474367d0474b3d13f0f834c752499eaf3933499cffa7b6e81f016ac8d9",
+      "entry_digest": "1ca4655f89c1e1f7783318c96826a1d99cf950e520b265f4bfa4a3dbc8009a63"
+    },
+    "8576": {
+      "person_name": "Walter A Davis",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        686,
+        2565,
+        687
+      ],
+      "bio_fingerprint": "11596781946a576cdfb0c62f1e2e9c20e3798a7dc46b9ffb5a9fcbc88566c3ee",
+      "entry_digest": "15f01c092d551ea1ed9d2437e3224c4fe265649faea909a5ee31310778e346f2"
+    },
+    "8675": {
+      "person_name": "Bertha May Davis Harmon",
+      "pre_link_count": 20,
+      "remaining_photo_ids_ordered": [
+        1804,
+        3390,
+        3392,
+        3393,
+        3394,
+        3436,
+        3504,
+        3506,
+        3507,
+        3508,
+        3512,
+        3516,
+        3561,
+        3563,
+        3566,
+        3567,
+        3572,
+        3577
+      ],
+      "bio_fingerprint": "f3d76056d51febc546f2ad220a961e78b57cb3bca62280e745c2b4e2a3a9b76b",
+      "entry_digest": "ef9ee7cd9462773e8c78eb57c8019729dae3e0a5dbc33bf0f537494aa9abd163"
+    },
+    "8676": {
+      "person_name": "Charles Morris Davis",
+      "pre_link_count": 12,
+      "remaining_photo_ids_ordered": [
+        3381,
+        3382,
+        3427,
+        3428,
+        3446,
+        3453,
+        3469,
+        3575
+      ],
+      "bio_fingerprint": "2eefe2fbc7eb7264e0e272c0185770e20d7a21f4cf422a5eaa89aefeb37f0dda",
+      "entry_digest": "7c2e52ebb92fa046b6cdcd27a5cb7bd3a6e271e24735a27193491222991b70c1"
+    },
+    "8919": {
+      "person_name": "Bertha Caroline Sammons",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        2185
+      ],
+      "bio_fingerprint": "8b30532aa33a4e5789d9ff4c859128bead459ceabb4b63f4a31b1735f91394ad",
+      "entry_digest": "c0e1f0b0821bd63ba88567b752a3d64d9390fc3114100c93c5b7441fc050b76d"
+    },
+    "9292": {
+      "person_name": "Sarah Wright",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2536
+      ],
+      "bio_fingerprint": "c7ba410f5e8671924a2ad7381b8648c4da76e46247bfcea85331a21460741c46",
+      "entry_digest": "46dc99eea346d81527c20f7c0be8a68524613002f5d9bf648ecfb9627dec6986"
+    },
+    "9299": {
+      "person_name": "Annie MILLER CADE Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1150,
+        1152
+      ],
+      "bio_fingerprint": "1f7d3fbc402d4545ffa1c8d89b6993696e687c2f3be70569174387684624e28a",
+      "entry_digest": "b7b5731ef705b8787070de60bf7933aad6186c590215174fbda4cd76186dfd85"
+    },
+    "10140": {
+      "person_name": "Annie Mae Harmon",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1152,
+        1150
+      ],
+      "bio_fingerprint": "cda3e9091a942b508f479ee44c67194e7b345f92ea1142051ba0dc16002340d7",
+      "entry_digest": "47bfbd0ca2d26b0ad196d7ce3e1273f3f74699e3a811c81586e8052b8fcd253f"
+    },
+    "11238": {
+      "person_name": "Caroline Wright",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        2532
+      ],
+      "bio_fingerprint": "08df8fe89bcfe8f030139cc2803fff5edf5115cc22182f822e7ac90592e37e9b",
+      "entry_digest": "f5dc79daa2a84fa068881bcece793cff86ca7b74686b00dd807f374889ee783c"
+    },
+    "11965": {
+      "person_name": "Elias Bookram",
+      "pre_link_count": 9,
+      "remaining_photo_ids_ordered": [
+        3651,
+        3652,
+        3653,
+        3654,
+        3656,
+        3657,
+        3658
+      ],
+      "bio_fingerprint": "017fef189f58b0ca30938711735532f7dc7da8bd79e5c5a4166106caf25a4d67",
+      "entry_digest": "be05fbd16d36e970a482fc7945e4b8d9d9bde45be83cc5e040383ee88e699692"
+    }
+  },
+  "zero_photo_profiles_after_detach": []
+}
