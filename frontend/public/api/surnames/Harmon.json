@@ -774,7 +774,7 @@
       "approximate_year": "2003",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6332,
+      "person_id": null,
       "person_name": "Linda Reed Harmon"
     },
     {
@@ -1086,7 +1086,7 @@
       "approximate_year": "1868",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6326,
+      "person_id": null,
       "person_name": "Linda Talking Eyes Reed Harmon"
     },
     {
@@ -1099,7 +1099,7 @@
       "approximate_year": "1868",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6332,
+      "person_id": null,
       "person_name": "Linda Reed Harmon"
     },
     {
@@ -1112,7 +1112,7 @@
       "approximate_year": "1868",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6326,
+      "person_id": null,
       "person_name": "Linda Talking Eyes Reed Harmon"
     },
     {
@@ -2698,7 +2698,7 @@
       "birth_info": "1846 (1846 (per census) which \t\tmatches this Martha)",
       "death_info": null,
       "notes": " | FindAGrave: no match",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 9881,
@@ -3850,7 +3850,7 @@
       "birth_info": "1861",
       "death_info": "10 Jun 1946 (aged 84\u201385)",
       "notes": "Ingested from HarmonJosephW.htm | Buried at Harmony Cemetery (Verified via FindAGrave https://www.findagrave.com/memorial/197843566/joseph-harmon)",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 9108,
@@ -4066,7 +4066,7 @@
       "birth_info": "1907",
       "death_info": "1994 (aged 86\u201387)",
       "notes": "Ingested from HarmonWarrenB&LindaReedFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/157530369/linda-harmon",
-      "photo_count": 11
+      "photo_count": 6
     },
     {
       "person_id": 6326,
@@ -4078,7 +4078,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from HarmonWarrenB&LindaReedFamily.htm | FindAGrave: no match",
-      "photo_count": 11
+      "photo_count": 8
     },
     {
       "person_id": 8677,

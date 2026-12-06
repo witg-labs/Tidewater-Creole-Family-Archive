@@ -198,24 +198,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 6880,
-      "photo_id": 1867,
-      "category": "people",
-      "title_or_caption": "Murray_William.jpg",
-      "subject_names": "William Murray",
-      "married_surname": "Murray",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Murray_William.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

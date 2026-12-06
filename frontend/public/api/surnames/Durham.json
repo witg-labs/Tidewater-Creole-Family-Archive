@@ -2634,7 +2634,7 @@
       "approximate_year": "1861",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6698,
+      "person_id": null,
       "person_name": "Annie Mosley"
     },
     {
@@ -4186,7 +4186,7 @@
       "birth_info": "unknown",
       "death_info": "4 Mar 1992",
       "notes": "Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/168763784/dorothy-carney | Ingested from CarneyNorace&Dot.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/168763784/dorothy-carney",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 10935,
@@ -4858,7 +4858,7 @@
       "birth_info": "12 Aug 1878",
       "death_info": "15 Nov 1943 (aged 65)",
       "notes": "Ingested from DurhamHelen&Iona.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/157177670/helen-durham | Ingested from DurhamLeshiaKelly.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/157177670/helen-durham | Ingested from preserved SocialSecurityApplications.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/157177670/helen-durham",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 2563,

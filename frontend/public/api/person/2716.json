@@ -367,24 +367,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 2716,
-      "photo_id": 2000,
-      "category": "people",
-      "title_or_caption": "Pierce_Helen_Durham_And_Bowles.jpg",
-      "subject_names": "Helen Durham & Bowles Pierce",
-      "married_surname": "Pierce",
-      "approximate_year": "1970",
-      "local_image_path": "assets/archive_media/people/Pierce_Helen_Durham_And_Bowles.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],
