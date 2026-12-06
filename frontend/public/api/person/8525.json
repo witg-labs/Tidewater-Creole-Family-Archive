@@ -239,24 +239,6 @@
   "photos": [
     {
       "person_id": 8525,
-      "photo_id": 3458,
-      "category": "documents",
-      "title_or_caption": "1870 Federal Census - John M Davis Household",
-      "subject_names": "1870 Federal Census - John M Davis Household",
-      "married_surname": "Davis",
-      "approximate_year": "1870",
-      "local_image_path": "assets/archive_media/documents/1870_John_M_Davis_153446.json",
-      "source_url": "https://www.ancestry.com/discoveryui-content/view/153446:7163",
-      "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "no_image_index_stub",
-      "asset_type": "document",
-      "subtype": "no_image_index_stub",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    },
-    {
-      "person_id": 8525,
       "photo_id": 3461,
       "category": "documents",
       "title_or_caption": "1880 Federal Census - John M. Davis Household",
