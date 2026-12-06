@@ -1,6 +1,6 @@
 {
   "identifier": "2486",
-  "person_id": 8025,
+  "person_id": null,
   "person_name": "Howard C. Wilson Sr",
   "title": "Howard Cjr Wilson",
   "document_type": "Portrait Photo",
@@ -11,14 +11,13 @@
   "citation": "\"Howard Cjr Wilson.\" Historical Document Record (1911). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Wilson_Howard_Cjr.jpg",
-  "line_count": 14,
-  "word_count": 81,
+  "line_count": 13,
+  "word_count": 71,
   "lines": [
     "DOCUMENT TITLE: Howard Cjr Wilson",
     "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1911",
-    "PRIMARY SUBJECT / PERSON: Howard C. Wilson Sr (Profile #8025)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #2486"
   ],
-  "full_text": "DOCUMENT TITLE: Howard Cjr Wilson\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1911\nPRIMARY SUBJECT / PERSON: Howard C. Wilson Sr (Profile #8025)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_WilsonHowardCJr.jpg\nLineage / Surnames Documented: Wilson\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2486",
+  "full_text": "DOCUMENT TITLE: Howard Cjr Wilson\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1911\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_WilsonHowardCJr.jpg\nLineage / Surnames Documented: Wilson\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2486",
   "clean_html": null
 }

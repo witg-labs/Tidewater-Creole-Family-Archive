@@ -199,26 +199,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 7339,
-      "photo_id": 3114,
-      "category": "documents",
-      "title_or_caption": "Ridgeway_James_Afuneral_Pgm.jpg",
-      "subject_names": "James Afuneral Pgm Ridgeway",
-      "married_surname": "Ridgeway",
-      "approximate_year": "1944",
-      "local_image_path": "assets/archive_media/documents/Ridgeway_James_Afuneral_Pgm.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "funeral_program",
-      "asset_type": "document",
-      "subtype": "funeral_program",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

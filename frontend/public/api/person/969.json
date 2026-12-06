@@ -170,24 +170,6 @@
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "family_trees"
-    },
-    {
-      "person_id": 969,
-      "photo_id": 2678,
-      "category": "documents",
-      "title_or_caption": "Carney_Ernest_Clarence_Funeral_Program_1990.jpg",
-      "subject_names": "Ernest Clarence Funeral Program Carney (1990)",
-      "married_surname": "Carney",
-      "approximate_year": "1990",
-      "local_image_path": "assets/archive_media/documents/Carney_Ernest_Clarence_Funeral_Program_1990.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "funeral_program",
-      "asset_type": "document",
-      "subtype": "funeral_program",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
     }
   ],
   "obituaries": [],

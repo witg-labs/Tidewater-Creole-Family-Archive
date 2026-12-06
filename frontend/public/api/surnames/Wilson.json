@@ -202,7 +202,7 @@
       "approximate_year": "1970",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 8025,
+      "person_id": null,
       "person_name": "Howard C. Wilson Sr"
     },
     {
@@ -462,7 +462,7 @@
       "approximate_year": "1911",
       "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 8025,
+      "person_id": null,
       "person_name": "Howard C. Wilson Sr"
     },
     {
@@ -964,7 +964,7 @@
       "birth_info": "1937",
       "death_info": "1942 (aged 4\u20135)",
       "notes": "Ingested from WilsonHowardC&BessieMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/209737602/howard-g-sradep [Suffix 'Sr' realigned from surname field]",
-      "photo_count": 4
+      "photo_count": 1
     },
     {
       "person_id": 8058,
@@ -976,7 +976,7 @@
       "birth_info": "9 Jan 1901",
       "death_info": "28 Jun 1902 (aged 1)",
       "notes": "Ingested from WilsonHowardC&BessieMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/47118708/howard-wilson",
-      "photo_count": 3
+      "photo_count": 0
     },
     {
       "person_id": 4541,
