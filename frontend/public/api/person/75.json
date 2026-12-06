@@ -170,26 +170,7 @@
       "rel_name": "Hall Thomas"
     }
   ],
-  "photos": [
-    {
-      "person_id": 75,
-      "photo_id": 3051,
-      "category": "documents",
-      "title_or_caption": "Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg",
-      "subject_names": "genealogy sheet 01 courtesy kimberly mosley moore Pierce",
-      "married_surname": "",
-      "approximate_year": "2014",
-      "local_image_path": "assets/archive_media/documents/Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "baby_book_page",
-      "asset_type": "document",
-      "subtype": "baby_book_page",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

@@ -178,26 +178,7 @@
       "rel_name": "Maria Elizabeth Morris"
     }
   ],
-  "photos": [
-    {
-      "person_id": 10513,
-      "photo_id": 2672,
-      "category": "documents",
-      "title_or_caption": "Carey_Charles_Howard_Sr_Obit_Obituary.jpg",
-      "subject_names": "Charles Howard Carey Sr. (Historical Document)",
-      "married_surname": "",
-      "approximate_year": "1993",
-      "local_image_path": "assets/archive_media/documents/Carey_Charles_Howard_Sr_Obit_Obituary.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "newspaper_obituary",
-      "asset_type": "document",
-      "subtype": "newspaper_obituary",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

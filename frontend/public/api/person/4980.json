@@ -124,26 +124,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 4980,
-      "photo_id": 3404,
-      "category": "documents",
-      "title_or_caption": "1860 Federal Census - James H Divin Household",
-      "subject_names": "1860 Federal Census - James H Divin Household",
-      "married_surname": "Davis",
-      "approximate_year": "1860",
-      "local_image_path": "assets/archive_media/documents/1860_James_H_Divin_2722737.json",
-      "source_url": "https://www.ancestry.com/discoveryui-content/view/2722737:7667",
-      "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "no_image_index_stub",
-      "asset_type": "document",
-      "subtype": "no_image_index_stub",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

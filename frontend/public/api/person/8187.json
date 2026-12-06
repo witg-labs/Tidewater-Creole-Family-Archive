@@ -275,26 +275,7 @@
       "rel_name": "Rock Davis"
     }
   ],
-  "photos": [
-    {
-      "person_id": 8187,
-      "photo_id": 3400,
-      "category": "documents",
-      "title_or_caption": "1950 Federal Census - Alsup Davis Household",
-      "subject_names": "1950 Federal Census - Alsup Davis Household",
-      "married_surname": "Davis",
-      "approximate_year": "1950",
-      "local_image_path": "assets/archive_media/documents/1950_Alsup_Davis_1212125.json",
-      "source_url": "https://www.ancestry.com/discoveryui-content/view/1212125:62308",
-      "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "no_image_index_stub",
-      "asset_type": "document",
-      "subtype": "no_image_index_stub",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

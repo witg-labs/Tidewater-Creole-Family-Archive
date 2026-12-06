@@ -199,44 +199,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 4047,
-      "photo_id": 2561,
-      "category": "people",
-      "title_or_caption": "Wright_Vera_And_Nancy_On_Left_Ada_Lowerrt_Allsisters_1.jpg",
-      "subject_names": "Vera & Nancy On Left Ada Lowerrt Allsisters 1 Wright",
-      "married_surname": "Wright",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Wright_Vera_And_Nancy_On_Left_Ada_Lowerrt_Allsisters_1.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 4047,
-      "photo_id": 2563,
-      "category": "people",
-      "title_or_caption": "Wright_Vera_And_Nancy_On_Left_Ada_Lowerrt_Allsisters_2.jpg",
-      "subject_names": "Vera & Nancy On Left Ada Lowerrt Allsisters 2 Wright",
-      "married_surname": "Wright",
-      "approximate_year": "1898",
-      "local_image_path": "assets/archive_media/people/Wright_Vera_And_Nancy_On_Left_Ada_Lowerrt_Allsisters_2.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

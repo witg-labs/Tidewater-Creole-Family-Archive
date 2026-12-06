@@ -198,26 +198,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 7242,
-      "photo_id": 3126,
-      "category": "documents",
-      "title_or_caption": "Sammons_Alfred_Perkins_Obit_Obituary_1977.jpg",
-      "subject_names": "Alfred Perkins Obit Obituary Sammons (1977)",
-      "married_surname": "Sammons",
-      "approximate_year": "1977",
-      "local_image_path": "assets/archive_media/documents/Sammons_Alfred_Perkins_Obit_Obituary_1977.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "newspaper_obituary",
-      "asset_type": "document",
-      "subtype": "newspaper_obituary",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

@@ -152,26 +152,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 8530,
-      "photo_id": 3616,
-      "category": "documents",
-      "title_or_caption": "1900 Federal Census - Thomas Mosley Household",
-      "subject_names": "1900 Federal Census - Thomas Mosley Household",
-      "married_surname": "Davis",
-      "approximate_year": "1900",
-      "local_image_path": "assets/archive_media/documents/1900_Thomas_Mosley_33724230.json",
-      "source_url": "https://www.ancestry.com/discoveryui-content/view/33724230:7602",
-      "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "no_image_index_stub",
-      "asset_type": "document",
-      "subtype": "no_image_index_stub",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {
