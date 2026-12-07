@@ -15,7 +15,6 @@ const RecordsPage = React.lazy(() => import('./pages/RecordsPage'));
 const RecordDetailPage = React.lazy(() => import('./pages/RecordDetailPage'));
 const ObituariesPage = React.lazy(() => import('./pages/ObituariesPage'));
 const InterconnectionsPage = React.lazy(() => import('./pages/InterconnectionsPage'));
-const OralHistoriesPage = React.lazy(() => import('./pages/OralHistoriesPage'));
 const SourcesPage = React.lazy(() => import('./pages/SourcesPage'));
 
 function RouteLoadingFallback() {
@@ -67,7 +66,6 @@ export default function App() {
               
               <Route path="obituaries" element={<ObituariesPage />} />
               <Route path="interconnections" element={<InterconnectionsPage />} />
-              <Route path="oral-histories" element={<OralHistoriesPage />} />
               <Route path="sources" element={<SourcesPage />} />
 
               {/* Catch-all redirect to lineages */}
