@@ -30,27 +30,46 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
   const [photoError, setPhotoError] = useState(false);
   const [graphData, setGraphData] = useState(null);
 
+  const cleanId = personId ? String(personId).replace('.json', '') : '';
+
   useEffect(() => {
     if (!personId) return;
+    let cancelled = false;
     setLoading(true);
+    setProfile(null);
     setPhotoError(false);
-    const cleanId = String(personId).replace('.json', '');
-    fetchCachedJson(`/api/person/${cleanId}`)
+    setIsCitationOpen(false);
+    const id = String(personId).replace('.json', '');
+    const hasValidPerson = (data) => Boolean(data && typeof data === 'object' && data.person && typeof data.person === 'object');
+
+    const tryFallback = () =>
+      fetchCachedJson(`/api/person/${id}.json`)
+        .then(data => {
+          if (cancelled) return;
+          setProfile(hasValidPerson(data) ? data : null);
+          setLoading(false);
+        })
+        .catch(() => {
+          if (cancelled) return;
+          setProfile(null);
+          setLoading(false);
+        });
+
+    fetchCachedJson(`/api/person/${id}`)
       .then(data => {
-        setProfile(data);
-        setLoading(false);
+        if (cancelled) return;
+        if (hasValidPerson(data)) {
+          setProfile(data);
+          setLoading(false);
+          return;
+        }
+        return tryFallback();
       })
-      .catch(() => {
-        fetchCachedJson(`/api/person/${cleanId}.json`)
-          .then(data => {
-            setProfile(data);
-            setLoading(false);
-          })
-          .catch(() => setLoading(false));
-      });
+      .catch(tryFallback);
 
     document.body.style.overflow = 'hidden';
     return () => {
+      cancelled = true;
       document.body.style.overflow = 'auto';
     };
   }, [personId]);
@@ -70,7 +89,7 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
   }, [lightboxPhoto, onClose]);
 
   useEffect(() => {
-    if (profile && !graphData) {
+    if (profile?.person && !graphData) {
       fetchCachedJson('/api/graph.json')
         .then(data => {
           if (data && data.nodes) setGraphData(data);
@@ -80,6 +99,8 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
   }, [profile, graphData]);
 
   if (!personId) return null;
+
+  const isValidProfile = Boolean(profile?.person && typeof profile.person === 'object');
 
   const photos = visiblePhotos(profile?.photos);
   const primaryPhoto = photos[0];
@@ -247,7 +268,7 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
             ) : <div />}
 
             {/* Desktop Anchor Chips */}
-            {!loading && profile && navChips.length > 0 && (
+            {!loading && isValidProfile && navChips.length > 0 && (
               <nav
                 aria-label="Profile section navigation"
                 className="hidden md:flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1"
@@ -266,20 +287,24 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
             )}
 
             <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-              <Link
-                to={`/network?person=${encodeURIComponent(String(personId).replace('.json', ''))}`}
-                className="flex items-center gap-1.5 min-h-[44px] px-3 py-1 text-xs rounded-xl bg-[#171E27] border border-[#2A3644] text-cyan-300 hover:text-cyan-200 hover:border-cyan-400/50 transition-colors"
-              >
-                <GitFork className="w-3.5 h-3.5" />
-                <span>View in Network</span>
-              </Link>
-              <button
-                onClick={() => setIsCitationOpen(true)}
-                className="flex items-center gap-1.5 min-h-[44px] px-3 py-1 text-xs rounded-xl bg-[#171E27] border border-[#2A3644] text-[#C87D53] hover:text-[#D4A373] hover:border-[#C87D53] transition-colors cursor-pointer"
-              >
-                <BookOpen className="w-3.5 h-3.5" />
-                <span>Cite & Export</span>
-              </button>
+              {!loading && isValidProfile && (
+                <>
+                  <Link
+                    to={`/network?person=${encodeURIComponent(cleanId)}`}
+                    className="flex items-center gap-1.5 min-h-[44px] px-3 py-1 text-xs rounded-xl bg-[#171E27] border border-[#2A3644] text-cyan-300 hover:text-cyan-200 hover:border-cyan-400/50 transition-colors"
+                  >
+                    <GitFork className="w-3.5 h-3.5" />
+                    <span>View in Network</span>
+                  </Link>
+                  <button
+                    onClick={() => setIsCitationOpen(true)}
+                    className="flex items-center gap-1.5 min-h-[44px] px-3 py-1 text-xs rounded-xl bg-[#171E27] border border-[#2A3644] text-[#C87D53] hover:text-[#D4A373] hover:border-[#C87D53] transition-colors cursor-pointer"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" />
+                    <span>Cite & Export</span>
+                  </button>
+                </>
+              )}
               {onClose && (
                 <button
                   onClick={onClose}
@@ -293,7 +318,7 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
           </div>
 
           {/* Mobile Anchor Chips Row */}
-          {!loading && profile && navChips.length > 0 && (
+          {!loading && isValidProfile && navChips.length > 0 && (
             <nav
               aria-label="Profile section navigation mobile"
               className="flex md:hidden items-center gap-1.5 overflow-x-auto no-scrollbar pb-2.5 pt-0.5"
@@ -320,7 +345,7 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
             <div className="w-8 h-8 border-2 border-[#C87D53] border-t-transparent rounded-full animate-spin" />
             <span className="text-xs uppercase tracking-wider text-[#9EA9B6] font-mono">Loading dossier…</span>
           </div>
-        ) : profile ? (
+        ) : isValidProfile ? (
           <>
             {/* 1. Identity Card */}
             <section
@@ -905,7 +930,41 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
               </section>
             )}
           </>
-        ) : null}
+        ) : (
+          <section
+            aria-label="Profile not found"
+            className="bg-[#171E27] border border-[#2A3644] rounded-2xl p-6 sm:p-10 shadow-xl text-center max-w-xl mx-auto my-8"
+          >
+            <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#0F141A] text-[#9EA9B6] text-xs border border-[#2A3644] font-mono mb-4">
+              #{cleanId}
+            </span>
+            <h1 className="font-serif-header text-2xl sm:text-3xl text-[#F3EBE3] font-bold">
+              Profile not found
+            </h1>
+            <p className="mt-3 text-sm text-[#9EA9B6] leading-relaxed">
+              Person <span className="font-mono text-[#F3EBE3]">{cleanId}</span> is not in the archive.
+            </p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              {onClose && (
+                <button
+                  type="button"
+                  onClick={onClose}
+                  className="inline-flex items-center gap-2 min-h-[48px] px-4 py-2 text-sm rounded-xl bg-[#0F141A] border border-[#2A3644] text-[#F3EBE3] hover:border-[#C87D53] hover:text-[#D4A373] transition-colors cursor-pointer"
+                >
+                  <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+                  <span>Go Back</span>
+                </button>
+              )}
+              <Link
+                to="/ancestors"
+                className="inline-flex items-center gap-2 min-h-[48px] px-4 py-2 text-sm rounded-xl bg-[#C87D53] text-[#0F141A] font-semibold hover:bg-[#D4A373] transition-colors"
+              >
+                <Users className="w-4 h-4" aria-hidden="true" />
+                <span>Browse Ancestors</span>
+              </Link>
+            </div>
+          </section>
+        )}
       </main>
 
       {/* Lightbox Portal */}

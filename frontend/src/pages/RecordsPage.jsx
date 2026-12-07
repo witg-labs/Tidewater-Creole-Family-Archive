@@ -58,7 +58,7 @@ export default function RecordsPage() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs font-mono text-amber-300 mb-2">
             <FileText className="w-3.5 h-3.5" />
-            <span>357 Preserved Primary Documents</span>
+            <span>{loading ? 'Preserved Primary Documents' : `${records.length} Preserved Primary Documents`}</span>
           </div>
           <h2 className="font-serif-header text-2xl sm:text-3xl font-bold text-[#F3EBE3]">
             Primary Document & Deed Vault
@@ -135,9 +135,11 @@ export default function RecordsPage() {
                   <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-black/60 text-[#D4A373] border border-[#C68B59]/30">
                     {doc.category}
                   </span>
-                  <span className="text-[10px] font-mono text-[#8C8275]">
-                    {doc.line_count} lines
-                  </span>
+                  {doc.lineCount != null && doc.lineCount !== '' && (
+                    <span className="text-[10px] font-mono text-[#8C8275]">
+                      {doc.lineCount} lines
+                    </span>
+                  )}
                 </div>
 
                 <h3 className="font-serif-header text-sm sm:text-base font-bold text-[#F3EBE3] group-hover:text-[#D4A373] transition-colors leading-snug line-clamp-2">
