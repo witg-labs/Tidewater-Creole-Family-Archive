@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Outlet, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { 
   Users, GitFork, MapPin, FileText, HeartHandshake, 
-  Search, BookOpen, Volume2, Moon, Sun, Menu, X, 
+  Search, BookOpen, Moon, Sun, Menu, X, 
   Sparkles, ShieldCheck, Bookmark, ChevronRight, Home, ScanFace
 } from 'lucide-react';
 import CommandPalette from '../CommandPalette';
@@ -19,7 +19,6 @@ const NAV_ITEMS = [
   { path: '/records', label: 'Primary Records', icon: FileText, description: 'Transcriptions & Deeds' },
   { path: '/obituaries', label: 'Obituary Vault', icon: HeartHandshake, description: 'Memorial Broadsheets' },
   { path: '/interconnections', label: 'Interconnections', icon: Sparkles, description: 'Clan Intermarriages' },
-  { path: '/oral-histories', label: 'Oral Histories', icon: Volume2, description: 'Elder Audio Archive' },
   { path: '/sources', label: 'Sources', icon: BookOpen, description: 'Scholarly Provenance' }
 ];
 

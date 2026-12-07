@@ -1,6 +1,6 @@
 import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { createPortal } from 'react-dom';
-import { Search, Database, Users, FileText, Image as ImageIcon, GitFork, BookOpen, ShieldCheck, HeartHandshake, GitCommit, Bookmark, LayoutGrid, List, Sparkles, Filter, Sun, Moon, Printer, Compass, MapPin, Volume2, Menu, X } from 'lucide-react';
+import { Search, Database, Users, FileText, Image as ImageIcon, GitFork, BookOpen, ShieldCheck, HeartHandshake, GitCommit, Bookmark, LayoutGrid, List, Sparkles, Filter, Sun, Moon, Printer, Compass, MapPin, Menu, X } from 'lucide-react';
 import SurnameCard from './SurnameCard';
 import RecordDrawer from './RecordDrawer';
 import PersonProfileView from './PersonProfileView';
@@ -9,7 +9,6 @@ import CommandPalette from './CommandPalette';
 import TranscribedDocumentView from './TranscribedDocumentView';
 import FacetedSearchPanel from './FacetedSearchPanel';
 import KinshipPathExplorer from './KinshipPathExplorer';
-import OralHistoryPlayer from './OralHistoryPlayer';
 import { trackPageView, trackEvent } from '../utils/analytics';
 import { fetchCachedJson } from '../utils/apiCache';
 
@@ -263,7 +262,6 @@ export default function HomeScreen() {
                   {[
                     { id: 'faceted_search', label: 'Faceted Search', icon: Filter },
                     { id: 'kinship', label: 'Kinship Path Finder', icon: GitCommit },
-                    { id: 'oral_history', label: 'Oral History Vault', icon: Volume2 },
                     { id: 'sources', label: 'Sources & Archives', icon: Bookmark }
                   ].map(tab => {
                     const Icon = tab.icon;
@@ -403,7 +401,6 @@ export default function HomeScreen() {
               {[
                 { id: 'faceted_search', label: 'Faceted Search', icon: Filter },
                 { id: 'kinship', label: 'Kinship Path Finder', icon: GitCommit },
-                { id: 'oral_history', label: 'Oral History Vault', icon: Volume2 },
                 { id: 'sources', label: 'Sources & Archives', icon: Bookmark }
               ].map(tab => {
                 const Icon = tab.icon;
@@ -518,7 +515,6 @@ export default function HomeScreen() {
               {activeTab === 'sources' && 'Source Repositories & Archives'}
               {activeTab === 'faceted_search' && 'Faceted Search & Multi-Field Filter'}
               {activeTab === 'kinship' && 'Kinship Path Finder & Lineage Steps'}
-              {activeTab === 'oral_history' && 'Oral History Vault & Elder Recordings'}
             </h2>
           </div>
 
@@ -1098,16 +1094,6 @@ export default function HomeScreen() {
           >
             {visitedTabs.has('kinship') && (
               <KinshipPathExplorer onSelectPerson={(pid) => setSelectedPersonId(pid)} />
-            )}
-          </div>
-
-          {/* Tab 11: Oral History Vault */}
-          <div
-            className={activeTab === 'oral_history' ? 'block' : 'hidden'}
-            style={{ contentVisibility: activeTab === 'oral_history' ? 'visible' : 'hidden' }}
-          >
-            {visitedTabs.has('oral_history') && (
-              <OralHistoryPlayer />
             )}
           </div>
 

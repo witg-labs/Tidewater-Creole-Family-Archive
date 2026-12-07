@@ -10,7 +10,6 @@
 - [Primary Records & Deeds](/records): Catalog of 357 primary documents with dual-pane high-resolution transcription viewer.
 - [Community Obituaries](/obituaries): Full-text searchable vault of 401 historical obituaries.
 - [Interconnection Matrix](/interconnections): Inter-marriage matrix modeling community relationships across generations.
-- [Oral Histories](/oral-histories): Audio recordings and transcripts with community elders.
 - [Sources & Citations](/sources): GPS evidence model citation repository (Chicago 17th ed., Evidence Explained).
 
 ## API Endpoints

@@ -890,7 +890,6 @@ def export_all():
         f'  <url><loc>{site_url}/records</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>',
         f'  <url><loc>{site_url}/obituaries</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>',
         f'  <url><loc>{site_url}/interconnections</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>',
-        f'  <url><loc>{site_url}/oral-histories</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>',
         f'  <url><loc>{site_url}/sources</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>',
     ]
     
