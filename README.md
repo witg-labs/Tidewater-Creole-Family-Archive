@@ -63,7 +63,6 @@ An archival digital preservation platform, genealogical proof engine, and cartog
 │       ├── components/
 │       │   ├── CitationModal.jsx           # Evidence Explained & Chicago citation dialog
 │       │   ├── HistoricalMigrationMap.jsx  # Interactive Delmarva migration & cemetery atlas
-│       │   ├── HomeScreen.jsx              # Main archive workspace & navigation
 │       │   ├── PersonProfileView.jsx       # Editorial individual dossier view
 │       │   ├── TranscribedDocumentView.jsx # Document reader with PDF export & citation
 │       │   └── ObituaryViewer.jsx          # Broadsheet obituary vault & audio reader
