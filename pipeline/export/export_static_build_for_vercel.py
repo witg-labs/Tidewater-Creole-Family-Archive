@@ -95,10 +95,12 @@ def export_all():
     total_obits = c.fetchone()[0]
     c.execute("SELECT COUNT(*) FROM pages")
     total_pages = c.fetchone()[0]
+    c.execute("SELECT COUNT(*) FROM media_assets")
+    total_media_assets = c.fetchone()[0]
 
     stats = {
         "pages": total_pages,
-        "media_assets": 1888,
+        "media_assets": total_media_assets,
         "persons": total_persons,
         "relationships": total_relationships,
         "photos": total_photos,
