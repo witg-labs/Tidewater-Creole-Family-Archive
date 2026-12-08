@@ -1,16 +1,46 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { ExternalLink, Database, FileText, Search, ShieldCheck, HeartHandshake, Bookmark } from 'lucide-react';
+import { fetchCachedJson } from '../utils/apiCache';
 
 export default function SourcesCatalog({ onOpenRecord }) {
   const [filterQuery, setFilterQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [archiveCounts, setArchiveCounts] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    Promise.all([
+      fetchCachedJson('/api/photos.json'),
+      fetchCachedJson('/api/obituaries.json'),
+      fetchCachedJson('/api/persons_summary.json'),
+    ])
+      .then(([photosData, obituariesData, personsData]) => {
+        if (!active) return;
+        const photosList = Array.isArray(photosData) ? photosData : photosData?.photos;
+        const obituariesList = Array.isArray(obituariesData) ? obituariesData : obituariesData?.obituaries;
+        const personsList = Array.isArray(personsData) ? personsData : personsData?.persons;
+        if (Array.isArray(photosList) && Array.isArray(obituariesList) && Array.isArray(personsList)) {
+          setArchiveCounts({
+            photos: photosList.length,
+            obituaries: obituariesList.length,
+            persons: personsList.length,
+          });
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const mainRepositories = [
     {
       name: 'Mitsawokett Delaware Native Archive',
       url: 'https://nativeamericansofdelawarestate.com/MainMenu.html',
       wayback: 'https://web.archive.org/web/20160403/https://nativeamericansofdelawarestate.com',
-      badge: '1,948 Photos • 364 Obituaries • 1,023 Persons',
+      badge: archiveCounts
+        ? `${archiveCounts.photos.toLocaleString()} Photos • ${archiveCounts.obituaries.toLocaleString()} Obituaries • ${archiveCounts.persons.toLocaleString()} Persons`
+        : null,
       color: 'border-emerald-500/40 bg-emerald-500/10 text-emerald-300',
       description: 'Primary repository for Nanticoke & Moor history in Kent & Sussex Counties, Delaware. Features all 28 Photographic Survey tabs, family Bibles, probate wills, and census records.'
     },
@@ -199,11 +229,13 @@ export default function SourcesCatalog({ onOpenRecord }) {
           {mainRepositories.map((repo, idx) => (
             <div key={idx} className="bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-amber-500/40 transition-all flex flex-col justify-between shadow-lg">
               <div>
-                <div className="flex justify-between items-start mb-2">
-                  <span className={`text-[11px] font-mono px-2.5 py-0.5 rounded border ${repo.color}`}>
-                    {repo.badge}
-                  </span>
-                </div>
+                {repo.badge && (
+                  <div className="flex justify-between items-start mb-2">
+                    <span className={`text-[11px] font-mono px-2.5 py-0.5 rounded border ${repo.color}`}>
+                      {repo.badge}
+                    </span>
+                  </div>
+                )}
                 <h4 className="text-base font-bold text-slate-100 mt-2">{repo.name}</h4>
                 <p className="text-xs text-slate-400 mt-2 leading-relaxed">{repo.description}</p>
               </div>

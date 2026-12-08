@@ -21,7 +21,7 @@ const NAV_ITEMS = [
 ];
 
 export default function AppLayout() {
-  const [stats, setStats] = useState({ pages: 357, media_assets: 241, persons: 3783, relationships: 1576 });
+  const [stats, setStats] = useState(null);
   const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isCitationOpen, setIsCitationOpen] = useState(false);
@@ -273,8 +273,8 @@ export default function AppLayout() {
 
             {/* Drawer Footer Metrics */}
             <div className="pt-4 border-t border-[#26221E] text-[11px] font-mono text-[#8C8275] space-y-1">
-              <div>Ancestors: <span className="text-[#F3EBE3]">{stats.persons.toLocaleString()}</span></div>
-              <div>Primary Records: <span className="text-[#F3EBE3]">{stats.pages}</span></div>
+              <div>Ancestors: <span className="text-[#F3EBE3]">{stats?.persons != null ? stats.persons.toLocaleString() : '—'}</span></div>
+              <div>Primary Records: <span className="text-[#F3EBE3]">{stats?.pages != null ? stats.pages.toLocaleString() : '—'}</span></div>
               <div>Genealogical Proof: <span className="text-emerald-400">Level 3 (GPS)</span></div>
             </div>
           </div>

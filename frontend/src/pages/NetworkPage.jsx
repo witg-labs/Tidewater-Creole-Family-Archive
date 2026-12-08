@@ -99,8 +99,9 @@ export default function NetworkPage() {
       { documented: 0, compiled: 0, asserted: 0 }
     );
     const edgesTotal = byClass.documented + byClass.compiled + byClass.asserted;
-    return { nodesTotal, edgesTotal, byClass, generatedAt: doc.generated_at };
-  }, [doc]);
+    const totalProfiles = personsSummary.length > 0 ? personsSummary.length : null;
+    return { nodesTotal, totalProfiles, edgesTotal, byClass, generatedAt: doc.generated_at };
+  }, [doc, personsSummary]);
 
   const overview = useMemo(() => {
     if (!doc || focalId) return null;
@@ -335,7 +336,12 @@ export default function NetworkPage() {
           {headerMetrics ? (
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-slate-300">
               <span>
-                <strong className="text-slate-100">{headerMetrics.nodesTotal.toLocaleString()}</strong> people in link graph
+                <strong className="text-slate-100">{headerMetrics.nodesTotal.toLocaleString()}</strong>
+                {headerMetrics.totalProfiles != null ? (
+                  <> of <strong className="text-slate-100">{headerMetrics.totalProfiles.toLocaleString()}</strong> profiles in the documented-links network</>
+                ) : (
+                  <> people in the documented-links network</>
+                )}
               </span>
               <span className="text-slate-600">·</span>
               <span>

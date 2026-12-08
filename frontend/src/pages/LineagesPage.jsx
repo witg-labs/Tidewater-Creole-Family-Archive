@@ -10,7 +10,8 @@ import { fetchCachedJson } from '../utils/apiCache';
 
 export default function LineagesPage() {
   const [surnames, setSurnames] = useState([]);
-  const [stats, setStats] = useState({ pages: 357, media_assets: 241, persons: 3783, relationships: 1576 });
+  const [stats, setStats] = useState(null);
+  const [cemeteryCount, setCemeteryCount] = useState(null);
   const [loading, setLoading] = useState(true);
   const [viewMode, setViewMode] = useState('grid');
   const [selectedLetter, setSelectedLetter] = useState('ALL');
@@ -22,22 +23,42 @@ export default function LineagesPage() {
   const navigate = useNavigate();
 
   useEffect(() => {
+    let active = true;
+
     fetchCachedJson('/api/stats.json')
       .then(data => {
-        if (data && data.persons) setStats(data);
+        if (active && data && typeof data === 'object' && data.persons != null) {
+          setStats(data);
+        }
+      })
+      .catch(console.error);
+
+    fetchCachedJson('/api/cemeteries.json')
+      .then(data => {
+        if (!active) return;
+        if (Array.isArray(data?.cemeteries)) {
+          setCemeteryCount(data.cemeteries.length);
+        } else if (typeof data?.total === 'number') {
+          setCemeteryCount(data.total);
+        }
       })
       .catch(console.error);
 
     fetchCachedJson('/api/surnames.json')
       .then(data => {
+        if (!active) return;
         const list = Array.isArray(data) ? data : data?.surnames || [];
         setSurnames(list);
         setLoading(false);
       })
       .catch(err => {
         console.error("Failed to load surnames:", err);
-        setLoading(false);
+        if (active) setLoading(false);
       });
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const alphabet = ['ALL', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
@@ -131,7 +152,7 @@ export default function LineagesPage() {
           <div className="bg-[#121110]/80 border border-[#26221E] rounded-xl p-3.5">
             <span className="text-[11px] font-mono text-[#8C8275] uppercase block">Cataloged Ancestors</span>
             <div className="text-xl sm:text-2xl font-serif-header font-bold text-[#F3EBE3] mt-0.5">
-              {stats.persons.toLocaleString()}
+              {stats?.persons != null ? stats.persons.toLocaleString() : '—'}
             </div>
             <span className="text-[10px] font-mono text-emerald-400">100% Hydrated</span>
           </div>
@@ -139,7 +160,7 @@ export default function LineagesPage() {
           <div className="bg-[#121110]/80 border border-[#26221E] rounded-xl p-3.5">
             <span className="text-[11px] font-mono text-[#8C8275] uppercase block">Primary Records</span>
             <div className="text-xl sm:text-2xl font-serif-header font-bold text-[#D4A373] mt-0.5">
-              {stats.pages}
+              {stats?.pages != null ? stats.pages.toLocaleString() : '—'}
             </div>
             <span className="text-[10px] font-mono text-[#8C8275]">Deeds, Bibles & Census</span>
           </div>
@@ -147,7 +168,9 @@ export default function LineagesPage() {
           <div className="bg-[#121110]/80 border border-[#26221E] rounded-xl p-3.5">
             <span className="text-[11px] font-mono text-[#8C8275] uppercase block">Preserved Portraits</span>
             <div className="text-xl sm:text-2xl font-serif-header font-bold text-purple-300 mt-0.5">
-              {stats.photos ? stats.photos.toLocaleString() : (stats.media_assets || 2839).toLocaleString()}
+              {(stats?.photos ?? stats?.media_assets) != null
+                ? (stats.photos ?? stats.media_assets).toLocaleString()
+                : '—'}
             </div>
             <span className="text-[10px] font-mono text-purple-400">Speck & Survey Photos</span>
           </div>
@@ -155,7 +178,7 @@ export default function LineagesPage() {
           <div className="bg-[#121110]/80 border border-[#26221E] rounded-xl p-3.5">
             <span className="text-[11px] font-mono text-[#8C8275] uppercase block">Verified Kinships</span>
             <div className="text-xl sm:text-2xl font-serif-header font-bold text-cyan-300 mt-0.5">
-              {stats.relationships.toLocaleString()}
+              {stats?.relationships != null ? stats.relationships.toLocaleString() : '—'}
             </div>
             <span className="text-[10px] font-mono text-cyan-400">Relationship Links</span>
           </div>
@@ -219,7 +242,7 @@ export default function LineagesPage() {
               2. Migration Atlas & Cemeteries
             </h3>
             <p className="text-xs text-[#A8A096] mt-1.5 leading-relaxed">
-              Interactive Delmarva cartography showing 6 settlement centers, 4 maritime/overland corridors, and 13 GPS-verified cemeteries.
+              Interactive Delmarva cartography showing 6 settlement centers, 4 maritime/overland corridors, and {cemeteryCount != null ? `${cemeteryCount.toLocaleString()} GPS-verified cemeteries` : 'GPS-verified cemeteries'}.
             </p>
           </div>
           <span className="inline-flex items-center gap-1 text-xs font-mono text-[#D4A373] font-semibold mt-4 group-hover:underline">
@@ -240,7 +263,7 @@ export default function LineagesPage() {
               3. Primary Document Vault
             </h3>
             <p className="text-xs text-[#A8A096] mt-1.5 leading-relaxed">
-              Access 357 transcribed historical records including family Bibles, probate wills, 1790–1930 census schedules, and PDF downloads.
+              Access {stats?.pages != null ? `${stats.pages.toLocaleString()} transcribed historical records` : 'transcribed historical records'} including family Bibles, probate wills, 1790–1930 census schedules, and PDF downloads.
             </p>
           </div>
           <span className="inline-flex items-center gap-1 text-xs font-mono text-[#D4A373] font-semibold mt-4 group-hover:underline">
