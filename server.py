@@ -17,12 +17,14 @@ import sqlite3
 import re
 import json
 from typing import Optional
-from fastapi import FastAPI, Query, HTTPException, Response, File, UploadFile, Form
+from fastapi import FastAPI, Query, HTTPException, Response, File, UploadFile, Form, Header
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 import base64
 import io
 import subprocess
+import shutil
+from datetime import datetime
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_DIR = os.path.join(SCRIPT_DIR, "preservation_output")
@@ -33,13 +35,25 @@ MITSAWOKETT_PHOTOS_DIR = ARCHIVE_MEDIA_DIR
 
 app = FastAPI(title="Genealogy Preservation API")
 
-# Enable CORS for blog integration
+# Local-only lockdown (2026-12-08): server.py is a local tool. It binds to
+# localhost (see __main__), CORS admits only local dev origins, and the one
+# destructive endpoint (POST /api/audit/resolve) requires this token, sent as
+# the X-Local-Token header. Set ARCHIVE_LOCAL_TOKEN in the shell that starts
+# server.py; while it is unset the resolve endpoint refuses every call.
+LOCAL_TOKEN = os.environ.get("ARCHIVE_LOCAL_TOKEN")
+
+# CORS: local development origins only (localhost lockdown, 2026-12-08)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",
+    ],
     allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type", "X-Local-Token"],
 )
 
 # Serve canonical media assets
@@ -936,8 +950,16 @@ def get_audit_summary():
 from fastapi import Body
 
 @app.post("/api/audit/resolve/{flag_id}")
-def resolve_audit_flag(flag_id: int, body: dict = Body(...)):
-    """Resolve an audit flag with a resolution action."""
+def resolve_audit_flag(flag_id: int, body: dict = Body(...), x_local_token: Optional[str] = Header(None)):
+    """Resolve an audit flag with a resolution action.
+
+    Destructive (merge can delete a person), so it requires the local token:
+    set ARCHIVE_LOCAL_TOKEN where server.py runs and send it as the
+    X-Local-Token header. A timestamped database backup is taken before any
+    merge executes.
+    """
+    if not LOCAL_TOKEN or x_local_token != LOCAL_TOKEN:
+        raise HTTPException(status_code=403, detail="This endpoint requires the local token: set ARCHIVE_LOCAL_TOKEN where server.py runs and send it as the X-Local-Token header.")
     conn = get_db()
     c = conn.cursor()
     resolution = body.get("resolution", "Manually resolved")
@@ -945,6 +967,8 @@ def resolve_audit_flag(flag_id: int, body: dict = Body(...)):
 
     # Handle merge action
     if action == "merge":
+        backup_path = f"{DB_PATH}.backup-resolve-{flag_id}-{datetime.now().strftime('%Y%m%d-%H%M%S')}"
+        shutil.copy2(DB_PATH, backup_path)
         c.execute("SELECT person_id, person_id_secondary FROM audit_flags WHERE flag_id = ?", (flag_id,))
         flag = c.fetchone()
         if flag and flag["person_id"] and flag["person_id_secondary"]:
@@ -1569,6 +1593,6 @@ def trigger_fixity_verification():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="127.0.0.1", port=8000)
 
 
