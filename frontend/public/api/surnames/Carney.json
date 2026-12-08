@@ -974,6 +974,19 @@
       "person_name": "Joseph Perry Carney"
     },
     {
+      "photo_id": 1459,
+      "category": "people",
+      "normalized_filename": "Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
+      "local_image_path": "assets/archive_media/people/Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
+      "title_or_caption": "Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
+      "subject_names": "Kalb Charles & Dora Carter & Jimmy & Michael King",
+      "approximate_year": "1964",
+      "document_type": "group_photo",
+      "transcription": null,
+      "person_id": null,
+      "person_name": "Charles Joseph Kalb"
+    },
+    {
       "photo_id": 281,
       "category": "people",
       "normalized_filename": "Carney_Regina.jpg",
@@ -985,6 +998,19 @@
       "transcription": null,
       "person_id": null,
       "person_name": "Regina Carney"
+    },
+    {
+      "photo_id": 241,
+      "category": "people",
+      "normalized_filename": "Carney_John_And_House_July_1933.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_John_And_House_July_1933.jpg",
+      "title_or_caption": "Carney_John_And_House_July_1933.jpg",
+      "subject_names": "John & House July Carney (1933)",
+      "approximate_year": "1933",
+      "document_type": "portrait_photo",
+      "transcription": null,
+      "person_id": 1018,
+      "person_name": "John Carney"
     },
     {
       "photo_id": 267,
@@ -1468,19 +1494,6 @@
       "person_name": "Charles Joseph Kalb"
     },
     {
-      "photo_id": 1459,
-      "category": "people",
-      "normalized_filename": "Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
-      "local_image_path": "assets/archive_media/people/Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
-      "title_or_caption": "Kalb_Charles_And_Dora_Carter_And_Jimmy_And_Michael_King.jpg",
-      "subject_names": "Kalb Charles & Dora Carter & Jimmy & Michael King",
-      "approximate_year": "1873",
-      "document_type": "group_photo",
-      "transcription": null,
-      "person_id": null,
-      "person_name": "Charles Joseph Kalb"
-    },
-    {
       "photo_id": 1461,
       "category": "people",
       "normalized_filename": "Kalb_Charles_And_Doris_Wedding_Day.jpg",
@@ -1518,19 +1531,6 @@
       "transcription": null,
       "person_id": null,
       "person_name": null
-    },
-    {
-      "photo_id": 241,
-      "category": "people",
-      "normalized_filename": "Carney_John_And_House_July_1933.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_John_And_House_July_1933.jpg",
-      "title_or_caption": "Carney_John_And_House_July_1933.jpg",
-      "subject_names": "John & House July Carney (1933)",
-      "approximate_year": "1861",
-      "document_type": "portrait_photo",
-      "transcription": null,
-      "person_id": 1018,
-      "person_name": "John Carney"
     },
     {
       "photo_id": 243,

@@ -129,6 +129,19 @@
       "person_name": "Harry Sherk Durham"
     },
     {
+      "photo_id": 1719,
+      "category": "documents",
+      "normalized_filename": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "subject_names": "GA & Lulu Marriage Lic Mosley",
+      "approximate_year": "1907",
+      "document_type": "marriage_license",
+      "transcription": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) \u2014 Residence, Kent \u2014 / Issued to Lulu Durham \u2014 Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
+      "person_id": 6686,
+      "person_name": "Lulu Durham Mosley"
+    },
+    {
       "photo_id": 2813,
       "category": "documents",
       "normalized_filename": "Durham_Benjamin_R_WWI_Draftreg.jpg",
@@ -179,19 +192,6 @@
       "transcription": "September Term AD 1864. Jeremiah Concealler's Land [illegible].\nFrom the foregoing statement of facts it appears that if the before described farm or tract of land were divided into 27 parts, that Joel Durham the Petitioner, Isaac Durham, Elisha Durham, John Durham, Elizabeth Durham wife of Bayman Williams, Mary Durham wife of George Clark, David Durham, Hester Durham now the wife of David Driggers would each be entitled to one of those parts in fee simple, and the said Isaiah Durham, Elijah Durham, Mary Durham and Catharine Durham children of Elijah Durham deceased are together entitled to one of those parts in coparcenary. And that Jeremiah Concealler and Elijah Concealler children of Elijah Concealler are together entitled to nine of those parts in coparcenary, and that the said Hannah daughter of the said Jeremiah Concealler now the wife of Perry Cork is entitled to nine of those parts. That said lands remain undivided. That your petitioner is desirous that partition be made of the same and prays the Court to appoint five judicious freeholders of Kent County, to go to said land and make partition thereof agreeably to the acts of the General Assembly in such case made and provided and he will ever pray &c.\nSeptember Term 1864. (Signed) Joel X Durham [his mark]. Attest: C. H. B. Day [illegible].\nAnd now here at this 4th day of October 1864 the Court having read and considered the foregoing Petition grants the prayer thereof and orders a divide, and decrees that partition be made of the land therein mentioned and described and appoints John Jefferson, Jos. [illegible], Geo. Boyer, John R. Denney and John Moore the freeholders to make partition thereof. Attest: [illegible] Wm. A. [illegible], Clerk. Order issued in due form of law see page 147 (Endorsed).",
       "person_id": 2231,
       "person_name": "Joel Durham"
-    },
-    {
-      "photo_id": 1719,
-      "category": "documents",
-      "normalized_filename": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "subject_names": "GA & Lulu Marriage Lic Mosley",
-      "approximate_year": "1861",
-      "document_type": "marriage_license",
-      "transcription": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) \u2014 Residence, Kent \u2014 / Issued to Lulu Durham \u2014 Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
-      "person_id": 6686,
-      "person_name": "Lulu Durham Mosley"
     },
     {
       "photo_id": 2810,
@@ -2131,6 +2131,19 @@
       "person_name": "John W. Durham"
     },
     {
+      "photo_id": 1679,
+      "category": "people",
+      "normalized_filename": "Mosley_Annie_Dean_Clan.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_Annie_Dean_Clan.jpg",
+      "title_or_caption": "Mosley_Annie_Dean_Clan.jpg",
+      "subject_names": "Annie Dean Clan Mosley",
+      "approximate_year": "1906",
+      "document_type": "group_photo",
+      "transcription": null,
+      "person_id": null,
+      "person_name": "Annie Mosley"
+    },
+    {
       "photo_id": 856,
       "category": "people",
       "normalized_filename": "Durham_Lishia_Kelly_2.jpg",
@@ -2623,19 +2636,6 @@
       "transcription": null,
       "person_id": 5040,
       "person_name": "Lulu Durham"
-    },
-    {
-      "photo_id": 1679,
-      "category": "people",
-      "normalized_filename": "Mosley_Annie_Dean_Clan.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_Annie_Dean_Clan.jpg",
-      "title_or_caption": "Mosley_Annie_Dean_Clan.jpg",
-      "subject_names": "Annie Dean Clan Mosley",
-      "approximate_year": "1861",
-      "document_type": "group_photo",
-      "transcription": null,
-      "person_id": null,
-      "person_name": "Annie Mosley"
     },
     {
       "photo_id": 1721,

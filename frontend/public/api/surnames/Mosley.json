@@ -76,6 +76,19 @@
       "person_name": null
     },
     {
+      "photo_id": 1719,
+      "category": "documents",
+      "normalized_filename": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "subject_names": "GA & Lulu Marriage Lic Mosley",
+      "approximate_year": "1907",
+      "document_type": "marriage_license",
+      "transcription": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) \u2014 Residence, Kent \u2014 / Issued to Lulu Durham \u2014 Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
+      "person_id": 6686,
+      "person_name": "Lulu Durham Mosley"
+    },
+    {
       "photo_id": 2992,
       "category": "documents",
       "normalized_filename": "Mosley_Hansley_MC_MarriageCertificate_1864.jpg",
@@ -87,19 +100,6 @@
       "transcription": "MARRIAGE RECORDS VOL. 36 P. 300 / Photostat of Private book of T. G. Lewis / Originals in possession of Mrs. Mary [illegible], Frederica, Del. / 1861 September 19th James A. Thomas to Eliza A. Fowler [witnesses partly illegible: \"Annie G. Lewis\"] / December 26 Charles Ed. Thomas to Mary Ann Gray / 1862 February 27 James Harris to Rachel Young / 1862 June 11th Thomas Black Jr. to Mary Driblett [surname uncertain] / March [?] Alexander Benson to Lavina Lewis / December 24 [entry partly illegible] / 1863 Jan. the 8th Benjamin McSmith [surname uncertain] to Nicey Emeline Murphy / March 16 Elijah Cook (Col.) to Annie Leff / June the 10th 1863 Washington Spayd[?] to Deborah Darling / Alexander Lewis to Matilda Gibbs / October the 19th Robert G. Weeks to Sallie Lank / 1864 March 1st James B. Ross to Lauretta Porter / **June 25 Morris Mosley to Caroline Hansley** [highlighted entry] / August the 25th George Bowman to Mary Jane Boyer / September the 27th Andrew Tilman to Ellen Gray / October 27 Sarah Beckam [?] to Leah Ann Thompson [entry partly illegible]",
       "person_id": null,
       "person_name": null
-    },
-    {
-      "photo_id": 1719,
-      "category": "documents",
-      "normalized_filename": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "subject_names": "GA & Lulu Marriage Lic Mosley",
-      "approximate_year": "1861",
-      "document_type": "marriage_license",
-      "transcription": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) \u2014 Residence, Kent \u2014 / Issued to Lulu Durham \u2014 Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
-      "person_id": 6686,
-      "person_name": "Lulu Durham Mosley"
     },
     {
       "photo_id": 3339,
@@ -1688,6 +1688,19 @@
       "person_name": "Albert Mosley"
     },
     {
+      "photo_id": 1679,
+      "category": "people",
+      "normalized_filename": "Mosley_Annie_Dean_Clan.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_Annie_Dean_Clan.jpg",
+      "title_or_caption": "Mosley_Annie_Dean_Clan.jpg",
+      "subject_names": "Annie Dean Clan Mosley",
+      "approximate_year": "1906",
+      "document_type": "group_photo",
+      "transcription": null,
+      "person_id": null,
+      "person_name": "Annie Mosley"
+    },
+    {
       "photo_id": 529,
       "category": "people",
       "normalized_filename": "Cooper_Anna_M_Mosley_Coker.jpg",
@@ -1878,19 +1891,6 @@
       "subject_names": "Annie Dean 5 Mosley",
       "approximate_year": "1861",
       "document_type": "portrait_photo",
-      "transcription": null,
-      "person_id": null,
-      "person_name": "Annie Mosley"
-    },
-    {
-      "photo_id": 1679,
-      "category": "people",
-      "normalized_filename": "Mosley_Annie_Dean_Clan.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_Annie_Dean_Clan.jpg",
-      "title_or_caption": "Mosley_Annie_Dean_Clan.jpg",
-      "subject_names": "Annie Dean Clan Mosley",
-      "approximate_year": "1861",
-      "document_type": "group_photo",
       "transcription": null,
       "person_id": null,
       "person_name": "Annie Mosley"

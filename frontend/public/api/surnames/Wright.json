@@ -12,19 +12,6 @@
   "variants": "Wright",
   "photos": [
     {
-      "photo_id": 3166,
-      "category": "documents",
-      "normalized_filename": "Wright_Franklin_1880_Census.jpg",
-      "local_image_path": "assets/archive_media/documents/Wright_Franklin_1880_Census.jpg",
-      "title_or_caption": "Wright_Franklin_1880_Census.jpg",
-      "subject_names": "Franklin 1880 Census Wright",
-      "approximate_year": "2008",
-      "document_type": "census_sheet",
-      "transcription": "Frank Wright, B, M, 36, Farm Laborer.\nHannah Wright, B, F, 31, Wife, Keeping house.\nCasper Wright, B, M, 13, Son.\nMary Wright, B, F, 11, Daughter.\nFrank Wright, B, M, 9, Son.\nAlbert Wright, B, M, 8, Son.\nAustie Wright [name as written], B, M, 6, Son.\nWillie Wright, B, M, 2, Son.\nHattie Wright, B, F, 9/12 (born Mar.), Daughter.",
-      "person_id": 1898,
-      "person_name": "Franklin Wright"
-    },
-    {
       "photo_id": 3167,
       "category": "documents",
       "normalized_filename": "Wright_Arcurious_Obit_1939_Obituary.jpg",
@@ -127,6 +114,19 @@
       "transcription": "Warren T. Wright, Head (owns home; radio), M, In, 60, married (age at first marriage 22), b. Delaware.\nBertha D. Wright, Wife-H, F, In, 55, married (age at first marriage 19), b. Delaware.\nRobert L. Wright, Son, M, In, 17, single, b. Delaware.",
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 3166,
+      "category": "documents",
+      "normalized_filename": "Wright_Franklin_1880_Census.jpg",
+      "local_image_path": "assets/archive_media/documents/Wright_Franklin_1880_Census.jpg",
+      "title_or_caption": "Wright_Franklin_1880_Census.jpg",
+      "subject_names": "Franklin 1880 Census Wright",
+      "approximate_year": "1880",
+      "document_type": "census_sheet",
+      "transcription": "Frank Wright, B, M, 36, Farm Laborer.\nHannah Wright, B, F, 31, Wife, Keeping house.\nCasper Wright, B, M, 13, Son.\nMary Wright, B, F, 11, Daughter.\nFrank Wright, B, M, 9, Son.\nAlbert Wright, B, M, 8, Son.\nAustie Wright [name as written], B, M, 6, Son.\nWillie Wright, B, M, 2, Son.\nHattie Wright, B, F, 9/12 (born Mar.), Daughter.",
+      "person_id": 1898,
+      "person_name": "Franklin Wright"
     },
     {
       "photo_id": 2651,
