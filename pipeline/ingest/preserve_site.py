@@ -22,6 +22,11 @@ from typing import Dict, List, Tuple, Optional
 import requests
 from bs4 import BeautifulSoup, Comment
 
+try:
+    from pipeline.ingest.html_sanitizer import sanitize_html
+except ImportError:
+    from html_sanitizer import sanitize_html
+
 # --- Configuration & Constants ---
 ROOT_DOMAIN = "http://www.lynncjackson.com/family/"
 CDX_API_URL = "http://web.archive.org/cdx/search/cdx?url=lynncjackson.com/family/*&output=json"
@@ -206,7 +211,7 @@ class GenealogyPreservationPipeline:
         return {
             "filename": rel_path,
             "title": title,
-            "clean_html": str(soup),
+            "clean_html": sanitize_html(str(soup)),
             "text_content": text_content,
             "wayback_url": wayback_url,
             "timestamp": timestamp,
@@ -282,13 +287,15 @@ class GenealogyPreservationPipeline:
         conn = sqlite3.connect(self.db_path)
         cursor = conn.cursor()
 
+        sanitized_html = sanitize_html(page_data.get("clean_html"))
+
         cursor.execute("""
             INSERT OR REPLACE INTO pages (filename, title, clean_html, text_content, wayback_url, timestamp)
             VALUES (?, ?, ?, ?, ?, ?)
         """, (
             page_data["filename"],
             page_data["title"],
-            page_data["clean_html"],
+            sanitized_html,
             page_data["text_content"],
             page_data["wayback_url"],
             page_data["timestamp"]
