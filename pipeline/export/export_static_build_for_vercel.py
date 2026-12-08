@@ -104,14 +104,7 @@ def export_all():
         "persons": total_persons,
         "relationships": total_relationships,
         "photos": total_photos,
-        "obituaries": total_obits,
-        "sources": {
-            "davis_family_gedcom": {"name": "Davis Family Tree GEDCOM", "domain": "Desktop/Davis Family Tree.ged", "persons": 2697},
-            "lynncjackson": {"name": "Lynn C. Jackson Research Archive", "domain": "Preserved Digital Archive", "persons": 502},
-            "moors_delaware": {"name": "The Moors of Delaware Database", "domain": "moors-delaware.com", "persons": 84},
-            "mitsawokett": {"name": "Mitsawokett Preservation Collection", "domain": "Delaware Native American Preservation Archive", "persons": 5977, "photos": 1971, "obituaries": 156},
-            "smithsonian_nmai_speck": {"name": "Smithsonian NMAI Frank G. Speck Collection (Series 8)", "domain": "americanindian.si.edu", "persons": 10}
-        }
+        "obituaries": total_obits
     }
     with open(os.path.join(API_DIR, 'stats.json'), 'w') as f:
         json.dump(stats, f, indent=2)
