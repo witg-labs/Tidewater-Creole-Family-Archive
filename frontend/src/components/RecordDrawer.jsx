@@ -1,9 +1,17 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
+import DOMPurify from 'dompurify';
 import { X, ExternalLink, Image as ImageIcon, FileText, ShieldCheck } from 'lucide-react';
 
 export default function RecordDrawer({ record, onClose }) {
   const [lightboxMedia, setLightboxMedia] = useState(null);
   const [isFullScreen, setIsFullScreen] = useState(false);
+
+  const sanitizedCleanHtml = useMemo(() => {
+    if (!record?.clean_html) return '';
+    return DOMPurify.sanitize(record.clean_html, {
+      ADD_ATTR: ['target'],
+    });
+  }, [record?.clean_html]);
 
   if (!record) return null;
 
@@ -101,7 +109,7 @@ export default function RecordDrawer({ record, onClose }) {
             </h3>
             <div 
               className="bg-[#121110] text-[#E5E1DB] p-6 rounded-xl border border-[#332D27] shadow-xl text-sm leading-relaxed overflow-x-auto selection:bg-[#C68B59] selection:text-[#121110]"
-              dangerouslySetInnerHTML={{ __html: record.clean_html }}
+              dangerouslySetInnerHTML={{ __html: sanitizedCleanHtml }}
             />
           </div>
         </div>
