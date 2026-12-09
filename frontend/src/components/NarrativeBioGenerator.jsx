@@ -1,22 +1,40 @@
 import React, { useState } from 'react';
 import { BookOpen, Copy, Check, Quote, ShieldCheck, Share2, ExternalLink } from 'lucide-react';
 
-export default function NarrativeBioGenerator({ person, onSelectPerson }) {
+export default function NarrativeBioGenerator({ person, relationships, onSelectPerson }) {
   const [copiedFormat, setCopiedFormat] = useState(null);
 
   if (!person) return null;
+
+  const relList = Array.isArray(relationships)
+    ? relationships
+    : (Array.isArray(person.relationships) ? person.relationships : []);
+
+  const parentNames = relList.length > 0
+    ? relList
+        .filter(r => r.role === 'parent' || r.relationship_type === 'parent' || r.relationship_type === 'child_of')
+        .map(r => r.rel_name || r.name)
+        .filter(Boolean)
+    : (person.parents || []).map(p => p.name).filter(Boolean);
+
+  const spouseNames = relList.length > 0
+    ? relList
+        .filter(r => r.role === 'spouse' || r.relationship_type === 'spouse' || r.relationship_type === 'spouse_of')
+        .map(r => r.rel_name || r.name)
+        .filter(Boolean)
+    : (person.spouses || []).map(s => s.name).filter(Boolean);
 
   // Build prose paragraph chunks from structured facts
   const birthPart = person.birth_date || person.birth_place
     ? `${person.name} was born ${person.birth_date ? `on ${person.birth_date}` : ''} ${person.birth_place ? `in ${person.birth_place}` : ''}.`
     : `${person.name} was a member of the Delmarva regional family lines.`;
 
-  const parentsPart = person.parents && person.parents.length > 0
-    ? ` Child of ${person.parents.map(p => p.name).join(' and ')}.`
+  const parentsPart = parentNames.length > 0
+    ? ` Child of ${parentNames.join(' and ')}.`
     : '';
 
-  const marriagePart = person.spouses && person.spouses.length > 0
-    ? ` Married ${person.spouses.map(s => s.name).join(', ')}.`
+  const marriagePart = spouseNames.length > 0
+    ? ` Married ${spouseNames.join(', ')}.`
     : '';
 
   const deathPart = person.death_date || person.death_place
@@ -26,9 +44,9 @@ export default function NarrativeBioGenerator({ person, onSelectPerson }) {
   const bioProse = `${birthPart}${parentsPart}${marriagePart}${deathPart}`;
 
   // Formatted citations
-  const chicagoCitation = `Delmarva Genealogy Preservation Archive, s.v. "${person.name}," accessed ${new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}, https://genealogy.writteninthegenome.blog/person/${person.id}.`;
+  const chicagoCitation = `Tidewater Creole Family Archive, s.v. "${person.name}," accessed ${new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}, https://familyarchive.writteninthegenome.blog/ancestors/${person.person_id}.`;
   
-  const ngsqCitation = `Delmarva & Nanticoke Archive, "${person.name}" profile ID ${person.id}, Written In The Genome Collection, 2026.`;
+  const ngsqCitation = `Tidewater Creole Family Archive, "${person.name}" profile ID ${person.person_id}, Written In The Genome Collection, 2026.`;
 
   const copyCitation = (text, formatKey) => {
     navigator.clipboard.writeText(text);

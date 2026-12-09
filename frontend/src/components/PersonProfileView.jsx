@@ -713,7 +713,11 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
             {/* 4. Life Story Section */}
             {hasStory && (
               <section id="profile-story" className="scroll-mt-20">
-                <NarrativeBioGenerator person={profile.person} onSelectPerson={onSelectPerson} />
+                <NarrativeBioGenerator
+                  person={profile.person}
+                  relationships={profile.relationships}
+                  onSelectPerson={onSelectPerson}
+                />
               </section>
             )}
 

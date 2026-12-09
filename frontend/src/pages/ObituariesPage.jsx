@@ -1,11 +1,29 @@
-import React, { lazy, Suspense } from 'react';
+import React, { lazy, Suspense, useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { HeartHandshake, Volume2, ShieldCheck } from 'lucide-react';
+import { fetchCachedJson } from '../utils/apiCache';
 
 const ObituaryViewer = lazy(() => import('../components/ObituaryViewer'));
 
 export default function ObituariesPage() {
   const navigate = useNavigate();
+  const [obituaryCount, setObituaryCount] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    fetchCachedJson('/api/obituaries.json')
+      .then(data => {
+        if (!active) return;
+        const list = Array.isArray(data) ? data : data?.obituaries;
+        if (Array.isArray(list)) {
+          setObituaryCount(list.length);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   return (
     <div className="space-y-6 animate-fade-in">
@@ -14,7 +32,11 @@ export default function ObituariesPage() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/15 border border-purple-500/30 text-xs font-mono text-purple-300 mb-2">
             <HeartHandshake className="w-3.5 h-3.5" />
-            <span>364 Preserved Historical Memorials</span>
+            <span>
+              {obituaryCount != null
+                ? `${obituaryCount.toLocaleString()} Preserved Historical Memorials`
+                : 'Preserved Historical Memorials'}
+            </span>
           </div>
           <h2 className="font-serif-header text-2xl sm:text-3xl font-bold text-[#F3EBE3]">
             Historical Obituary & Memorial Broadsheet Vault

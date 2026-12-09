@@ -1,10 +1,28 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Users, Search, Sparkles } from 'lucide-react';
 import FacetedSearchPanel from '../components/FacetedSearchPanel';
+import { fetchCachedJson } from '../utils/apiCache';
 
 export default function AncestorsPage() {
   const navigate = useNavigate();
+  const [personCount, setPersonCount] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    fetchCachedJson('/api/persons_summary.json')
+      .then(data => {
+        if (!active) return;
+        if (Array.isArray(data)) {
+          setPersonCount(data.length);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
   return (
     <div className="space-y-6 animate-fade-in">
       {/* Page Header */}
@@ -12,7 +30,11 @@ export default function AncestorsPage() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C68B59]/15 border border-[#C68B59]/30 text-xs font-mono text-[#D4A373] mb-2">
             <Users className="w-3.5 h-3.5 text-[#C68B59]" />
-            <span>3,783 Documented Ancestors</span>
+            <span>
+              {personCount != null
+                ? `${personCount.toLocaleString()} Documented Ancestors`
+                : 'Documented Ancestors'}
+            </span>
           </div>
           <h1 className="font-serif-header text-2xl sm:text-3xl font-bold text-[#F3EBE3]">
             Ancestor Directory & Faceted Explorer

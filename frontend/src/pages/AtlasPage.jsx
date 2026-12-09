@@ -1,11 +1,30 @@
-import React, { lazy, Suspense } from 'react';
+import React, { lazy, Suspense, useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { MapPin, Compass, ShieldCheck } from 'lucide-react';
+import { fetchCachedJson } from '../utils/apiCache';
 
 const HistoricalMigrationMap = lazy(() => import('../components/HistoricalMigrationMap'));
 
 export default function AtlasPage() {
   const navigate = useNavigate();
+  const [cemeteryCount, setCemeteryCount] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    fetchCachedJson('/api/cemeteries.json')
+      .then(data => {
+        if (!active) return;
+        if (Array.isArray(data?.cemeteries)) {
+          setCemeteryCount(data.cemeteries.length);
+        } else if (typeof data?.total === 'number') {
+          setCemeteryCount(data.total);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   return (
     <div className="space-y-6 animate-fade-in">
@@ -21,7 +40,7 @@ export default function AtlasPage() {
           </h2>
           <p className="text-xs sm:text-sm text-[#A8A096] mt-1 max-w-3xl leading-relaxed">
             Trace the 6 sovereign settlement hubs (Millsboro, Cheswold, Gouldtown, Woodstown, Caroline, Woodland), 
-            the 4 historic waterways/overland migration routes, and 13 GPS-verified burial grounds with tombstone records.
+            the 4 historic waterways/overland migration routes, and {cemeteryCount != null ? `${cemeteryCount.toLocaleString()} GPS-verified burial grounds` : 'GPS-verified burial grounds'} with tombstone records.
           </p>
         </div>
       </div>
