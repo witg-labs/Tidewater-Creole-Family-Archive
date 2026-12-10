@@ -1,0 +1,25 @@
+{
+  "root_person_id": 0,
+  "lines": [
+    {
+      "line_name": "Anderson",
+      "seed_ancestor_ids": [0]
+    },
+    {
+      "line_name": "Williams-Brown",
+      "seed_ancestor_ids": [0]
+    },
+    {
+      "line_name": "Davis",
+      "seed_ancestor_ids": [0]
+    },
+    {
+      "line_name": "Thompson",
+      "seed_ancestor_ids": [0]
+    },
+    {
+      "line_name": "Hammond",
+      "seed_ancestor_ids": [0]
+    }
+  ]
+}
