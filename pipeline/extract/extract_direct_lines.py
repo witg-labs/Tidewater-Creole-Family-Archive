@@ -316,16 +316,17 @@ def _load_relationship_graph(
 
 
 def _collect_upward(
-    start_id: int,
+    starts: int | set[int],
     parents_of: dict[int, list[tuple[int, dict[str, Any]]]],
     valid_person_ids: set[int],
     evidenced_only: bool = False,
 ) -> tuple[set[int], bool]:
-    """Return (strict_ancestors, root_recurs_in_cycle) starting upward from start_id."""
+    """Return (strict_ancestors, start_node_in_cycle) starting upward from starts."""
+    start_set = {starts} if isinstance(starts, int) else set(starts)
     strict_ancestors: set[int] = set()
-    root_in_cycle = False
-    visited: set[int] = {start_id}
-    queue: deque[int] = deque([start_id])
+    start_in_cycle = False
+    visited: set[int] = set(start_set)
+    queue: deque[int] = deque(sorted(start_set))
 
     while queue:
         curr = queue.popleft()
@@ -334,14 +335,14 @@ def _collect_upward(
                 continue
             if parent_id not in valid_person_ids:
                 continue
-            if parent_id == start_id:
-                root_in_cycle = True
+            if parent_id in start_set:
+                start_in_cycle = True
             strict_ancestors.add(parent_id)
             if parent_id not in visited:
                 visited.add(parent_id)
                 queue.append(parent_id)
 
-    return strict_ancestors, root_in_cycle
+    return strict_ancestors, start_in_cycle
 
 
 def _collect_downward(
@@ -589,7 +590,7 @@ def _compute_double_descent(
 
 
 def _compute_held_persons(
-    root_id: int,
+    ev_starts: set[int],
     included_ids: set[int],
     proven_ids: set[int],
     parents_of: dict[int, list[tuple[int, dict[str, Any]]]],
@@ -598,18 +599,23 @@ def _compute_held_persons(
     person_names: dict[int, str],
 ) -> list[dict[str, Any]]:
     """
-    Find every included person whose ONLY valid connecting path from root runs through
-    at least one unevidenced link, and identify the unevidenced link(s) on the minimal path.
+    Find every included person whose ONLY valid connecting path from a starting
+    point (root or disconnected seed) runs through at least one unevidenced link,
+    and identify the unevidenced link(s) on the minimal path.
     """
     held_ids = sorted(included_ids - proven_ids)
     if not held_ids:
         return []
 
     # 0-1 BFS over state = (person_id, phase) where phase: 0=up, 1=down, 2=spouse.
-    start_state = (root_id, 0)
-    dist: dict[tuple[int, int], int] = {start_state: 0}
-    unev_chain: dict[tuple[int, int], list[dict[str, Any]]] = {start_state: []}
-    dq: deque[tuple[int, int]] = deque([start_state])
+    dist: dict[tuple[int, int], int] = {}
+    unev_chain: dict[tuple[int, int], list[dict[str, Any]]] = {}
+    dq: deque[tuple[int, int]] = deque()
+    for start_id in sorted(ev_starts):
+        start_state = (start_id, 0)
+        dist[start_state] = 0
+        unev_chain[start_state] = []
+        dq.append(start_state)
 
     while dq:
         node, phase = dq.popleft()
@@ -696,23 +702,38 @@ def find_left_behind_persons(
     source_db_path: Path, seeds_path: Path, output_db_path: Path
 ) -> list[dict[str, Any]]:
     """
-    Independently verify Rules 2-5 completeness using SQLite recursive CTEs.
+    Independently verify completeness using SQLite recursive CTEs.
 
-    Returns a sorted list of source persons who qualify under Rules 2-5
-    but are absent from the output database's `persons` table.
+    The starting set is root_person_id union every seed_ancestor_id from every
+    line in the seed file. Returns a sorted list of source persons who qualify
+    (upward ancestor closure from starting set, downward descendant closure from
+    that ancestor universe, plus spouses of the qualified core) but are absent
+    from the output database's `persons` table.
     """
     seed_data = json.loads(seeds_path.read_text(encoding="utf-8"))
-    root_id = seed_data["root_person_id"]
+    starting_ids = sorted(
+        {
+            seed_data["root_person_id"],
+            *(
+                sid
+                for line in seed_data.get("lines", [])
+                for sid in line.get("seed_ancestor_ids", [])
+            ),
+        }
+    )
+    if not starting_ids:
+        return []
+    placeholders = ", ".join("?" for _ in starting_ids)
 
     src_conn = open_readonly_sqlite(source_db_path)
     out_conn = open_readonly_sqlite(output_db_path)
     try:
         src_cur = src_conn.cursor()
         src_cur.execute(
-            """
+            f"""
             WITH RECURSIVE
             ancestors(pid) AS (
-                SELECT ?
+                SELECT person_id FROM persons WHERE person_id IN ({placeholders})
                 UNION
                 SELECT CASE
                     WHEN r.relationship_type = 'child_of' THEN r.person_b_id
@@ -759,7 +780,7 @@ def find_left_behind_persons(
             JOIN qualified q ON p.person_id = q.pid
             ORDER BY p.person_id ASC
             """,
-            (root_id,),
+            tuple(starting_ids),
         )
         qualified_rows = src_cur.fetchall()
 
@@ -851,10 +872,17 @@ def run_extraction(
         spouses_of = graph["spouses_of"]
 
         root_id = seeds["root_person_id"]
+        root_strict_ancestors, _ = _collect_upward(root_id, parents_of, valid_person_ids)
+        root_ancestor_universe = {root_id} | root_strict_ancestors
 
-        # Rule 2 & 3: Direct ancestors and all descendants
-        strict_ancestors, root_in_cycle = _collect_upward(root_id, parents_of, valid_person_ids)
-        ancestor_universe = {root_id} | strict_ancestors
+        all_seed_ids = {
+            sid for line in seeds["lines"] for sid in line["seed_ancestor_ids"]
+        }
+        starting_set = {root_id} | all_seed_ids
+
+        # Rule 2 & 3: Direct ancestors and all descendants from starting_set
+        strict_ancestors, _ = _collect_upward(starting_set, parents_of, valid_person_ids)
+        ancestor_universe = starting_set | strict_ancestors
         descendants_strict = _collect_downward(ancestor_universe, children_of, valid_person_ids)
         core_included = ancestor_universe | descendants_strict
 
@@ -863,14 +891,90 @@ def run_extraction(
         included_ids = core_included | spouse_included
         excluded_ids = sorted(valid_person_ids - included_ids)
 
+        # Seed line reconciliation & per-person line attribution
+        disconnected_line_seeds: list[dict[str, Any]] = []
+        disconnected_seed_ids: set[int] = set()
+        person_lines_sets: dict[int, set[str]] = {pid: set() for pid in included_ids}
+        line_metadata: list[dict[str, Any]] = []
+
+        for line in seeds["lines"]:
+            line_name = line["line_name"]
+            seed_ids = list(line["seed_ancestor_ids"])
+            reachable_seeds = [sid for sid in seed_ids if sid in root_ancestor_universe]
+            disconnected_seeds = [
+                sid for sid in seed_ids if sid not in root_ancestor_universe
+            ]
+            for sid in disconnected_seeds:
+                disconnected_seed_ids.add(sid)
+                disconnected_line_seeds.append(
+                    {
+                        "line_name": line_name,
+                        "person_id": sid,
+                        "person_name": person_names.get(sid, ""),
+                    }
+                )
+
+            line_starts = set(seed_ids)
+            line_strict_anc, _ = _collect_upward(line_starts, parents_of, valid_person_ids)
+            line_ancestors = line_starts | line_strict_anc
+            line_desc = _collect_downward(line_ancestors, children_of, valid_person_ids)
+            line_core = line_ancestors | line_desc
+            line_spouses = _collect_spouses(line_core, spouses_of, valid_person_ids)
+            line_included = line_core | line_spouses
+
+            for pid in line_included:
+                if pid in person_lines_sets:
+                    person_lines_sets[pid].add(line_name)
+
+            if not disconnected_seeds:
+                status = "connected"
+            elif reachable_seeds:
+                status = "partial"
+            else:
+                status = "disconnected"
+
+            line_metadata.append(
+                {
+                    "disconnected_seed_ids": disconnected_seeds,
+                    "line_name": line_name,
+                    "reachable_seed_ids": reachable_seeds,
+                    "seed_ancestor_ids": seed_ids,
+                    "status": status,
+                }
+            )
+
+        person_lines: dict[str, list[str]] = {
+            str(pid): sorted(person_lines_sets[pid]) for pid in sorted(included_ids)
+        }
+        lines_report: list[dict[str, Any]] = []
+        for meta in line_metadata:
+            line_name = meta["line_name"]
+            attributed_ids = [
+                pid for pid in sorted(included_ids) if line_name in person_lines_sets[pid]
+            ]
+            lines_report.append(
+                {
+                    "disconnected_seed_ids": meta["disconnected_seed_ids"],
+                    "included_count": len(attributed_ids),
+                    "included_person_ids": attributed_ids,
+                    "line_name": line_name,
+                    "reachable_seed_ids": meta["reachable_seed_ids"],
+                    "seed_ancestor_ids": meta["seed_ancestor_ids"],
+                    "status": meta["status"],
+                }
+            )
+
         # Rule 7: Classification
+        direct_ancestors = (strict_ancestors | all_seed_ids) - (
+            set() if root_id in strict_ancestors else {root_id}
+        )
         by_classification: Counter[str] = Counter({cls: 0 for cls in CLASSIFICATION_PRIORITY})
         person_classifications: dict[str, dict[str, Any]] = {}
         for pid in sorted(included_ids):
             applied: list[str] = []
             if pid == root_id:
                 applied.append("root")
-            if pid in strict_ancestors and (pid != root_id or root_in_cycle):
+            if pid in direct_ancestors:
                 applied.append("direct_ancestor")
             if pid in descendants_strict:
                 applied.append("descendant")
@@ -878,46 +982,11 @@ def run_extraction(
                 applied.append("spouse")
             primary = next(cls for cls in CLASSIFICATION_PRIORITY if cls in applied)
             by_classification[primary] += 1
-            person_classifications[str(pid)] = {"all": applied, "primary": primary}
-
-        # Seed line reconciliation
-        lines_report: list[dict[str, Any]] = []
-        disconnected_line_seeds: list[dict[str, Any]] = []
-        for line in seeds["lines"]:
-            reachable_seeds = [sid for sid in line["seed_ancestor_ids"] if sid in ancestor_universe]
-            disconnected_seeds = [
-                sid for sid in line["seed_ancestor_ids"] if sid not in ancestor_universe
-            ]
-            for sid in disconnected_seeds:
-                disconnected_line_seeds.append(
-                    {
-                        "line_name": line["line_name"],
-                        "person_id": sid,
-                        "person_name": person_names.get(sid, ""),
-                    }
-                )
-            line_desc = (
-                _collect_downward(set(reachable_seeds), children_of, valid_person_ids)
-                if reachable_seeds
-                else set()
-            )
-            line_included = set(reachable_seeds) | line_desc
-            if not disconnected_seeds:
-                status = "connected"
-            elif reachable_seeds:
-                status = "partial"
-            else:
-                status = "disconnected"
-            lines_report.append(
-                {
-                    "disconnected_seed_ids": disconnected_seeds,
-                    "included_count": len(line_included),
-                    "line_name": line["line_name"],
-                    "reachable_seed_ids": reachable_seeds,
-                    "seed_ancestor_ids": list(line["seed_ancestor_ids"]),
-                    "status": status,
-                }
-            )
+            person_classifications[str(pid)] = {
+                "all": applied,
+                "lines": person_lines[str(pid)],
+                "primary": primary,
+            }
 
         # Cycles, double descent, and held persons
         cycles = _find_cycles_in_subgraph(core_included, children_of)
@@ -925,11 +994,13 @@ def run_extraction(
             ancestor_universe, core_included, parents_of, children_of
         )
 
+        ev_starts = {root_id} | disconnected_seed_ids
         ev_strict_ancestors, _ = _collect_upward(
-            root_id, parents_of, valid_person_ids, evidenced_only=True
+            ev_starts, parents_of, valid_person_ids, evidenced_only=True
         )
-        ev_core = {root_id} | ev_strict_ancestors | _collect_downward(
-            {root_id} | ev_strict_ancestors,
+        ev_ancestors = ev_starts | ev_strict_ancestors
+        ev_core = ev_ancestors | _collect_downward(
+            ev_ancestors,
             children_of,
             valid_person_ids,
             evidenced_only=True,
@@ -938,7 +1009,7 @@ def run_extraction(
         proven_ids = ev_core | ev_spouses
 
         held = _compute_held_persons(
-            root_id=root_id,
+            ev_starts=ev_starts,
             included_ids=included_ids,
             proven_ids=proven_ids,
             parents_of=parents_of,
@@ -1078,6 +1149,7 @@ def run_extraction(
         "left_behind": left_behind,
         "lines": lines_report,
         "person_classifications": person_classifications,
+        "person_lines": person_lines,
         "seed_file_sha256": seed_sha256,
         "source_db_sha256": source_sha256,
         "unhandled_tables": [],

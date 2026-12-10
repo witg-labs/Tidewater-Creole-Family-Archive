@@ -170,20 +170,21 @@ class TestDirectLineExtraction(unittest.TestCase):
             out_conn.close()
 
             included_ids = [r[0] for r in out_rows]
-            self.assertEqual(included_ids, [1, 2, 3, 4, 5, 8])
+            self.assertEqual(included_ids, [1, 2, 3, 4, 5, 8, 10])
             self.assertEqual(out_rows[2][2], "ancestor notes")
 
-            # AC-2: E (6) and F (7) absent from output, present by id in excluded summary
+            # AC-2: E (6), F (7), and P (9) absent from output, present by id in excluded summary
             self.assertNotIn(6, included_ids)
             self.assertNotIn(7, included_ids)
             self.assertNotIn(9, included_ids)
-            self.assertEqual(report["excluded_summary"]["count"], 4)
-            self.assertEqual(report["excluded_summary"]["person_ids"], [6, 7, 9, 10])
+            self.assertEqual(report["excluded_summary"]["count"], 3)
+            self.assertEqual(report["excluded_summary"]["person_ids"], [6, 7, 9])
             self.assertIn(6, report["excluded_person_ids"])
             self.assertIn(7, report["excluded_person_ids"])
 
             # AC-4: S (8) is spouse, P (9) is excluded; both one-endpoint edges (6->3 sibling_of, 8->9 child_of) reported dropped
             self.assertEqual(report["person_classifications"]["8"]["primary"], "spouse")
+            self.assertEqual(report["person_classifications"]["10"]["primary"], "direct_ancestor")
             self.assertEqual(report["counts"]["relationships_dropped_one_endpoint"], 2)
             self.assertEqual(len(report["dropped_edges"]), 2)
             self.assertEqual(
@@ -192,11 +193,14 @@ class TestDirectLineExtraction(unittest.TestCase):
             )
             self.assertEqual(len(out_rels), 5)
 
-            # Disconnected line seed reported cleanly, not treated as error
+            # Disconnected line seed is included in output AND reported in disconnected_line_seeds
             self.assertEqual(
                 report["disconnected_line_seeds"],
                 [{"line_name": "TEST_Line_Beta", "person_id": 10, "person_name": "TEST_Disconnected_Seed_Z"}],
             )
+            beta_line = next(line for line in report["lines"] if line["line_name"] == "TEST_Line_Beta")
+            self.assertEqual(beta_line["included_count"], 1)
+            self.assertEqual(beta_line["included_person_ids"], [10])
             self.assertEqual(report["left_behind"], [])
 
     def test_ac3_double_descent_endogamy(self):
@@ -676,6 +680,214 @@ class TestDirectLineExtraction(unittest.TestCase):
             self.assertEqual(top_report["counts"]["persons_included"], 6)
             self.assertEqual(top_report["person_classifications"]["1"]["primary"], "root")
             self.assertEqual(top_report["left_behind"], [])
+
+    def test_acf1_and_acf2_disconnected_line_extraction_and_sabotage(self):
+        """
+        AC-F1: Disconnected seed S on a separate graph component, along with S's parent SP,
+        S's child SC, and SC's spouse SS, are all extracted with classifications
+        SP=direct_ancestor, S=direct_ancestor, SC=descendant, SS=spouse, all four
+        attributed to S's line, and S listed under disconnected_line_seeds.
+        AC-F2: Deleting SC from a copy of the output DB is caught by find_left_behind_persons.
+        """
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            src_db = tmp / "source.db"
+            out_db = tmp / "archive2.db"
+            sabotage_db = tmp / "archive2_sabotaged.db"
+            seeds_json = tmp / "seeds.json"
+
+            conn = sqlite3.connect(str(src_db))
+            create_base_schema(conn)
+            for pid, pname in [
+                (1, "TEST_Root_R"),
+                (2, "TEST_Root_Parent_RP"),
+                (10, "TEST_Disc_Seed_S"),
+                (11, "TEST_Disc_Parent_SP"),
+                (12, "TEST_Disc_Child_SC"),
+                (13, "TEST_Disc_Spouse_SS"),
+                (14, "TEST_Disc_SpouseParent_SSP"),
+            ]:
+                conn.execute("INSERT INTO persons (person_id, name) VALUES (?, ?)", (pid, pname))
+
+            # Exact AC-F1 topology: SP (11) -> S (10) -> SC (12) <-> SS (13) -> SSP (14)
+            conn.executemany(
+                "INSERT INTO relationships (person_a_id, person_b_id, relationship_type, evidence_text) VALUES (?, ?, ?, ?)",
+                [
+                    (1, 2, "child_of", "ev"),
+                    (10, 11, "child_of", "ev"),
+                    (12, 10, "child_of", "ev"),
+                    (12, 13, "spouse_of", "ev"),
+                    (13, 14, "child_of", "ev"),
+                ],
+            )
+            conn.commit()
+            conn.close()
+
+            write_seeds(
+                seeds_json,
+                root_id=1,
+                lines=[
+                    {"line_name": "TEST_Root_Line", "seed_ancestor_ids": [2]},
+                    {"line_name": "TEST_Disc_Line", "seed_ancestor_ids": [10]},
+                ],
+            )
+
+            report = run_extraction(src_db, seeds_json, out_db)
+
+            out_conn = sqlite3.connect(str(out_db))
+            out_ids = [
+                r[0] for r in out_conn.execute("SELECT person_id FROM persons ORDER BY person_id").fetchall()
+            ]
+            out_conn.close()
+
+            self.assertEqual(out_ids, [1, 2, 10, 11, 12, 13])
+            self.assertNotIn(14, out_ids)
+
+            classes = report["person_classifications"]
+            self.assertEqual(classes["11"]["primary"], "direct_ancestor")
+            self.assertEqual(classes["10"]["primary"], "direct_ancestor")
+            self.assertEqual(classes["12"]["primary"], "descendant")
+            self.assertEqual(classes["13"]["primary"], "spouse")
+
+            for pid_str in ("10", "11", "12", "13"):
+                self.assertEqual(classes[pid_str]["lines"], ["TEST_Disc_Line"])
+                self.assertEqual(report["person_lines"][pid_str], ["TEST_Disc_Line"])
+
+            disc_line = next(line for line in report["lines"] if line["line_name"] == "TEST_Disc_Line")
+            self.assertEqual(disc_line["included_count"], 4)
+            self.assertEqual(disc_line["included_person_ids"], [10, 11, 12, 13])
+            self.assertEqual(disc_line["status"], "disconnected")
+            self.assertEqual(
+                report["disconnected_line_seeds"],
+                [{"line_name": "TEST_Disc_Line", "person_id": 10, "person_name": "TEST_Disc_Seed_S"}],
+            )
+            self.assertEqual(report["left_behind"], [])
+
+            # AC-F2: Delete SC (12) from a copy of output DB and run only the independent checker
+            shutil.copy2(out_db, sabotage_db)
+            sab_conn = sqlite3.connect(str(sabotage_db))
+            sab_conn.execute("DELETE FROM persons WHERE person_id = 12")
+            sab_conn.commit()
+            sab_conn.close()
+
+            caught = find_left_behind_persons(src_db, seeds_json, sabotage_db)
+            self.assertEqual(
+                caught,
+                [{"person_id": 12, "name": "TEST_Disc_Child_SC"}],
+            )
+
+    def test_acf3_person_descending_from_both_root_and_disconnected_lines(self):
+        """
+        AC-F3: Person T descending from both the root line and a disconnected line
+        is included once and attributed to both lines in the report.
+        """
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            src_db = tmp / "source.db"
+            out_db = tmp / "archive2.db"
+            seeds_json = tmp / "seeds.json"
+
+            conn = sqlite3.connect(str(src_db))
+            create_base_schema(conn)
+            for pid, pname in [
+                (1, "TEST_Root_R"),
+                (2, "TEST_Root_Seed_A"),
+                (3, "TEST_Root_Branch_B"),
+                (10, "TEST_Disc_Seed_S"),
+                (11, "TEST_Disc_Branch_C"),
+                (20, "TEST_Shared_Descendant_T"),
+            ]:
+                conn.execute("INSERT INTO persons (person_id, name) VALUES (?, ?)", (pid, pname))
+
+            conn.executemany(
+                "INSERT INTO relationships (person_a_id, person_b_id, relationship_type, evidence_text) VALUES (?, ?, ?, ?)",
+                [
+                    (1, 2, "child_of", "ev"),
+                    (2, 3, "parent_of", "ev"),
+                    (20, 3, "child_of", "ev"),
+                    (10, 11, "parent_of", "ev"),
+                    (20, 11, "child_of", "ev"),
+                ],
+            )
+            conn.commit()
+            conn.close()
+
+            write_seeds(
+                seeds_json,
+                root_id=1,
+                lines=[
+                    {"line_name": "TEST_Root_Line", "seed_ancestor_ids": [2]},
+                    {"line_name": "TEST_Disc_Line", "seed_ancestor_ids": [10]},
+                ],
+            )
+
+            report = run_extraction(src_db, seeds_json, out_db)
+
+            out_conn = sqlite3.connect(str(out_db))
+            t_count = out_conn.execute(
+                "SELECT COUNT(*) FROM persons WHERE person_id = 20"
+            ).fetchone()[0]
+            out_conn.close()
+
+            self.assertEqual(t_count, 1)
+            self.assertEqual(report["person_lines"]["20"], ["TEST_Disc_Line", "TEST_Root_Line"])
+            self.assertEqual(
+                report["person_classifications"]["20"]["lines"],
+                ["TEST_Disc_Line", "TEST_Root_Line"],
+            )
+            self.assertEqual(report["person_lines"]["1"], ["TEST_Root_Line"])
+            self.assertEqual(report["person_lines"]["10"], ["TEST_Disc_Line"])
+
+            root_line = next(line for line in report["lines"] if line["line_name"] == "TEST_Root_Line")
+            disc_line = next(line for line in report["lines"] if line["line_name"] == "TEST_Disc_Line")
+            self.assertEqual(root_line["included_count"], 4)  # 1, 2, 3, 20
+            self.assertEqual(disc_line["included_count"], 3)  # 10, 11, 20
+            self.assertIn("20", report["double_descent"])
+            self.assertEqual(report["left_behind"], [])
+
+    def test_disconnected_line_held_unevidenced_link(self):
+        """Unevidenced link on a disconnected line is traversed and reported under held."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            src_db = tmp / "source.db"
+            out_db = tmp / "archive2.db"
+            seeds_json = tmp / "seeds.json"
+
+            conn = sqlite3.connect(str(src_db))
+            create_base_schema(conn)
+            for pid, pname in [
+                (1, "TEST_Root"),
+                (2, "TEST_Root_Seed"),
+                (10, "TEST_Disc_Seed"),
+                (11, "TEST_Disc_Held_Child"),
+            ]:
+                conn.execute("INSERT INTO persons (person_id, name) VALUES (?, ?)", (pid, pname))
+
+            conn.executemany(
+                "INSERT INTO relationships (id, person_a_id, person_b_id, relationship_type, evidence_text) VALUES (?, ?, ?, ?, ?)",
+                [
+                    (1, 1, 2, "child_of", "ev"),
+                    (2, 11, 10, "child_of", None),
+                ],
+            )
+            conn.commit()
+            conn.close()
+
+            write_seeds(
+                seeds_json,
+                root_id=1,
+                lines=[
+                    {"line_name": "TEST_Root_Line", "seed_ancestor_ids": [2]},
+                    {"line_name": "TEST_Disc_Line", "seed_ancestor_ids": [10]},
+                ],
+            )
+
+            report = run_extraction(src_db, seeds_json, out_db)
+            self.assertEqual(report["counts"]["persons_included"], 4)
+            self.assertEqual(len(report["held"]), 1)
+            self.assertEqual(report["held"][0]["person_id"], 11)
+            self.assertEqual(report["held"][0]["relationship_id"], 2)
+            self.assertEqual(report["left_behind"], [])
 
 
 if __name__ == "__main__":
